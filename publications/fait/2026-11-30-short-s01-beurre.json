@@ -16,5 +16,13 @@
  "commentaire": "Tu as vu ton beurre grimper, toi aussi ? 👇 Abonne-toi : chaque jour, un nouveau vrai prix.",
  "publier_le": "2026-11-30T13:00:00+01:00",
  "forcer_heure": true,
- "playlist": "Le vrai prix — Shorts"
+ "playlist": "Le vrai prix — Shorts",
+ "resultat": {
+  "id": "mT5YXzhaL9A",
+  "lien": "https://youtu.be/mT5YXzhaL9A",
+  "statut_youtube": "private",
+  "playlist": "ok (Le vrai prix — Shorts)",
+  "commentaire": "en attente",
+  "envoye_le": "2026-11-30T06:48:44.411431+00:00"
+ }
 }
