@@ -1,4 +1,4 @@
-# Le Vrai Prix — 2026-11-30 06:39 UTC
+# Le Vrai Prix — 2026-11-30 08:14 UTC
 
 Abonnés : 13 · vues totales : 13763
 
@@ -26,6 +26,8 @@ Sources de trafic (28 j) : SHORTS 12255, YT_SEARCH 661, ACCUEIL_NAVIGATION(SUBSC
 
 | Publiée | Format | Titre | Vues | Restés | Durée moy. | % regardé | Abonnés + | Impressions 7 j | Clic |
 |---|---|---|---|---|---|---|---|---|---|
+| 2026-11-30 | short | Ta cartouche d'encre à 17,95 € : combien le litre ? #shorts | 0 |  | 0 s | 0 % |  |  |  |
+| 2026-11-30 | short | Ton beurre : pourquoi il coûte si cher ? #shorts | 0 |  | 0 s | 0 % |  |  |  |
 | 2026-11-27 | short | Retirement Savings by Age. Where Do You Fall? #shorts | 15 | 20.0 % | 34 s | 85 % | 0 | 71 | 1.41 % |
 | 2026-11-23 | short | Is a 1% Mortgage Rate Difference Really Small? #shorts | 19 | 29.4 % | 37 s | 124 % | 0 | 15 |  |
 | 2026-11-22 | short | Promos en ligne : l'Europe a vérifié 314 sites #shorts | 48 | 23.9 % | 9 s | 41 % | 0 | 103 |  |
@@ -76,9 +78,9 @@ Sources de trafic (28 j) : SHORTS 12255, YT_SEARCH 661, ACCUEIL_NAVIGATION(SUBSC
 | 2026-11-04 | short | Le cacao baisse… et les chocolats de Pâques augmentent ? #sh | 96 | 17.7 % | 11 s | 62 % | 0 | 16 |  |
 | 2026-11-04 | short | Un iPhone coûte combien à fabriquer ? #shorts | 404 | 38.4 % | 15 s | 55 % | 1 | 19 |  |
 | 2026-11-04 | short | L'État prend combien sur ta baguette ? #shorts | 174 | 23.6 % | 15 s | 61 % | 0 | 2 |  |
-| 2026-11-04 | short | Ta tablette de chocolat : combien pour le planteur ? #shorts | 745 | 34.6 % | 13 s | 50 % | 2 | 65 | 3.08 % |
-| 2026-11-04 | short | Sur ton plein de 50 litres, l'État prend combien ? #shorts | 184 | 34.8 % | 18 s | 67 % | 0 | 2 |  |
 | 2026-11-03 | short | Sur 1 € de chocolat, la marque garde combien ? #shorts | 122 | 26.2 % | 15 s | 58 % | 1 | 14 |  |
+| 2026-11-03 | short | Le négociant garde combien sur ta tablette de chocolat ? #sh | 1 | 100.0 % | 5 s | 32 % | 0 |  |  |
+| 2026-11-03 | short | Le cacao a perdu près de 60 %… et ta tablette ? #shorts | 0 |  | 0 s | 0 % | 0 |  |  |
 | 2026-11-03 | short | Le cacao bat des records… et le planteur, il touche quoi ? # | 0 |  | 0 s | 0 % |  |  |  |
 | 2026-11-03 | short | Combien de cabosses pour UNE tablette de chocolat ? #shorts | 0 |  | 0 s | 0 % | 0 |  |  |
 | 2026-11-03 | short | Ta tablette de chocolat est taxée à combien ? #shorts | 1 | 100.0 % | 4 s | 26 % | 0 |  |  |
@@ -93,9 +95,9 @@ Sources de trafic (28 j) : SHORTS 12255, YT_SEARCH 661, ACCUEIL_NAVIGATION(SUBSC
 | 2026-11-02 | short | Le vrai prix du blé dans ta baguette ? #shorts | 674 | 25.2 % | 13 s | 44 % | 0 | 14 |  |
 | 2026-11-01 | longue | Ta baguette à 1 € : qui touche quoi vraiment ? | 335 |  | 164 s | 34 % | 0 | 535 | 4.67 % |
 
-« Restés » = vues engagées / vues (qui n'a pas balayé le Short). Chaîne : 29.3 % sur 42 Shorts de 50 vues et plus. Repère : les Shorts qui décollent sont à 70 % et plus.
+« Restés » = vues engagées / vues (qui n'a pas balayé le Short). Chaîne : 28.9 % sur 40 Shorts de 50 vues et plus. Repère : les Shorts qui décollent sont à 70 % et plus.
 
-Shorts : moyenne 221 vues. Au-dessus de la moyenne (formats à refaire) : « Ton café en capsule, tu le paies combien au kilo ? » (1136); « Sur un paquet de cigarettes, l'État prend combien  » (987); « Ton plein se joue à 5 000 km d'ici ? #shorts » (978); « Ta tablette de chocolat : combien pour le planteur » (745); « Le vrai prix du blé dans ta baguette ? #shorts » (674); « Ton livre à 20 € : combien pour l'auteur ? #shorts » (647); « Le goût du chocolat, il vient d'où ? #shorts » (641); « Ton steak haché : combien pour l'éleveur ? #shorts » (516); « Ton pain cuit à combien de degrés ? #shorts » (479); « L'eau en bouteille, combien de fois plus chère ? # » (464); « Un iPhone coûte combien à fabriquer ? #shorts » (404); « Ta boîte de Doliprane à 2,18 € : qui touche quoi ? » (399); « Le baril baisse… pourquoi pas ton plein ? #shorts » (392); « La baguette à 29 centimes : qui paie vraiment ? #s » (354); « Ta station gagne combien sur ton litre ? #shorts » (295); « Pourquoi ton chocolat fait « clac » quand tu le ca » (287); « Pourquoi ton chocolat fait « clac » quand tu le ca » (287); « 3 gestes pour payer ton plein moins cher #shorts » (252); « Ta tablette de chocolat est taxée à combien ? #sho » (252); « Tes lunettes à 300 € : qui paie vraiment ? #shorts » (239)
+Shorts : moyenne 200 vues. Au-dessus de la moyenne (formats à refaire) : « Ton café en capsule, tu le paies combien au kilo ? » (1136); « Sur un paquet de cigarettes, l'État prend combien  » (987); « Ton plein se joue à 5 000 km d'ici ? #shorts » (978); « Le vrai prix du blé dans ta baguette ? #shorts » (674); « Ton livre à 20 € : combien pour l'auteur ? #shorts » (647); « Le goût du chocolat, il vient d'où ? #shorts » (641); « Ton steak haché : combien pour l'éleveur ? #shorts » (516); « Ton pain cuit à combien de degrés ? #shorts » (479); « L'eau en bouteille, combien de fois plus chère ? # » (464); « Un iPhone coûte combien à fabriquer ? #shorts » (404); « Ta boîte de Doliprane à 2,18 € : qui touche quoi ? » (399); « Le baril baisse… pourquoi pas ton plein ? #shorts » (392); « La baguette à 29 centimes : qui paie vraiment ? #s » (354); « Ta station gagne combien sur ton litre ? #shorts » (295); « Pourquoi ton chocolat fait « clac » quand tu le ca » (287); « Pourquoi ton chocolat fait « clac » quand tu le ca » (287); « 3 gestes pour payer ton plein moins cher #shorts » (252); « Ta tablette de chocolat est taxée à combien ? #sho » (252); « Tes lunettes à 300 € : qui paie vraiment ? #shorts » (239); « Combien de pâte crue pour UNE baguette ? #shorts » (216); « Pourquoi le gazole coûte plus cher que l'essence ? » (203)
 
 ### D'où viennent les vues des vidéos longues (depuis la sortie)
 - « Black Friday 2026 : repérer une fausse promo en 3 réfle » : YT_SEARCH 11, RELATED_VIDEO 4, YT_CHANNEL 2, ACCUEIL_NAVIGATION(SUBSCRIBER) 1, NO_LINK_OTHER 0

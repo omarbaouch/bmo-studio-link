@@ -1,6 +1,6 @@
 {
  "chaine": "Le Vrai Prix",
- "date": "2026-11-30T06:39:03.042926+00:00",
+ "date": "2026-11-30T08:14:45.823773+00:00",
  "abonnes": 13,
  "vues_totales": 13763,
  "autorisations": [
@@ -15,6 +15,30 @@
   "yt-analytics.readonly"
  ],
  "videos": [
+  {
+   "id": "DFj_2NLcDcM",
+   "titre": "Ta cartouche d'encre à 17,95 € : combien le litre ? #shorts",
+   "publie": "2026-11-30T06:48:46Z",
+   "duree_s": 24,
+   "format": "short",
+   "statut": "private",
+   "vues": 0,
+   "likes": 0,
+   "commentaires": 0,
+   "analytics_28j": null
+  },
+  {
+   "id": "mT5YXzhaL9A",
+   "titre": "Ton beurre : pourquoi il coûte si cher ? #shorts",
+   "publie": "2026-11-30T06:48:42Z",
+   "duree_s": 21,
+   "format": "short",
+   "statut": "private",
+   "vues": 0,
+   "likes": 0,
+   "commentaires": 0,
+   "analytics_28j": null
+  },
   {
    "id": "9_8FsX368nc",
    "titre": "Retirement Savings by Age. Where Do You Fall? #shorts",
@@ -1550,60 +1574,6 @@
    }
   },
   {
-   "id": "pL592TRDLqY",
-   "titre": "Ta tablette de chocolat : combien pour le planteur ? #shorts",
-   "publie": "2026-11-04T10:01:39Z",
-   "duree_s": 28,
-   "format": "short",
-   "statut": "public",
-   "vues": 745,
-   "likes": 15,
-   "commentaires": 1,
-   "analytics_28j": {
-    "views": 745,
-    "estimatedMinutesWatched": 72,
-    "averageViewDuration": 13,
-    "averageViewPercentage": 49.72,
-    "subscribersGained": 2
-   },
-   "restes": {
-    "vues": 745,
-    "engagees": 258,
-    "pct": 34.6
-   },
-   "miniature_7j": {
-    "impressions": 65,
-    "ctr": 3.08
-   }
-  },
-  {
-   "id": "HoJhClpTWE4",
-   "titre": "Sur ton plein de 50 litres, l'État prend combien ? #shorts",
-   "publie": "2026-11-04T07:00:12Z",
-   "duree_s": 28,
-   "format": "short",
-   "statut": "public",
-   "vues": 184,
-   "likes": 6,
-   "commentaires": 3,
-   "analytics_28j": {
-    "views": 184,
-    "estimatedMinutesWatched": 23,
-    "averageViewDuration": 18,
-    "averageViewPercentage": 66.94,
-    "subscribersGained": 0
-   },
-   "restes": {
-    "vues": 184,
-    "engagees": 64,
-    "pct": 34.8
-   },
-   "miniature_7j": {
-    "impressions": 2,
-    "ctr": 0.0
-   }
-  },
-  {
    "id": "wkDQjDh_x0w",
    "titre": "Pourquoi ton chocolat fait « clac » quand tu le casses ? #shorts",
    "publie": "2026-11-07T07:00:25Z",
@@ -1682,6 +1652,47 @@
    "miniature_7j": {
     "impressions": 14,
     "ctr": 0.0
+   }
+  },
+  {
+   "id": "y1MJ_XskmKE",
+   "titre": "Le négociant garde combien sur ta tablette de chocolat ? #shorts",
+   "publie": "2026-11-03T20:55:37Z",
+   "duree_s": 18,
+   "format": "short",
+   "statut": "private",
+   "vues": 1,
+   "likes": 0,
+   "commentaires": 0,
+   "analytics_28j": {
+    "views": 1,
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 5,
+    "averageViewPercentage": 32.22,
+    "subscribersGained": 0
+   },
+   "restes": {
+    "vues": 1,
+    "engagees": 1,
+    "pct": 100.0
+   }
+  },
+  {
+   "id": "VsTJ2MAQbkY",
+   "titre": "Le cacao a perdu près de 60 %… et ta tablette ? #shorts",
+   "publie": "2026-11-03T20:55:33Z",
+   "duree_s": 25,
+   "format": "short",
+   "statut": "private",
+   "vues": 0,
+   "likes": 0,
+   "commentaires": 0,
+   "analytics_28j": {
+    "views": 0,
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "subscribersGained": 0
    }
   },
   {
