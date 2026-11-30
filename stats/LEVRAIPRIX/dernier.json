@@ -1,6 +1,6 @@
 {
  "chaine": "Le Vrai Prix",
- "date": "2026-11-30T08:14:45.823773+00:00",
+ "date": "2026-11-30T17:02:46.789515+00:00",
  "abonnes": 13,
  "vues_totales": 13763,
  "autorisations": [
@@ -16,22 +16,22 @@
  ],
  "videos": [
   {
-   "id": "DFj_2NLcDcM",
-   "titre": "Ta cartouche d'encre à 17,95 € : combien le litre ? #shorts",
-   "publie": "2026-11-30T06:48:46Z",
-   "duree_s": 24,
+   "id": "mT5YXzhaL9A",
+   "titre": "Ton beurre : pourquoi il coûte si cher ? #shorts",
+   "publie": "2026-11-30T12:00:08Z",
+   "duree_s": 21,
    "format": "short",
-   "statut": "private",
-   "vues": 0,
+   "statut": "public",
+   "vues": 9,
    "likes": 0,
    "commentaires": 0,
    "analytics_28j": null
   },
   {
-   "id": "mT5YXzhaL9A",
-   "titre": "Ton beurre : pourquoi il coûte si cher ? #shorts",
-   "publie": "2026-11-30T06:48:42Z",
-   "duree_s": 21,
+   "id": "DFj_2NLcDcM",
+   "titre": "Ta cartouche d'encre à 17,95 € : combien le litre ? #shorts",
+   "publie": "2026-11-30T06:48:46Z",
+   "duree_s": 24,
    "format": "short",
    "statut": "private",
    "vues": 0,
@@ -89,7 +89,7 @@
     "pct": 29.4
    },
    "miniature_7j": {
-    "impressions": 15,
+    "impressions": 19,
     "ctr": 0.0
    }
   },
@@ -116,7 +116,7 @@
     "pct": 23.9
    },
    "miniature_7j": {
-    "impressions": 103,
+    "impressions": 112,
     "ctr": 0.0
    }
   },
@@ -143,8 +143,8 @@
     "pct": 21.1
    },
    "miniature_7j": {
-    "impressions": 147,
-    "ctr": 4.76
+    "impressions": 160,
+    "ctr": 5.0
    }
   },
   {
@@ -170,7 +170,7 @@
     "pct": 7.1
    },
    "miniature_7j": {
-    "impressions": 67,
+    "impressions": 77,
     "ctr": 0.0
    }
   },
@@ -197,8 +197,8 @@
     "pct": 22.1
    },
    "miniature_7j": {
-    "impressions": 154,
-    "ctr": 3.25
+    "impressions": 169,
+    "ctr": 3.55
    }
   },
   {
@@ -224,7 +224,7 @@
     "pct": 22.9
    },
    "miniature_7j": {
-    "impressions": 53,
+    "impressions": 56,
     "ctr": 0.0
    }
   },
@@ -251,8 +251,8 @@
     "pct": 28.2
    },
    "miniature_7j": {
-    "impressions": 130,
-    "ctr": 2.31
+    "impressions": 133,
+    "ctr": 2.26
    }
   },
   {
@@ -278,7 +278,7 @@
     "pct": 26.7
    },
    "miniature_7j": {
-    "impressions": 23,
+    "impressions": 26,
     "ctr": 0.0
    }
   },
@@ -305,8 +305,8 @@
     "pct": 26.6
    },
    "miniature_7j": {
-    "impressions": 234,
-    "ctr": 4.7
+    "impressions": 241,
+    "ctr": 4.98
    }
   },
   {
@@ -332,8 +332,8 @@
     "pct": 28.3
    },
    "miniature_7j": {
-    "impressions": 42,
-    "ctr": 4.76
+    "impressions": 46,
+    "ctr": 4.35
    }
   },
   {
@@ -359,7 +359,7 @@
     "pct": 24.6
    },
    "miniature_7j": {
-    "impressions": 26,
+    "impressions": 28,
     "ctr": 0.0
    }
   },
@@ -386,7 +386,7 @@
     "pct": 25.0
    },
    "miniature_7j": {
-    "impressions": 17,
+    "impressions": 19,
     "ctr": 0.0
    }
   },
@@ -413,7 +413,7 @@
     "pct": 21.4
    },
    "miniature_7j": {
-    "impressions": 10,
+    "impressions": 14,
     "ctr": 0.0
    }
   },
@@ -448,7 +448,7 @@
    },
    "depuis_shorts": "indisponible (400)",
    "miniature_7j": {
-    "impressions": 109,
+    "impressions": 116,
     "ctr": 0.0
    }
   },
@@ -475,7 +475,7 @@
     "pct": 40.0
    },
    "miniature_7j": {
-    "impressions": 4,
+    "impressions": 6,
     "ctr": 0.0
    }
   },
@@ -502,7 +502,7 @@
     "pct": 41.7
    },
    "miniature_7j": {
-    "impressions": 5,
+    "impressions": 7,
     "ctr": 0.0
    }
   },
@@ -529,7 +529,7 @@
     "pct": 28.6
    },
    "miniature_7j": {
-    "impressions": 6,
+    "impressions": 10,
     "ctr": 0.0
    }
   },
@@ -556,7 +556,7 @@
     "pct": 21.7
    },
    "miniature_7j": {
-    "impressions": 12,
+    "impressions": 15,
     "ctr": 0.0
    }
   },
@@ -583,7 +583,7 @@
     "pct": 15.2
    },
    "miniature_7j": {
-    "impressions": 8,
+    "impressions": 11,
     "ctr": 0.0
    }
   },
@@ -610,7 +610,7 @@
     "pct": 28.0
    },
    "miniature_7j": {
-    "impressions": 4,
+    "impressions": 6,
     "ctr": 0.0
    }
   },
@@ -637,7 +637,7 @@
     "pct": 28.0
    },
    "miniature_7j": {
-    "impressions": 5,
+    "impressions": 7,
     "ctr": 0.0
    }
   },
@@ -664,8 +664,8 @@
     "pct": 37.5
    },
    "miniature_7j": {
-    "impressions": 11,
-    "ctr": 9.09
+    "impressions": 13,
+    "ctr": 7.69
    }
   },
   {
@@ -691,7 +691,7 @@
     "pct": 19.6
    },
    "miniature_7j": {
-    "impressions": 21,
+    "impressions": 23,
     "ctr": 0.0
    }
   },
@@ -734,7 +734,7 @@
     "pct": 25.0
    },
    "miniature_7j": {
-    "impressions": 7,
+    "impressions": 9,
     "ctr": 0.0
    }
   },
@@ -761,7 +761,7 @@
     "pct": 35.5
    },
    "miniature_7j": {
-    "impressions": 8,
+    "impressions": 10,
     "ctr": 0.0
    }
   },
@@ -788,8 +788,8 @@
     "pct": 27.8
    },
    "miniature_7j": {
-    "impressions": 43,
-    "ctr": 2.33
+    "impressions": 45,
+    "ctr": 2.22
    }
   },
   {
@@ -815,7 +815,7 @@
     "pct": 25.4
    },
    "miniature_7j": {
-    "impressions": 2,
+    "impressions": 4,
     "ctr": 0.0
    }
   },
@@ -963,8 +963,8 @@
    },
    "depuis_shorts": "indisponible (400)",
    "miniature_7j": {
-    "impressions": 265,
-    "ctr": 2.64
+    "impressions": 273,
+    "ctr": 2.56
    }
   },
   {
@@ -990,7 +990,7 @@
     "pct": 19.6
    },
    "miniature_7j": {
-    "impressions": 16,
+    "impressions": 22,
     "ctr": 0.0
    }
   },
@@ -1017,8 +1017,8 @@
     "pct": 22.6
    },
    "miniature_7j": {
-    "impressions": 4,
-    "ctr": 25.0
+    "impressions": 6,
+    "ctr": 16.67
    }
   },
   {
@@ -1044,7 +1044,7 @@
     "pct": 25.8
    },
    "miniature_7j": {
-    "impressions": 12,
+    "impressions": 14,
     "ctr": 0.0
    }
   },
@@ -1071,7 +1071,7 @@
     "pct": 29.8
    },
    "miniature_7j": {
-    "impressions": 66,
+    "impressions": 69,
     "ctr": 0.0
    }
   },
@@ -1098,7 +1098,7 @@
     "pct": 43.6
    },
    "miniature_7j": {
-    "impressions": 40,
+    "impressions": 42,
     "ctr": 0.0
    }
   },
@@ -1125,7 +1125,7 @@
     "pct": 32.1
    },
    "miniature_7j": {
-    "impressions": 15,
+    "impressions": 17,
     "ctr": 0.0
    }
   },
@@ -1152,7 +1152,7 @@
     "pct": 28.1
    },
    "miniature_7j": {
-    "impressions": 4,
+    "impressions": 6,
     "ctr": 0.0
    }
   },
@@ -1179,7 +1179,7 @@
     "pct": 45.7
    },
    "miniature_7j": {
-    "impressions": 29,
+    "impressions": 34,
     "ctr": 0.0
    }
   },
@@ -1206,7 +1206,7 @@
     "pct": 22.0
    },
    "miniature_7j": {
-    "impressions": 11,
+    "impressions": 13,
     "ctr": 0.0
    }
   },
@@ -1233,8 +1233,8 @@
     "pct": 42.6
    },
    "miniature_7j": {
-    "impressions": 231,
-    "ctr": 2.16
+    "impressions": 270,
+    "ctr": 2.22
    }
   },
   {
@@ -1260,7 +1260,7 @@
     "pct": 26.2
    },
    "miniature_7j": {
-    "impressions": 17,
+    "impressions": 20,
     "ctr": 0.0
    }
   },
@@ -1287,7 +1287,7 @@
     "pct": 24.2
    },
    "miniature_7j": {
-    "impressions": 9,
+    "impressions": 11,
     "ctr": 0.0
    }
   },
@@ -1314,7 +1314,7 @@
     "pct": 32.8
    },
    "miniature_7j": {
-    "impressions": 30,
+    "impressions": 33,
     "ctr": 0.0
    }
   },
@@ -1461,8 +1461,8 @@
    },
    "depuis_shorts": "indisponible (400)",
    "miniature_7j": {
-    "impressions": 70,
-    "ctr": 5.71
+    "impressions": 72,
+    "ctr": 5.56
    }
   },
   {
@@ -1488,7 +1488,7 @@
     "pct": 13.4
    },
    "miniature_7j": {
-    "impressions": 2,
+    "impressions": 4,
     "ctr": 0.0
    }
   },
@@ -1515,7 +1515,7 @@
     "pct": 17.7
    },
    "miniature_7j": {
-    "impressions": 16,
+    "impressions": 19,
     "ctr": 0.0
    }
   },
@@ -1526,7 +1526,7 @@
    "duree_s": 29,
    "format": "short",
    "statut": "public",
-   "vues": 404,
+   "vues": 405,
    "likes": 11,
    "commentaires": 1,
    "analytics_28j": {
@@ -1542,7 +1542,7 @@
     "pct": 38.4
    },
    "miniature_7j": {
-    "impressions": 19,
+    "impressions": 21,
     "ctr": 0.0
    }
   },
@@ -1569,7 +1569,7 @@
     "pct": 23.6
    },
    "miniature_7j": {
-    "impressions": 2,
+    "impressions": 4,
     "ctr": 0.0
    }
   },
@@ -1596,8 +1596,8 @@
     "pct": 22.6
    },
    "miniature_7j": {
-    "impressions": 4,
-    "ctr": 25.0
+    "impressions": 6,
+    "ctr": 16.67
    }
   },
   {
@@ -1623,7 +1623,7 @@
     "pct": 17.7
    },
    "miniature_7j": {
-    "impressions": 16,
+    "impressions": 19,
     "ctr": 0.0
    }
   },
@@ -1650,7 +1650,7 @@
     "pct": 26.2
    },
    "miniature_7j": {
-    "impressions": 14,
+    "impressions": 20,
     "ctr": 0.0
    }
   },
@@ -1771,7 +1771,7 @@
     "pct": 32.4
    },
    "miniature_7j": {
-    "impressions": 17,
+    "impressions": 18,
     "ctr": 0.0
    }
   },
@@ -1917,8 +1917,8 @@
    },
    "depuis_shorts": "indisponible (400)",
    "miniature_7j": {
-    "impressions": 158,
-    "ctr": 1.27
+    "impressions": 166,
+    "ctr": 1.2
    }
   },
   {
@@ -1944,7 +1944,7 @@
     "pct": 37.4
    },
    "miniature_7j": {
-    "impressions": 4,
+    "impressions": 5,
     "ctr": 0.0
    }
   },
@@ -1971,8 +1971,8 @@
     "pct": 18.4
    },
    "miniature_7j": {
-    "impressions": 5,
-    "ctr": 20.0
+    "impressions": 6,
+    "ctr": 16.67
    }
   },
   {
@@ -1998,7 +1998,7 @@
     "pct": 34.7
    },
    "miniature_7j": {
-    "impressions": 5,
+    "impressions": 6,
     "ctr": 0.0
    }
   },
@@ -2025,7 +2025,7 @@
     "pct": 22.2
    },
    "miniature_7j": {
-    "impressions": 11,
+    "impressions": 14,
     "ctr": 0.0
    }
   },
@@ -2075,7 +2075,7 @@
     "pct": 25.0
    },
    "miniature_7j": {
-    "impressions": 1,
+    "impressions": 2,
     "ctr": 0.0
    }
   },
@@ -2102,7 +2102,7 @@
     "pct": 25.2
    },
    "miniature_7j": {
-    "impressions": 14,
+    "impressions": 15,
     "ctr": 0.0
    }
   },
@@ -2247,8 +2247,8 @@
    },
    "depuis_shorts": "indisponible (400)",
    "miniature_7j": {
-    "impressions": 535,
-    "ctr": 4.67
+    "impressions": 581,
+    "ctr": 4.82
    }
   }
  ],
@@ -2271,7 +2271,7 @@
   "heures_longues_365j": 15.0
  },
  "reporting": {
-  "rapports_disponibles": 10
+  "rapports_disponibles": 11
  },
  "pilotage": {
   "evolution_24h": {
@@ -2285,7 +2285,8 @@
    "vues": 1117
   },
   "shorts_par_jour_7j": {
-   "2026-11-27": 1
+   "2026-11-27": 1,
+   "2026-11-30": 1
   },
   "doublons": [
    [
