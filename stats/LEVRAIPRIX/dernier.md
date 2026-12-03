@@ -1,14 +1,14 @@
-# Le Vrai Prix — 2026-12-03 05:10 UTC
+# Le Vrai Prix — 2026-12-03 08:14 UTC
 
-Abonnés : 13 · vues totales : 14783
+Abonnés : 13 · vues totales : 14785
 
 ## Pilotage de la chaîne
 
 - ⚠️ 2 Short(s) en double : à passer en privé (le moins vu de chaque paire, liste plus bas)
 - ⚠️ Aucun abonné gagné en 7 jours
 
-- Sur 24 h : +0 abonnés, +86 vues (depuis le 2026-12-02)
-- Sur 7 jours : +0 abonnés, +2137 vues (depuis le 2026-11-17)
+- Sur 24 h : +0 abonnés, +88 vues (depuis le 2026-12-02)
+- Sur 7 jours : +0 abonnés, +2139 vues (depuis le 2026-11-17)
 - Shorts publiés par jour : 11-30 1, 12-01 1
 
 **Seuils de monétisation** (il faut les abonnés ET l'un des deux autres)
