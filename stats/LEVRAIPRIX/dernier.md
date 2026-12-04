@@ -1,14 +1,14 @@
-# Le Vrai Prix — 2026-12-04 06:01 UTC
+# Le Vrai Prix — 2026-12-04 08:15 UTC
 
-Abonnés : 13 · vues totales : 14797
+Abonnés : 13 · vues totales : 14785
 
 ## Pilotage de la chaîne
 
 - ⚠️ 2 Short(s) en double : à passer en privé (le moins vu de chaque paire, liste plus bas)
 - ⚠️ Aucun abonné gagné en 7 jours
 
-- Sur 24 h : +0 abonnés, +12 vues (depuis le 2026-12-03)
-- Sur 7 jours : +0 abonnés, +1097 vues (depuis le 2026-11-27)
+- Sur 24 h : +0 abonnés, +0 vues (depuis le 2026-12-03)
+- Sur 7 jours : +0 abonnés, +1085 vues (depuis le 2026-11-27)
 - Shorts publiés par jour : 11-30 1, 12-01 1
 
 **Seuils de monétisation** (il faut les abonnés ET l'un des deux autres)
@@ -83,7 +83,7 @@ Sources de trafic (28 j) : SHORTS 7469, YT_SEARCH 615, ACCUEIL_NAVIGATION(SUBSCR
 | 2026-11-03 | short | Combien de cabosses pour UNE tablette de chocolat ? #shorts | 0 |  | 0 s | 0 % |  | 1 |  |
 | 2026-11-03 | short | Ta tablette de chocolat est taxée à combien ? #shorts | 1 |  | 0 s | 0 % |  | 1 |  |
 | 2026-11-03 | short | Une fève de cacao fraîche, ça a quel goût ? #shorts | 105 | 30.0 % | 17 s | 98 % | 0 | 17 |  |
-| 2026-11-03 | longue | Le cacao a perdu près de 60 %… et ta tablette ? | 180 |  | 190 s | 41 % | 0 | 204 | 4.41 % |
+| 2026-11-03 | longue | Le cacao a perdu près de 60 %… et ta tablette ? | 181 |  | 190 s | 41 % | 0 | 204 | 4.41 % |
 | 2026-11-03 | short | Combien garde le meunier sur ta baguette ? #shorts | 91 |  | 0 s | 0 % |  | 4 |  |
 | 2026-11-03 | short | Ton pain cuit à combien de degrés ? #shorts | 479 | 50.0 % | 13 s | 74 % | 0 | 14 | 14.29 % |
 | 2026-11-03 | short | La baguette à 29 centimes : qui paie vraiment ? #shorts | 356 | 50.0 % | 51 s | 105 % | 0 | 13 |  |

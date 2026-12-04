@@ -1,8 +1,8 @@
 {
  "chaine": "Le Vrai Prix",
- "date": "2026-12-04T06:01:49.901835+00:00",
+ "date": "2026-12-04T08:15:59.570746+00:00",
  "abonnes": 13,
- "vues_totales": 14797,
+ "vues_totales": 14785,
  "autorisations": [
   "youtube",
   "youtube.channel-memberships.creator",
@@ -1766,7 +1766,7 @@
    "duree_s": 465,
    "format": "longue",
    "statut": "public",
-   "vues": 180,
+   "vues": 181,
    "likes": 3,
    "commentaires": 1,
    "analytics_28j": {
@@ -2253,12 +2253,12 @@
   "evolution_24h": {
    "depuis": "2026-12-03",
    "abonnes": 0,
-   "vues": 12
+   "vues": 0
   },
   "evolution_7j": {
    "depuis": "2026-11-27",
    "abonnes": 0,
-   "vues": 1097
+   "vues": 1085
   },
   "shorts_par_jour_7j": {
    "2026-11-30": 1,
