@@ -23,6 +23,17 @@
  ],
  "categorie": 27,
  "commentaire": "Ton prix fixe se termine quand ? Regarde ta dernière facture et dis-le en commentaire 👇",
- "publier_le": "2026-12-05T18:00:00+01:00",
- "playlist": "Le vrai prix de l'électricité"
+ "publier_le": "2026-12-05T23:24:42+01:00",
+ "playlist": "Le vrai prix de l'électricité",
+ "heure_demandee": "2026-12-05T18:00:00+01:00",
+ "resultat": {
+  "id": "ekpOSolGdnQ",
+  "lien": "https://youtu.be/ekpOSolGdnQ",
+  "statut_youtube": "public",
+  "miniature": "non posée (run annulé juste après l'envoi) → fiche 2026-12-05-b-miniature-electricite",
+  "playlist": "non faite → fiche 2026-12-05-c-playlist-electricite",
+  "commentaire": "non posté → fiche 2026-12-05-d-comm-electricite",
+  "note": "heure demandée 18 h déjà passée : mise en ligne immédiate à 23 h 24 (Paris) ; run 47576679564 annulé 1 s après l'envoi, fiche rangée à la main",
+  "envoye_le": "2026-12-05T22:24:42+00:00"
+ }
 }
