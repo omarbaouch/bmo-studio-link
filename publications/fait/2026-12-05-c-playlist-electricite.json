@@ -1,0 +1,15 @@
+{
+ "action": "playlist",
+ "chaine": "LEVRAIPRIX",
+ "videos": [
+  "ekpOSolGdnQ"
+ ],
+ "playlist": "Le vrai prix de l'électricité",
+ "en_tete": "ekpOSolGdnQ",
+ "resultat": {
+  "playlist": {
+   "ekpOSolGdnQ": "ok (Le vrai prix de l'électricité)"
+  },
+  "envoye_le": "2026-12-05T22:25:43.148213+00:00"
+ }
+}

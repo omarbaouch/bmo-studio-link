@@ -1,0 +1,14 @@
+{
+ "action": "commenter",
+ "chaine": "LEVRAIPRIX",
+ "videos": [
+  "ekpOSolGdnQ"
+ ],
+ "commentaire": "Ton prix fixe se termine quand ? Regarde ta dernière facture et dis-le en commentaire 👇",
+ "resultat": {
+  "commentaires": {
+   "ekpOSolGdnQ": "ok"
+  },
+  "envoye_le": "2026-12-05T22:25:46.091962+00:00"
+ }
+}
