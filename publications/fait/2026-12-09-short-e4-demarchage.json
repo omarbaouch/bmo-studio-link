@@ -13,5 +13,13 @@
  "publier_le": "2026-12-09T18:00:00+01:00",
  "forcer_heure": true,
  "format": "short",
- "playlist": "Le vrai prix de l'électricité"
+ "playlist": "Le vrai prix de l'électricité",
+ "resultat": {
+  "id": "jEo0IzzaZWw",
+  "lien": "https://youtu.be/jEo0IzzaZWw",
+  "statut_youtube": "private",
+  "playlist": "ok (Le vrai prix de l'électricité)",
+  "commentaire": "en attente",
+  "envoye_le": "2026-12-05T22:26:48.360906+00:00"
+ }
 }
