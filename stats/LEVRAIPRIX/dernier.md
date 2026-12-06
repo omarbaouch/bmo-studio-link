@@ -1,4 +1,4 @@
-# Le Vrai Prix — 2026-12-06 08:14 UTC
+# Le Vrai Prix — 2026-12-06 14:29 UTC
 
 Abonnés : 13 · vues totales : 14814
 
@@ -35,7 +35,7 @@ Sources de trafic (28 j) : SHORTS 4671, YT_SEARCH 522, ACCUEIL_NAVIGATION(SUBSCR
 | 2026-12-05 | short | 4 000 € d'électricité en un mois : comment c'est possible ?  | 0 |  | 0 s | 0 % |  |  |  |
 | 2026-12-05 | short | Électricité : ta remise de −20 % va finir. Et après ? #short | 0 |  | 0 s | 0 % |  |  |  |
 | 2026-12-05 | short | Facture d'électricité : où vont tes 100 € ? #shorts | 0 |  | 0 s | 0 % |  |  |  |
-| 2026-12-05 | longue | Offre électricité moins chère 2026 : 5 pièges à éviter | 2 |  | 0 s | 0 % |  |  |  |
+| 2026-12-05 | longue | Offre électricité moins chère 2026 : 5 pièges à éviter | 4 |  | 0 s | 0 % |  |  |  |
 | 2026-12-01 | short | Ta cartouche d'encre à 17,95 € : combien le litre ? #shorts | 14 | 30.0 % | 15 s | 63 % | 0 | 150 | 2.0 % |
 | 2026-11-30 | short | Ton beurre : pourquoi il coûte si cher ? #shorts | 1017 | 30.6 % | 12 s | 58 % | 0 | 62 | 6.45 % |
 | 2026-11-22 | short | Promos en ligne : l'Europe a vérifié 314 sites #shorts | 48 | 22.9 % | 9 s | 41 % | 0 | 65 |  |
