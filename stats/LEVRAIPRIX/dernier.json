@@ -1,8 +1,8 @@
 {
  "chaine": "Le Vrai Prix",
- "date": "2026-12-07T08:14:42.263604+00:00",
+ "date": "2026-12-07T17:09:59.302860+00:00",
  "abonnes": 13,
- "vues_totales": 14822,
+ "vues_totales": 14894,
  "autorisations": [
   "youtube",
   "youtube.channel-memberships.creator",
@@ -16,13 +16,89 @@
  ],
  "videos": [
   {
+   "id": "RKIREia0lAA",
+   "titre": "Électricité : ta remise de −20 % va finir. Et après ? #shorts",
+   "publie": "2026-12-07T17:00:33Z",
+   "duree_s": 19,
+   "format": "short",
+   "statut": "public",
+   "vues": 0,
+   "likes": 0,
+   "commentaires": 0,
+   "analytics_28j": null,
+   "miniature_7j": {
+    "impressions": 6,
+    "ctr": 0.0
+   }
+  },
+  {
+   "id": "q-dEa9luPU8",
+   "titre": "Péages : combien de plus au 1er février 2027 ? #shorts",
+   "publie": "2026-12-07T09:23:45Z",
+   "duree_s": 25,
+   "format": "short",
+   "statut": "private",
+   "vues": 0,
+   "likes": 0,
+   "commentaires": 0,
+   "analytics_28j": null
+  },
+  {
+   "id": "P03g3U6irKM",
+   "titre": "Ta bouteille de vin à 5 € : combien de taxe sur l'alcool ? #shorts",
+   "publie": "2026-12-07T09:23:40Z",
+   "duree_s": 23,
+   "format": "short",
+   "statut": "private",
+   "vues": 0,
+   "likes": 0,
+   "commentaires": 0,
+   "analytics_28j": null
+  },
+  {
+   "id": "xfoZY5w8nq4",
+   "titre": "Mutuelle 2027 : combien de plus pour toi ? #shorts",
+   "publie": "2026-12-07T09:23:35Z",
+   "duree_s": 25,
+   "format": "short",
+   "statut": "private",
+   "vues": 0,
+   "likes": 0,
+   "commentaires": 0,
+   "analytics_28j": null
+  },
+  {
+   "id": "_GJb-yXTVFs",
+   "titre": "Ton passe Navigo coûte vraiment combien ? #shorts",
+   "publie": "2026-12-07T09:23:29Z",
+   "duree_s": 29,
+   "format": "short",
+   "statut": "private",
+   "vues": 0,
+   "likes": 0,
+   "commentaires": 0,
+   "analytics_28j": null
+  },
+  {
+   "id": "9d0j0U4EDmM",
+   "titre": "Gaz : encore +5,8 % en décembre. Combien pour toi ? #shorts",
+   "publie": "2026-12-07T09:23:24Z",
+   "duree_s": 26,
+   "format": "short",
+   "statut": "private",
+   "vues": 0,
+   "likes": 0,
+   "commentaires": 0,
+   "analytics_28j": null
+  },
+  {
    "id": "OMzVTofaFZw",
    "titre": "Facture d'électricité : où vont tes 100 € ? #shorts",
    "publie": "2026-12-06T17:00:04Z",
    "duree_s": 20,
    "format": "short",
    "statut": "public",
-   "vues": 179,
+   "vues": 304,
    "likes": 0,
    "commentaires": 1,
    "analytics_28j": null,
@@ -112,22 +188,6 @@
    }
   },
   {
-   "id": "RKIREia0lAA",
-   "titre": "Électricité : ta remise de −20 % va finir. Et après ? #shorts",
-   "publie": "2026-12-05T22:26:36Z",
-   "duree_s": 19,
-   "format": "short",
-   "statut": "private",
-   "vues": 0,
-   "likes": 0,
-   "commentaires": 0,
-   "analytics_28j": null,
-   "miniature_7j": {
-    "impressions": 6,
-    "ctr": 0.0
-   }
-  },
-  {
    "id": "ekpOSolGdnQ",
    "titre": "Offre électricité moins chère 2026 : 5 pièges à éviter",
    "publie": "2026-12-05T22:25:21Z",
@@ -168,8 +228,8 @@
     "pct": 27.3
    },
    "miniature_7j": {
-    "impressions": 164,
-    "ctr": 1.83
+    "impressions": 182,
+    "ctr": 1.65
    }
   },
   {
@@ -195,8 +255,8 @@
     "pct": 30.6
    },
    "miniature_7j": {
-    "impressions": 75,
-    "ctr": 5.33
+    "impressions": 81,
+    "ctr": 4.94
    }
   },
   {
@@ -249,7 +309,7 @@
     "pct": 20.4
    },
    "miniature_7j": {
-    "impressions": 55,
+    "impressions": 56,
     "ctr": 0.0
    }
   },
@@ -276,7 +336,7 @@
     "pct": 7.1
    },
    "miniature_7j": {
-    "impressions": 56,
+    "impressions": 58,
     "ctr": 0.0
    }
   },
@@ -303,8 +363,8 @@
     "pct": 24.8
    },
    "miniature_7j": {
-    "impressions": 87,
-    "ctr": 3.45
+    "impressions": 90,
+    "ctr": 3.33
    }
   },
   {
@@ -357,8 +417,8 @@
     "pct": 28.3
    },
    "miniature_7j": {
-    "impressions": 68,
-    "ctr": 2.94
+    "impressions": 74,
+    "ctr": 2.7
    }
   },
   {
@@ -411,8 +471,8 @@
     "pct": 26.5
    },
    "miniature_7j": {
-    "impressions": 115,
-    "ctr": 0.87
+    "impressions": 119,
+    "ctr": 0.84
    }
   },
   {
@@ -465,7 +525,7 @@
     "pct": 24.0
    },
    "miniature_7j": {
-    "impressions": 36,
+    "impressions": 39,
     "ctr": 0.0
    }
   },
@@ -608,8 +668,8 @@
     "pct": 46.2
    },
    "miniature_7j": {
-    "impressions": 26,
-    "ctr": 7.69
+    "impressions": 27,
+    "ctr": 7.41
    }
   },
   {
@@ -662,7 +722,7 @@
     "pct": 21.7
    },
    "miniature_7j": {
-    "impressions": 21,
+    "impressions": 25,
     "ctr": 0.0
    }
   },
@@ -689,7 +749,7 @@
     "pct": 15.2
    },
    "miniature_7j": {
-    "impressions": 10,
+    "impressions": 13,
     "ctr": 0.0
    }
   },
@@ -770,7 +830,7 @@
     "pct": 37.5
    },
    "miniature_7j": {
-    "impressions": 11,
+    "impressions": 13,
     "ctr": 0.0
    }
   },
@@ -894,8 +954,8 @@
     "pct": 25.3
    },
    "miniature_7j": {
-    "impressions": 18,
-    "ctr": 5.56
+    "impressions": 19,
+    "ctr": 5.26
    }
   },
   {
@@ -1069,7 +1129,7 @@
    },
    "depuis_shorts": "indisponible (400)",
    "miniature_7j": {
-    "impressions": 5,
+    "impressions": 6,
     "ctr": 0.0
    }
   },
@@ -1096,7 +1156,7 @@
     "pct": 66.7
    },
    "miniature_7j": {
-    "impressions": 5,
+    "impressions": 6,
     "ctr": 0.0
    }
   },
@@ -1150,7 +1210,7 @@
     "pct": 33.3
    },
    "miniature_7j": {
-    "impressions": 6,
+    "impressions": 7,
     "ctr": 0.0
    }
   },
@@ -1177,8 +1237,8 @@
     "pct": 36.4
    },
    "miniature_7j": {
-    "impressions": 42,
-    "ctr": 2.38
+    "impressions": 48,
+    "ctr": 2.08
    }
   },
   {
@@ -1204,7 +1264,7 @@
     "pct": 50.0
    },
    "miniature_7j": {
-    "impressions": 54,
+    "impressions": 59,
     "ctr": 0.0
    }
   },
@@ -1231,7 +1291,7 @@
     "pct": 33.3
    },
    "miniature_7j": {
-    "impressions": 18,
+    "impressions": 19,
     "ctr": 0.0
    }
   },
@@ -1248,141 +1308,6 @@
    "analytics_28j": null,
    "miniature_7j": {
     "impressions": 4,
-    "ctr": 0.0
-   }
-  },
-  {
-   "id": "8D9MZnwk9TI",
-   "titre": "Combien de cabosses pour UNE tablette de chocolat ? #shorts",
-   "publie": "2026-11-05T17:00:18Z",
-   "duree_s": 23,
-   "format": "short",
-   "statut": "public",
-   "vues": 40,
-   "likes": 1,
-   "commentaires": 1,
-   "analytics_28j": {
-    "views": 15,
-    "estimatedMinutesWatched": 1,
-    "averageViewDuration": 10,
-    "averageViewPercentage": 47.02,
-    "subscribersGained": 0
-   },
-   "restes": {
-    "vues": 15,
-    "engagees": 8,
-    "pct": 53.3
-   },
-   "miniature_7j": {
-    "impressions": 19,
-    "ctr": 15.79
-   }
-  },
-  {
-   "id": "UNWiKsFz5tQ",
-   "titre": "Sur ton gazole, tu paies une taxe… sur une taxe ? #shorts",
-   "publie": "2026-11-05T15:00:27Z",
-   "duree_s": 20,
-   "format": "short",
-   "statut": "public",
-   "vues": 150,
-   "likes": 4,
-   "commentaires": 1,
-   "analytics_28j": {
-    "views": 1,
-    "estimatedMinutesWatched": 0,
-    "averageViewDuration": 0,
-    "averageViewPercentage": 0,
-    "subscribersGained": 0
-   },
-   "restes": {
-    "vues": 1,
-    "engagees": 0,
-    "pct": 0.0
-   },
-   "miniature_7j": {
-    "impressions": 11,
-    "ctr": 0.0
-   }
-  },
-  {
-   "id": "MJeQRiAzbcc",
-   "titre": "Sur un paquet de cigarettes, l'État prend combien ? #shorts",
-   "publie": "2026-11-05T12:00:34Z",
-   "duree_s": 22,
-   "format": "short",
-   "statut": "public",
-   "vues": 996,
-   "likes": 26,
-   "commentaires": 1,
-   "analytics_28j": {
-    "views": 42,
-    "estimatedMinutesWatched": 4,
-    "averageViewDuration": 11,
-    "averageViewPercentage": 52.96999999999999,
-    "subscribersGained": 0
-   },
-   "restes": {
-    "vues": 42,
-    "engagees": 19,
-    "pct": 45.2
-   },
-   "miniature_7j": {
-    "impressions": 136,
-    "ctr": 1.47
-   }
-  },
-  {
-   "id": "IpMxddMvUNo",
-   "titre": "Ta tablette de chocolat est taxée à combien ? #shorts",
-   "publie": "2026-11-05T11:30:39Z",
-   "duree_s": 24,
-   "format": "short",
-   "statut": "public",
-   "vues": 252,
-   "likes": 6,
-   "commentaires": 1,
-   "analytics_28j": {
-    "views": 2,
-    "estimatedMinutesWatched": 0,
-    "averageViewDuration": 0,
-    "averageViewPercentage": 0,
-    "subscribersGained": 0
-   },
-   "restes": {
-    "vues": 2,
-    "engagees": 0,
-    "pct": 0.0
-   },
-   "miniature_7j": {
-    "impressions": 16,
-    "ctr": 0.0
-   }
-  },
-  {
-   "id": "dyXoRT_LJgs",
-   "titre": "Le baril baisse… pourquoi pas ton plein ? #shorts",
-   "publie": "2026-11-05T07:00:19Z",
-   "duree_s": 21,
-   "format": "short",
-   "statut": "public",
-   "vues": 392,
-   "likes": 5,
-   "commentaires": 1,
-   "analytics_28j": {
-    "views": 8,
-    "estimatedMinutesWatched": 0,
-    "averageViewDuration": 9,
-    "averageViewPercentage": 46.36,
-    "subscribersGained": 0
-   },
-   "restes": {
-    "vues": 8,
-    "engagees": 3,
-    "pct": 37.5
-   },
-   "miniature_7j": {
-    "impressions": 13,
     "ctr": 0.0
    }
   },
@@ -1410,6 +1335,33 @@
    },
    "miniature_7j": {
     "impressions": 10,
+    "ctr": 0.0
+   }
+  },
+  {
+   "id": "oZkhFJlGoTg",
+   "titre": "Le négociant garde combien sur ta tablette de chocolat ? #shorts",
+   "publie": "2026-11-07T11:30:08Z",
+   "duree_s": 24,
+   "format": "short",
+   "statut": "public",
+   "vues": 112,
+   "likes": 2,
+   "commentaires": 1,
+   "analytics_28j": {
+    "views": 3,
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 12,
+    "averageViewPercentage": 51.21,
+    "subscribersGained": 0
+   },
+   "restes": {
+    "vues": 3,
+    "engagees": 2,
+    "pct": 66.7
+   },
+   "miniature_7j": {
+    "impressions": 6,
     "ctr": 0.0
    }
   },
@@ -1457,6 +1409,33 @@
    }
   },
   {
+   "id": "8D9MZnwk9TI",
+   "titre": "Combien de cabosses pour UNE tablette de chocolat ? #shorts",
+   "publie": "2026-11-05T17:00:18Z",
+   "duree_s": 23,
+   "format": "short",
+   "statut": "public",
+   "vues": 40,
+   "likes": 1,
+   "commentaires": 1,
+   "analytics_28j": {
+    "views": 15,
+    "estimatedMinutesWatched": 1,
+    "averageViewDuration": 10,
+    "averageViewPercentage": 47.02,
+    "subscribersGained": 0
+   },
+   "restes": {
+    "vues": 15,
+    "engagees": 8,
+    "pct": 53.3
+   },
+   "miniature_7j": {
+    "impressions": 24,
+    "ctr": 16.67
+   }
+  },
+  {
    "id": "MJeQRiAzbcc",
    "titre": "Sur un paquet de cigarettes, l'État prend combien ? #shorts",
    "publie": "2026-11-05T12:00:34Z",
@@ -1479,8 +1458,35 @@
     "pct": 45.2
    },
    "miniature_7j": {
-    "impressions": 136,
-    "ctr": 1.47
+    "impressions": 172,
+    "ctr": 2.91
+   }
+  },
+  {
+   "id": "IpMxddMvUNo",
+   "titre": "Ta tablette de chocolat est taxée à combien ? #shorts",
+   "publie": "2026-11-05T11:30:39Z",
+   "duree_s": 24,
+   "format": "short",
+   "statut": "public",
+   "vues": 252,
+   "likes": 6,
+   "commentaires": 1,
+   "analytics_28j": {
+    "views": 2,
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "subscribersGained": 0
+   },
+   "restes": {
+    "vues": 2,
+    "engagees": 0,
+    "pct": 0.0
+   },
+   "miniature_7j": {
+    "impressions": 16,
+    "ctr": 0.0
    }
   },
   {
@@ -1533,7 +1539,7 @@
     "pct": 0.0
    },
    "miniature_7j": {
-    "impressions": 18,
+    "impressions": 19,
     "ctr": 0.0
    }
   },
@@ -1565,6 +1571,49 @@
    }
   },
   {
+   "id": "jebxeimH8q0",
+   "titre": "L'État prend combien sur ta baguette ? #shorts",
+   "publie": "2026-11-04T11:31:54Z",
+   "duree_s": 25,
+   "format": "short",
+   "statut": "public",
+   "vues": 174,
+   "likes": 3,
+   "commentaires": 1,
+   "analytics_28j": null,
+   "miniature_7j": {
+    "impressions": 5,
+    "ctr": 0.0
+   }
+  },
+  {
+   "id": "pL592TRDLqY",
+   "titre": "Ta tablette de chocolat : combien pour le planteur ? #shorts",
+   "publie": "2026-11-04T10:01:39Z",
+   "duree_s": 28,
+   "format": "short",
+   "statut": "public",
+   "vues": 747,
+   "likes": 15,
+   "commentaires": 1,
+   "analytics_28j": {
+    "views": 15,
+    "estimatedMinutesWatched": 2,
+    "averageViewDuration": 28,
+    "averageViewPercentage": 100.97,
+    "subscribersGained": 0
+   },
+   "restes": {
+    "vues": 15,
+    "engagees": 5,
+    "pct": 33.3
+   },
+   "miniature_7j": {
+    "impressions": 52,
+    "ctr": 0.0
+   }
+  },
+  {
    "id": "HoJhClpTWE4",
    "titre": "Sur ton plein de 50 litres, l'État prend combien ? #shorts",
    "publie": "2026-11-04T07:00:12Z",
@@ -1576,7 +1625,7 @@
    "commentaires": 3,
    "analytics_28j": null,
    "miniature_7j": {
-    "impressions": 6,
+    "impressions": 8,
     "ctr": 0.0
    }
   },
@@ -1710,7 +1759,7 @@
     "pct": 14.3
    },
    "miniature_7j": {
-    "impressions": 9,
+    "impressions": 10,
     "ctr": 0.0
    }
   },
@@ -1721,7 +1770,7 @@
    "duree_s": 465,
    "format": "longue",
    "statut": "public",
-   "vues": 186,
+   "vues": 188,
    "likes": 3,
    "commentaires": 1,
    "analytics_28j": {
@@ -1860,8 +1909,8 @@
    },
    "depuis_shorts": "indisponible (400)",
    "miniature_7j": {
-    "impressions": 175,
-    "ctr": 4.0
+    "impressions": 192,
+    "ctr": 3.65
    }
   },
   {
@@ -1930,7 +1979,7 @@
     "pct": 50.0
    },
    "miniature_7j": {
-    "impressions": 14,
+    "impressions": 15,
     "ctr": 0.0
    }
   },
@@ -1957,7 +2006,7 @@
     "pct": 0.0
    },
    "miniature_7j": {
-    "impressions": 9,
+    "impressions": 10,
     "ctr": 0.0
    }
   },
@@ -2172,7 +2221,7 @@
    },
    "depuis_shorts": "indisponible (400)",
    "miniature_7j": {
-    "impressions": 57,
+    "impressions": 62,
     "ctr": 0.0
    }
   }
@@ -2191,26 +2240,27 @@
   "PLAYLIST": 1
  },
  "monetisation": {
-  "vues_shorts_90j": 14360,
+  "vues_shorts_90j": 14358,
   "heures_longues_365j": 15.5
  },
  "reporting": {
-  "rapports_disponibles": 9
+  "rapports_disponibles": 10
  },
  "pilotage": {
   "evolution_24h": {
    "depuis": "2026-12-06",
    "abonnes": 0,
-   "vues": 8
+   "vues": 80
   },
   "evolution_7j": {
    "depuis": "2026-11-30",
    "abonnes": 0,
-   "vues": 1059
+   "vues": 1131
   },
   "shorts_par_jour_7j": {
    "2026-12-01": 1,
-   "2026-12-06": 1
+   "2026-12-06": 1,
+   "2026-12-07": 1
   },
   "doublons": [
    [
@@ -2227,6 +2277,18 @@
    ],
    [
     {
+     "id": "oZkhFJlGoTg",
+     "titre": "Le négociant garde combien sur ta tablette de chocolat ? #shorts",
+     "vues": 112
+    },
+    {
+     "id": "oZkhFJlGoTg",
+     "titre": "Le négociant garde combien sur ta tablette de chocolat ? #shorts",
+     "vues": 112
+    }
+   ],
+   [
+    {
      "id": "wkDQjDh_x0w",
      "titre": "Pourquoi ton chocolat fait « clac » quand tu le casses ? #shorts",
      "vues": 287
@@ -2247,18 +2309,6 @@
      "id": "acj5ofisw5k",
      "titre": "Ton jean à 100 € : combien pour l'ouvrière ? #shorts",
      "vues": 121
-    }
-   ],
-   [
-    {
-     "id": "MJeQRiAzbcc",
-     "titre": "Sur un paquet de cigarettes, l'État prend combien ? #shorts",
-     "vues": 996
-    },
-    {
-     "id": "MJeQRiAzbcc",
-     "titre": "Sur un paquet de cigarettes, l'État prend combien ? #shorts",
-     "vues": 996
     }
    ]
   ],
