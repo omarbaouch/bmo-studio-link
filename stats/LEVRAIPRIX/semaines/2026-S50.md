@@ -1,4 +1,4 @@
-# Le Vrai Prix — 2026-12-07 06:39 UTC
+# Le Vrai Prix — 2026-12-07 08:14 UTC
 
 Abonnés : 13 · vues totales : 14822
 
@@ -28,7 +28,7 @@ Sources de trafic (28 j) : SHORTS 3977, YT_SEARCH 503, ACCUEIL_NAVIGATION(SUBSCR
 
 | Publiée | Format | Titre | Vues | Restés | Durée moy. | % regardé | Abonnés + | Impressions 7 j | Clic |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-06 | short | Facture d'électricité : où vont tes 100 € ? #shorts | 171 |  | 0 s | 0 % |  | 6 |  |
+| 2026-12-06 | short | Facture d'électricité : où vont tes 100 € ? #shorts | 179 |  | 0 s | 0 % |  | 6 |  |
 | 2026-12-05 | short | Prix de l'électricité qui change toutes les heures : danger  | 0 |  | 0 s | 0 % |  | 7 |  |
 | 2026-12-05 | short | Ton vieux contrat d'électricité te coûte combien ? #shorts | 0 |  | 0 s | 0 % |  | 7 |  |
 | 2026-12-05 | short | Un jour rouge Tempo, ton kWh coûte combien ? #shorts | 0 |  | 0 s | 0 % |  | 8 |  |
