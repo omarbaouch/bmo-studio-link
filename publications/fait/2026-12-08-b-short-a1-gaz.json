@@ -15,5 +15,13 @@
  "commentaire": "Toi, tu es en prix fixe ou indexé ? 👇 Abonne-toi : chaque jour, un nouveau vrai prix.",
  "publier_le": "2026-12-08T12:30:00+01:00",
  "forcer_heure": true,
- "playlist": "Le vrai prix — Shorts"
+ "playlist": "Le vrai prix — Shorts",
+ "resultat": {
+  "id": "9d0j0U4EDmM",
+  "lien": "https://youtu.be/9d0j0U4EDmM",
+  "statut_youtube": "private",
+  "playlist": "ok (Le vrai prix — Shorts)",
+  "commentaire": "en attente",
+  "envoye_le": "2026-12-07T09:23:26.939682+00:00"
+ }
 }
