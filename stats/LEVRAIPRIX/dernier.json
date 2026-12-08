@@ -1,6 +1,6 @@
 {
  "chaine": "Le Vrai Prix",
- "date": "2026-12-08T08:15:14.876888+00:00",
+ "date": "2026-12-08T16:49:42.054603+00:00",
  "abonnes": 13,
  "vues_totales": 15208,
  "autorisations": [
@@ -16,13 +16,25 @@
  ],
  "videos": [
   {
+   "id": "9d0j0U4EDmM",
+   "titre": "Gaz : encore +5,8 % en décembre. Combien pour toi ? #shorts",
+   "publie": "2026-12-08T11:30:33Z",
+   "duree_s": 26,
+   "format": "short",
+   "statut": "public",
+   "vues": 65,
+   "likes": 2,
+   "commentaires": 0,
+   "analytics_28j": null
+  },
+  {
    "id": "RKIREia0lAA",
    "titre": "Électricité : ta remise de −20 % va finir. Et après ? #shorts",
    "publie": "2026-12-07T17:00:33Z",
    "duree_s": 19,
    "format": "short",
    "statut": "public",
-   "vues": 26,
+   "vues": 28,
    "likes": 0,
    "commentaires": 1,
    "analytics_28j": null,
@@ -80,25 +92,13 @@
    "analytics_28j": null
   },
   {
-   "id": "9d0j0U4EDmM",
-   "titre": "Gaz : encore +5,8 % en décembre. Combien pour toi ? #shorts",
-   "publie": "2026-12-07T09:23:24Z",
-   "duree_s": 26,
-   "format": "short",
-   "statut": "private",
-   "vues": 0,
-   "likes": 0,
-   "commentaires": 0,
-   "analytics_28j": null
-  },
-  {
    "id": "OMzVTofaFZw",
    "titre": "Facture d'électricité : où vont tes 100 € ? #shorts",
    "publie": "2026-12-06T17:00:04Z",
    "duree_s": 20,
    "format": "short",
    "statut": "public",
-   "vues": 409,
+   "vues": 438,
    "likes": 0,
    "commentaires": 1,
    "analytics_28j": null,
@@ -2273,7 +2273,8 @@
   },
   "shorts_par_jour_7j": {
    "2026-12-06": 1,
-   "2026-12-07": 1
+   "2026-12-07": 1,
+   "2026-12-08": 1
   },
   "doublons": [
    [
