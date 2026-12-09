@@ -1,15 +1,15 @@
-# Le Vrai Prix — 2026-12-09 08:14 UTC
+# Le Vrai Prix — 2026-12-09 19:03 UTC
 
-Abonnés : 13 · vues totales : 15513
+Abonnés : 13 · vues totales : 15571
 
 ## Pilotage de la chaîne
 
 - ⚠️ 4 Short(s) en double : à passer en privé (le moins vu de chaque paire, liste plus bas)
 - ⚠️ Aucun abonné gagné en 7 jours
 
-- Sur 24 h : +0 abonnés, +305 vues (depuis le 2026-12-08)
-- Sur 7 jours : +0 abonnés, +816 vues (depuis le 2026-12-02)
-- Shorts publiés par jour : 12-06 1, 12-07 1, 12-08 2
+- Sur 24 h : +0 abonnés, +363 vues (depuis le 2026-12-08)
+- Sur 7 jours : +0 abonnés, +874 vues (depuis le 2026-12-02)
+- Shorts publiés par jour : 12-06 1, 12-07 1, 12-08 2, 12-09 2
 
 **Seuils de monétisation** (il faut les abonnés ET l'un des deux autres)
 
@@ -28,18 +28,18 @@ Sources de trafic (28 j) : SHORTS 3867, YT_SEARCH 468, ACCUEIL_NAVIGATION(SUBSCR
 
 | Publiée | Format | Titre | Vues | Restés | Durée moy. | % regardé | Abonnés + | Impressions 7 j | Clic |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 | short | 4 000 € d'électricité en un mois : comment c'est possible ?  | 101 |  | 0 s | 0 % |  | 8 |  |
-| 2026-12-08 | short | Gaz : encore +5,8 % en décembre. Combien pour toi ? #shorts | 115 |  | 0 s | 0 % |  |  |  |
-| 2026-12-07 | short | Électricité : ta remise de −20 % va finir. Et après ? #short | 33 |  | 0 s | 0 % |  | 13 |  |
+| 2026-12-09 | short | Un vendeur d'électricité t'appelle ? Raccroche. #shorts | 21 |  | 0 s | 0 % |  | 8 |  |
+| 2026-12-09 | short | Ton passe Navigo coûte vraiment combien ? #shorts | 202 |  | 0 s | 0 % |  |  |  |
+| 2026-12-08 | short | 4 000 € d'électricité en un mois : comment c'est possible ?  | 112 |  | 0 s | 0 % |  | 8 |  |
+| 2026-12-08 | short | Gaz : encore +5,8 % en décembre. Combien pour toi ? #shorts | 189 |  | 0 s | 0 % |  |  |  |
+| 2026-12-07 | short | Électricité : ta remise de −20 % va finir. Et après ? #short | 34 |  | 0 s | 0 % |  | 13 |  |
 | 2026-12-07 | short | Péages : combien de plus au 1er février 2027 ? #shorts | 1 |  | 0 s | 0 % |  |  |  |
 | 2026-12-07 | short | Ta bouteille de vin à 5 € : combien de taxe sur l'alcool ? # | 1 |  | 0 s | 0 % |  |  |  |
 | 2026-12-07 | short | Mutuelle 2027 : combien de plus pour toi ? #shorts | 1 |  | 0 s | 0 % |  |  |  |
-| 2026-12-07 | short | Ton passe Navigo coûte vraiment combien ? #shorts | 1 |  | 0 s | 0 % |  |  |  |
 | 2026-12-06 | short | Facture d'électricité : où vont tes 100 € ? #shorts | 446 | 13.7 % | 11 s | 59 % | 0 | 27 |  |
 | 2026-12-05 | short | Prix de l'électricité qui change toutes les heures : danger  | 0 |  | 0 s | 0 % |  | 7 |  |
 | 2026-12-05 | short | Ton vieux contrat d'électricité te coûte combien ? #shorts | 1 |  | 0 s | 0 % |  | 7 |  |
 | 2026-12-05 | short | Un jour rouge Tempo, ton kWh coûte combien ? #shorts | 1 |  | 0 s | 0 % |  | 8 |  |
-| 2026-12-05 | short | Un vendeur d'électricité t'appelle ? Raccroche. #shorts | 1 |  | 0 s | 0 % |  | 8 |  |
 | 2026-12-05 | longue | Offre électricité moins chère 2026 : 5 pièges à éviter | 6 |  | 233 s | 34 % | 0 | 225 |  |
 | 2026-12-01 | short | Ta cartouche d'encre à 17,95 € : combien le litre ? #shorts | 14 | 21.4 % | 15 s | 63 % | 0 | 204 | 1.47 % |
 | 2026-11-30 | short | Ton beurre : pourquoi il coûte si cher ? #shorts | 1020 | 30.5 % | 12 s | 58 % | 0 | 98 | 4.08 % |
@@ -50,7 +50,7 @@ Sources de trafic (28 j) : SHORTS 3867, YT_SEARCH 468, ACCUEIL_NAVIGATION(SUBSCR
 | 2026-11-18 | short | Ta place de cinéma : qui touche quoi ? #shorts | 83 | 22.9 % | 8 s | 38 % | 0 | 43 |  |
 | 2026-11-16 | short | L'eau en bouteille, combien de fois plus chère ? #shorts | 468 | 28.3 % | 12 s | 55 % | 0 | 83 | 2.41 % |
 | 2026-11-15 | short | Ton livre à 20 € : combien pour l'auteur ? #shorts | 648 | 26.9 % | 17 s | 74 % | 0 | 47 |  |
-| 2026-11-15 | short | Ta boîte de Doliprane à 2,18 € : qui touche quoi ? #shorts | 407 | 26.5 % | 22 s | 102 % | 0 | 120 |  |
+| 2026-11-15 | short | Ta boîte de Doliprane à 2,18 € : qui touche quoi ? #shorts | 409 | 26.5 % | 22 s | 102 % | 0 | 120 |  |
 | 2026-11-14 | short | Ton steak haché : combien pour l'éleveur ? #shorts | 521 | 28.2 % | 17 s | 71 % | 0 | 43 | 2.33 % |
 | 2026-11-13 | short | Tes lunettes à 300 € : qui paie vraiment ? #shorts | 242 | 24.0 % | 12 s | 57 % | 0 | 30 |  |
 | 2026-11-12 | short | Ta brique de lait : qui garde l'argent ? #shorts | 20 | 25.0 % | 16 s | 72 % | 0 | 17 |  |
@@ -110,10 +110,10 @@ Sources de trafic (28 j) : SHORTS 3867, YT_SEARCH 468, ACCUEIL_NAVIGATION(SUBSCR
 
 « Restés » = vues engagées / vues (qui n'a pas balayé le Short). Chaîne : 26.9 % sur 10 Shorts de 50 vues et plus. Repère : les Shorts qui décollent sont à 70 % et plus.
 
-Shorts : moyenne 201 vues. Au-dessus de la moyenne (formats à refaire) : « Ton café en capsule, tu le paies combien au kilo ? » (1137); « Ton beurre : pourquoi il coûte si cher ? #shorts » (1020); « Sur un paquet de cigarettes, l'État prend combien  » (996); « Ton plein se joue à 5 000 km d'ici ? #shorts » (978); « Ta tablette de chocolat : combien pour le planteur » (747); « Le vrai prix du blé dans ta baguette ? #shorts » (674); « Ton livre à 20 € : combien pour l'auteur ? #shorts » (648); « Le goût du chocolat, il vient d'où ? #shorts » (642); « Ton steak haché : combien pour l'éleveur ? #shorts » (521); « Ton pain cuit à combien de degrés ? #shorts » (479); « L'eau en bouteille, combien de fois plus chère ? # » (468); « Facture d'électricité : où vont tes 100 € ? #short » (446); « Ta boîte de Doliprane à 2,18 € : qui touche quoi ? » (407); « Un iPhone coûte combien à fabriquer ? #shorts » (405); « La baguette à 29 centimes : qui paie vraiment ? #s » (356); « Ta station gagne combien sur ton litre ? #shorts » (298); « Pourquoi ton chocolat fait « clac » quand tu le ca » (287); « Pourquoi ton chocolat fait « clac » quand tu le ca » (287); « 3 gestes pour payer ton plein moins cher #shorts » (252); « Ta tablette de chocolat est taxée à combien ? #sho » (252); « Tes lunettes à 300 € : qui paie vraiment ? #shorts » (242); « Combien de pâte crue pour UNE baguette ? #shorts » (216); « Pourquoi le gazole coûte plus cher que l'essence ? » (204)
+Shorts : moyenne 205 vues. Au-dessus de la moyenne (formats à refaire) : « Ton café en capsule, tu le paies combien au kilo ? » (1137); « Ton beurre : pourquoi il coûte si cher ? #shorts » (1020); « Sur un paquet de cigarettes, l'État prend combien  » (996); « Ton plein se joue à 5 000 km d'ici ? #shorts » (978); « Ta tablette de chocolat : combien pour le planteur » (747); « Le vrai prix du blé dans ta baguette ? #shorts » (674); « Ton livre à 20 € : combien pour l'auteur ? #shorts » (648); « Le goût du chocolat, il vient d'où ? #shorts » (642); « Ton steak haché : combien pour l'éleveur ? #shorts » (521); « Ton pain cuit à combien de degrés ? #shorts » (479); « L'eau en bouteille, combien de fois plus chère ? # » (468); « Facture d'électricité : où vont tes 100 € ? #short » (446); « Ta boîte de Doliprane à 2,18 € : qui touche quoi ? » (409); « Un iPhone coûte combien à fabriquer ? #shorts » (405); « La baguette à 29 centimes : qui paie vraiment ? #s » (356); « Ta station gagne combien sur ton litre ? #shorts » (298); « Pourquoi ton chocolat fait « clac » quand tu le ca » (287); « Pourquoi ton chocolat fait « clac » quand tu le ca » (287); « 3 gestes pour payer ton plein moins cher #shorts » (252); « Ta tablette de chocolat est taxée à combien ? #sho » (252); « Tes lunettes à 300 € : qui paie vraiment ? #shorts » (242); « Combien de pâte crue pour UNE baguette ? #shorts » (216)
 
 ### D'où viennent les vues des vidéos longues (depuis la sortie)
-- « Offre électricité moins chère 2026 : 5 pièges à éviter » : YT_SEARCH 2, RELATED_VIDEO 2, NO_LINK_OTHER 0
+- « Offre électricité moins chère 2026 : 5 pièges à éviter » : YT_SEARCH 2, RELATED_VIDEO 2, EXT_URL 1, NO_LINK_OTHER 0
 - « Black Friday 2026 : repérer une fausse promo en 3 réfle » : YT_SEARCH 12, RELATED_VIDEO 4, YT_CHANNEL 2, ACCUEIL_NAVIGATION(SUBSCRIBER) 1, NO_LINK_OTHER 0
 - « Café en capsule : 3 fois plus cher que le moulu ? » : ACCUEIL_NAVIGATION(SUBSCRIBER) 18, RELATED_VIDEO 13, YT_SEARCH 9, YT_CHANNEL 5, YT_OTHER_PAGE 2, SHORTS_CONTENT_LINKS 1, NO_LINK_OTHER 0
 - « Le cacao a perdu près de 60 %… et ta tablette ? » : RELATED_VIDEO 120, ACCUEIL_NAVIGATION(SUBSCRIBER) 39, YT_SEARCH 14, NO_LINK_OTHER 7, YT_OTHER_PAGE 2, EXT_URL 2, YT_CHANNEL 1, PLAYLIST 1, SHORTS_CONTENT_LINKS 1

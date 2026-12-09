@@ -1,8 +1,8 @@
 {
  "chaine": "Le Vrai Prix",
- "date": "2026-12-09T08:14:21.256391+00:00",
+ "date": "2026-12-09T19:03:49.975647+00:00",
  "abonnes": 13,
- "vues_totales": 15513,
+ "vues_totales": 15571,
  "autorisations": [
   "youtube",
   "youtube.channel-memberships.creator",
@@ -16,13 +16,41 @@
  ],
  "videos": [
   {
+   "id": "jEo0IzzaZWw",
+   "titre": "Un vendeur d'électricité t'appelle ? Raccroche. #shorts",
+   "publie": "2026-12-09T17:00:38Z",
+   "duree_s": 19,
+   "format": "short",
+   "statut": "public",
+   "vues": 21,
+   "likes": 0,
+   "commentaires": 0,
+   "analytics_28j": null,
+   "miniature_7j": {
+    "impressions": 8,
+    "ctr": 0.0
+   }
+  },
+  {
+   "id": "_GJb-yXTVFs",
+   "titre": "Ton passe Navigo coûte vraiment combien ? #shorts",
+   "publie": "2026-12-09T11:30:03Z",
+   "duree_s": 29,
+   "format": "short",
+   "statut": "public",
+   "vues": 202,
+   "likes": 0,
+   "commentaires": 0,
+   "analytics_28j": null
+  },
+  {
    "id": "z0qf6868Tjg",
    "titre": "4 000 € d'électricité en un mois : comment c'est possible ? #shorts",
    "publie": "2026-12-08T17:00:41Z",
    "duree_s": 19,
    "format": "short",
    "statut": "public",
-   "vues": 101,
+   "vues": 112,
    "likes": 0,
    "commentaires": 1,
    "analytics_28j": null,
@@ -38,7 +66,7 @@
    "duree_s": 26,
    "format": "short",
    "statut": "public",
-   "vues": 115,
+   "vues": 189,
    "likes": 2,
    "commentaires": 1,
    "analytics_28j": null
@@ -50,7 +78,7 @@
    "duree_s": 19,
    "format": "short",
    "statut": "public",
-   "vues": 33,
+   "vues": 34,
    "likes": 0,
    "commentaires": 1,
    "analytics_28j": null,
@@ -88,18 +116,6 @@
    "titre": "Mutuelle 2027 : combien de plus pour toi ? #shorts",
    "publie": "2026-12-07T09:23:35Z",
    "duree_s": 25,
-   "format": "short",
-   "statut": "private",
-   "vues": 1,
-   "likes": 0,
-   "commentaires": 0,
-   "analytics_28j": null
-  },
-  {
-   "id": "_GJb-yXTVFs",
-   "titre": "Ton passe Navigo coûte vraiment combien ? #shorts",
-   "publie": "2026-12-07T09:23:29Z",
-   "duree_s": 29,
    "format": "short",
    "statut": "private",
    "vues": 1,
@@ -183,22 +199,6 @@
    }
   },
   {
-   "id": "jEo0IzzaZWw",
-   "titre": "Un vendeur d'électricité t'appelle ? Raccroche. #shorts",
-   "publie": "2026-12-05T22:26:45Z",
-   "duree_s": 19,
-   "format": "short",
-   "statut": "private",
-   "vues": 1,
-   "likes": 0,
-   "commentaires": 0,
-   "analytics_28j": null,
-   "miniature_7j": {
-    "impressions": 8,
-    "ctr": 0.0
-   }
-  },
-  {
    "id": "ekpOSolGdnQ",
    "titre": "Offre électricité moins chère 2026 : 5 pièges à éviter",
    "publie": "2026-12-05T22:25:21Z",
@@ -223,6 +223,7 @@
    "sources": {
     "YT_SEARCH": 2,
     "RELATED_VIDEO": 2,
+    "EXT_URL": 1,
     "NO_LINK_OTHER": 0
    },
    "depuis_shorts": "indisponible (400)",
@@ -481,7 +482,7 @@
    "duree_s": 22,
    "format": "short",
    "statut": "public",
-   "vues": 407,
+   "vues": 409,
    "likes": 5,
    "commentaires": 1,
    "analytics_28j": {
@@ -2265,17 +2266,18 @@
   "evolution_24h": {
    "depuis": "2026-12-08",
    "abonnes": 0,
-   "vues": 305
+   "vues": 363
   },
   "evolution_7j": {
    "depuis": "2026-12-02",
    "abonnes": 0,
-   "vues": 816
+   "vues": 874
   },
   "shorts_par_jour_7j": {
    "2026-12-06": 1,
    "2026-12-07": 1,
-   "2026-12-08": 2
+   "2026-12-08": 2,
+   "2026-12-09": 2
   },
   "doublons": [
    [
