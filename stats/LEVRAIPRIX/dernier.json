@@ -1,8 +1,8 @@
 {
  "chaine": "Le Vrai Prix",
- "date": "2026-12-10T08:14:20.808464+00:00",
- "abonnes": 13,
- "vues_totales": 15571,
+ "date": "2026-12-10T20:58:18.935766+00:00",
+ "abonnes": 15,
+ "vues_totales": 15978,
  "autorisations": [
   "youtube",
   "youtube.channel-memberships.creator",
@@ -16,16 +16,76 @@
  ],
  "videos": [
   {
+   "id": "9ZQBdVlyzOA",
+   "titre": "Un jour rouge Tempo, ton kWh coûte combien ? #shorts",
+   "publie": "2026-12-10T17:00:36Z",
+   "duree_s": 17,
+   "format": "short",
+   "statut": "public",
+   "vues": 48,
+   "likes": 0,
+   "commentaires": 0,
+   "analytics_28j": {
+    "views": 1,
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 10,
+    "averageViewPercentage": 62.94,
+    "subscribersGained": 0
+   },
+   "restes": {
+    "vues": 1,
+    "engagees": 1,
+    "pct": 100.0
+   },
+   "miniature_7j": {
+    "impressions": 15,
+    "ctr": 0.0
+   }
+  },
+  {
+   "id": "xfoZY5w8nq4",
+   "titre": "Mutuelle 2027 : combien de plus pour toi ? #shorts",
+   "publie": "2026-12-10T11:30:38Z",
+   "duree_s": 25,
+   "format": "short",
+   "statut": "public",
+   "vues": 239,
+   "likes": 2,
+   "commentaires": 0,
+   "analytics_28j": {
+    "views": 1,
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 22,
+    "averageViewPercentage": 88,
+    "subscribersGained": 0
+   },
+   "restes": {
+    "vues": 1,
+    "engagees": 1,
+    "pct": 100.0
+   },
+   "miniature_7j": {
+    "impressions": 7,
+    "ctr": 0.0
+   }
+  },
+  {
    "id": "jEo0IzzaZWw",
    "titre": "Un vendeur d'électricité t'appelle ? Raccroche. #shorts",
    "publie": "2026-12-09T17:00:38Z",
    "duree_s": 19,
    "format": "short",
    "statut": "public",
-   "vues": 72,
-   "likes": 0,
+   "vues": 89,
+   "likes": 1,
    "commentaires": 1,
-   "analytics_28j": null,
+   "analytics_28j": {
+    "views": 0,
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "subscribersGained": 0
+   },
    "miniature_7j": {
     "impressions": 15,
     "ctr": 0.0
@@ -38,10 +98,21 @@
    "duree_s": 29,
    "format": "short",
    "statut": "public",
-   "vues": 225,
+   "vues": 229,
    "likes": 0,
    "commentaires": 1,
-   "analytics_28j": null,
+   "analytics_28j": {
+    "views": 1,
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 25,
+    "averageViewPercentage": 87.59,
+    "subscribersGained": 0
+   },
+   "restes": {
+    "vues": 1,
+    "engagees": 1,
+    "pct": 100.0
+   },
    "miniature_7j": {
     "impressions": 7,
     "ctr": 0.0
@@ -54,10 +125,21 @@
    "duree_s": 19,
    "format": "short",
    "statut": "public",
-   "vues": 123,
+   "vues": 130,
    "likes": 0,
    "commentaires": 1,
-   "analytics_28j": null,
+   "analytics_28j": {
+    "views": 103,
+    "estimatedMinutesWatched": 5,
+    "averageViewDuration": 10,
+    "averageViewPercentage": 55.059999999999995,
+    "subscribersGained": 0
+   },
+   "restes": {
+    "vues": 103,
+    "engagees": 20,
+    "pct": 19.4
+   },
    "miniature_7j": {
     "impressions": 17,
     "ctr": 0.0
@@ -70,10 +152,21 @@
    "duree_s": 26,
    "format": "short",
    "statut": "public",
-   "vues": 212,
+   "vues": 216,
    "likes": 2,
    "commentaires": 1,
-   "analytics_28j": null,
+   "analytics_28j": {
+    "views": 127,
+    "estimatedMinutesWatched": 7,
+    "averageViewDuration": 14,
+    "averageViewPercentage": 55.86,
+    "subscribersGained": 0
+   },
+   "restes": {
+    "vues": 127,
+    "engagees": 21,
+    "pct": 16.5
+   },
    "miniature_7j": {
     "impressions": 32,
     "ctr": 0.0
@@ -90,16 +183,16 @@
    "likes": 0,
    "commentaires": 1,
    "analytics_28j": {
-    "views": 27,
+    "views": 33,
     "estimatedMinutesWatched": 1,
     "averageViewDuration": 5,
     "averageViewPercentage": 30.53,
     "subscribersGained": 0
    },
    "restes": {
-    "vues": 27,
+    "vues": 33,
     "engagees": 2,
-    "pct": 7.4
+    "pct": 6.1
    },
    "miniature_7j": {
     "impressions": 22,
@@ -116,7 +209,18 @@
    "vues": 1,
    "likes": 0,
    "commentaires": 0,
-   "analytics_28j": null,
+   "analytics_28j": {
+    "views": 1,
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 21,
+    "averageViewPercentage": 86.8,
+    "subscribersGained": 0
+   },
+   "restes": {
+    "vues": 1,
+    "engagees": 1,
+    "pct": 100.0
+   },
    "miniature_7j": {
     "impressions": 7,
     "ctr": 14.29
@@ -132,23 +236,18 @@
    "vues": 1,
    "likes": 0,
    "commentaires": 0,
-   "analytics_28j": null,
-   "miniature_7j": {
-    "impressions": 7,
-    "ctr": 0.0
-   }
-  },
-  {
-   "id": "xfoZY5w8nq4",
-   "titre": "Mutuelle 2027 : combien de plus pour toi ? #shorts",
-   "publie": "2026-12-07T09:23:35Z",
-   "duree_s": 25,
-   "format": "short",
-   "statut": "private",
-   "vues": 1,
-   "likes": 0,
-   "commentaires": 0,
-   "analytics_28j": null,
+   "analytics_28j": {
+    "views": 1,
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 22,
+    "averageViewPercentage": 98.26,
+    "subscribersGained": 0
+   },
+   "restes": {
+    "vues": 1,
+    "engagees": 1,
+    "pct": 100.0
+   },
    "miniature_7j": {
     "impressions": 7,
     "ctr": 0.0
@@ -165,16 +264,16 @@
    "likes": 0,
    "commentaires": 1,
    "analytics_28j": {
-    "views": 432,
-    "estimatedMinutesWatched": 18,
-    "averageViewDuration": 11,
-    "averageViewPercentage": 58.489999999999995,
+    "views": 457,
+    "estimatedMinutesWatched": 20,
+    "averageViewDuration": 12,
+    "averageViewPercentage": 60.36,
     "subscribersGained": 0
    },
    "restes": {
-    "vues": 432,
-    "engagees": 52,
-    "pct": 12.0
+    "vues": 457,
+    "engagees": 57,
+    "pct": 12.5
    },
    "miniature_7j": {
     "impressions": 33,
@@ -207,25 +306,20 @@
    "vues": 1,
    "likes": 0,
    "commentaires": 0,
-   "analytics_28j": null,
+   "analytics_28j": {
+    "views": 1,
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 5,
+    "averageViewPercentage": 28.499999999999996,
+    "subscribersGained": 0
+   },
+   "restes": {
+    "vues": 1,
+    "engagees": 1,
+    "pct": 100.0
+   },
    "miniature_7j": {
     "impressions": 14,
-    "ctr": 0.0
-   }
-  },
-  {
-   "id": "9ZQBdVlyzOA",
-   "titre": "Un jour rouge Tempo, ton kWh coûte combien ? #shorts",
-   "publie": "2026-12-05T22:26:50Z",
-   "duree_s": 17,
-   "format": "short",
-   "statut": "private",
-   "vues": 1,
-   "likes": 0,
-   "commentaires": 0,
-   "analytics_28j": null,
-   "miniature_7j": {
-    "impressions": 15,
     "ctr": 0.0
    }
   },
@@ -236,7 +330,7 @@
    "duree_s": 681,
    "format": "longue",
    "statut": "public",
-   "vues": 8,
+   "vues": 9,
    "likes": 0,
    "commentaires": 1,
    "analytics_28j": {
@@ -301,16 +395,16 @@
    "likes": 11,
    "commentaires": 1,
    "analytics_28j": {
-    "views": 1019,
-    "estimatedMinutesWatched": 84,
+    "views": 1020,
+    "estimatedMinutesWatched": 85,
     "averageViewDuration": 12,
-    "averageViewPercentage": 58.48,
+    "averageViewPercentage": 58.379999999999995,
     "subscribersGained": 0
    },
    "restes": {
-    "vues": 1019,
-    "engagees": 311,
-    "pct": 30.5
+    "vues": 1020,
+    "engagees": 312,
+    "pct": 30.6
    },
    "miniature_7j": {
     "impressions": 70,
@@ -409,16 +503,16 @@
    "likes": 1,
    "commentaires": 1,
    "analytics_28j": {
-    "views": 161,
+    "views": 162,
     "estimatedMinutesWatched": 12,
     "averageViewDuration": 14,
     "averageViewPercentage": 71.33,
     "subscribersGained": 0
    },
    "restes": {
-    "vues": 161,
+    "vues": 162,
     "engagees": 40,
-    "pct": 24.8
+    "pct": 24.7
    },
    "miniature_7j": {
     "impressions": 56,
@@ -1608,7 +1702,18 @@
    "vues": 176,
    "likes": 3,
    "commentaires": 1,
-   "analytics_28j": null,
+   "analytics_28j": {
+    "views": 2,
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 25,
+    "averageViewPercentage": 102.47999999999999,
+    "subscribersGained": 0
+   },
+   "restes": {
+    "vues": 2,
+    "engagees": 1,
+    "pct": 50.0
+   },
    "miniature_7j": {
     "impressions": 3,
     "ctr": 0.0
@@ -1774,7 +1879,7 @@
    "duree_s": 465,
    "format": "longue",
    "statut": "public",
-   "vues": 190,
+   "vues": 192,
    "likes": 3,
    "commentaires": 1,
    "analytics_28j": {
@@ -2231,11 +2336,11 @@
   }
  ],
  "sources_trafic_28j": {
-  "SHORTS": 4084,
-  "YT_SEARCH": 445,
+  "SHORTS": 4342,
+  "YT_SEARCH": 450,
   "SUBSCRIBER": 212,
   "RELATED_VIDEO": 107,
-  "YT_CHANNEL": 54,
+  "YT_CHANNEL": 62,
   "YT_OTHER_PAGE": 49,
   "NOTIFICATION": 30,
   "NO_LINK_OTHER": 11,
@@ -2244,7 +2349,7 @@
   "PLAYLIST": 1
  },
  "monetisation": {
-  "vues_shorts_90j": 14832,
+  "vues_shorts_90j": 15103,
   "heures_longues_365j": 16.1
  },
  "reporting": {
@@ -2253,19 +2358,20 @@
  "pilotage": {
   "evolution_24h": {
    "depuis": "2026-12-09",
-   "abonnes": 0,
-   "vues": 0
+   "abonnes": 2,
+   "vues": 407
   },
   "evolution_7j": {
    "depuis": "2026-12-03",
-   "abonnes": 0,
-   "vues": 786
+   "abonnes": 2,
+   "vues": 1193
   },
   "shorts_par_jour_7j": {
    "2026-12-06": 1,
    "2026-12-07": 1,
    "2026-12-08": 2,
-   "2026-12-09": 2
+   "2026-12-09": 2,
+   "2026-12-10": 2
   },
   "doublons": [
    [
@@ -2318,8 +2424,7 @@
    ]
   ],
   "alertes": [
-   "4 Short(s) en double : à passer en privé (le moins vu de chaque paire, liste plus bas)",
-   "Aucun abonné gagné en 7 jours"
+   "4 Short(s) en double : à passer en privé (le moins vu de chaque paire, liste plus bas)"
   ]
  }
 }

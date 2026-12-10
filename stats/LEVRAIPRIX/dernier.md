@@ -1,22 +1,22 @@
-# Le Vrai Prix — 2026-12-10 08:14 UTC
+# Le Vrai Prix — 2026-12-10 20:58 UTC
 
-Abonnés : 13 · vues totales : 15571
+Abonnés : 15 · vues totales : 15978
 
 ## Pilotage de la chaîne
 
 - ⚠️ 4 Short(s) en double : à passer en privé (le moins vu de chaque paire, liste plus bas)
-- ⚠️ Aucun abonné gagné en 7 jours
 
-- Sur 24 h : +0 abonnés, +0 vues (depuis le 2026-12-09)
-- Sur 7 jours : +0 abonnés, +786 vues (depuis le 2026-12-03)
-- Shorts publiés par jour : 12-06 1, 12-07 1, 12-08 2, 12-09 2
+- Sur 24 h : +2 abonnés, +407 vues (depuis le 2026-12-09)
+- Sur 7 jours : +2 abonnés, +1193 vues (depuis le 2026-12-03)
+- Shorts publiés par jour : 12-06 1, 12-07 1, 12-08 2, 12-09 2, 12-10 2
 
 **Seuils de monétisation** (il faut les abonnés ET l'un des deux autres)
 
-- Abonnés : 13 / 1 000 — ░░░░░░░░░░░░░░░░░░░░ 1.3 %
+- Abonnés : 15 / 1 000 — ░░░░░░░░░░░░░░░░░░░░ 1.5 %
 - Heures de vidéos longues (365 j) : 16.1 / 4 000 — ░░░░░░░░░░░░░░░░░░░░ 0.4 %
-- Vues Shorts (90 j) : 14 832 / 10 000 000 — ░░░░░░░░░░░░░░░░░░░░ 0.1 %
-- ⚠️ À partir du 01/02/2027 (nouvelles candidatures) : 16.1 / 8 000 h — ░░░░░░░░░░░░░░░░░░░░ 0.2 % ou 14 832 / 20 000 000 vues Shorts
+- Vues Shorts (90 j) : 15 103 / 10 000 000 — ░░░░░░░░░░░░░░░░░░░░ 0.2 %
+- ⚠️ À partir du 01/02/2027 (nouvelles candidatures) : 16.1 / 8 000 h — ░░░░░░░░░░░░░░░░░░░░ 0.2 % ou 15 103 / 20 000 000 vues Shorts
+- Au rythme des 7 derniers jours : 1 000 abonnés dans ~3448 jours
 
 **Doublons** (garder le premier, passer les autres en privé) :
 - _tko9V2uo_g (51 vues) · _tko9V2uo_g (51 vues) — « Avant d'être du chocolat, le cacao fermente 5 jour »
@@ -24,29 +24,29 @@ Abonnés : 13 · vues totales : 15571
 - wkDQjDh_x0w (287 vues) · wkDQjDh_x0w (287 vues) — « Pourquoi ton chocolat fait « clac » quand tu le ca »
 - acj5ofisw5k (121 vues) · acj5ofisw5k (121 vues) — « Ton jean à 100 € : combien pour l'ouvrière ? #shor »
 
-Sources de trafic (28 j) : SHORTS 4084, YT_SEARCH 445, ACCUEIL_NAVIGATION(SUBSCRIBER) 212, RELATED_VIDEO 107, YT_CHANNEL 54, YT_OTHER_PAGE 49, NOTIFICATION 30, NO_LINK_OTHER 11, EXT_URL 4, HASHTAGS 2, PLAYLIST 1
+Sources de trafic (28 j) : SHORTS 4342, YT_SEARCH 450, ACCUEIL_NAVIGATION(SUBSCRIBER) 212, RELATED_VIDEO 107, YT_CHANNEL 62, YT_OTHER_PAGE 49, NOTIFICATION 30, NO_LINK_OTHER 11, EXT_URL 4, HASHTAGS 2, PLAYLIST 1
 
 | Publiée | Format | Titre | Vues | Restés | Durée moy. | % regardé | Abonnés + | Impressions 7 j | Clic |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-09 | short | Un vendeur d'électricité t'appelle ? Raccroche. #shorts | 72 |  | 0 s | 0 % |  | 15 |  |
-| 2026-12-09 | short | Ton passe Navigo coûte vraiment combien ? #shorts | 225 |  | 0 s | 0 % |  | 7 |  |
-| 2026-12-08 | short | 4 000 € d'électricité en un mois : comment c'est possible ?  | 123 |  | 0 s | 0 % |  | 17 |  |
-| 2026-12-08 | short | Gaz : encore +5,8 % en décembre. Combien pour toi ? #shorts | 212 |  | 0 s | 0 % |  | 32 |  |
-| 2026-12-07 | short | Électricité : ta remise de −20 % va finir. Et après ? #short | 34 | 7.4 % | 5 s | 31 % | 0 | 22 |  |
-| 2026-12-07 | short | Péages : combien de plus au 1er février 2027 ? #shorts | 1 |  | 0 s | 0 % |  | 7 | 14.29 % |
-| 2026-12-07 | short | Ta bouteille de vin à 5 € : combien de taxe sur l'alcool ? # | 1 |  | 0 s | 0 % |  | 7 |  |
-| 2026-12-07 | short | Mutuelle 2027 : combien de plus pour toi ? #shorts | 1 |  | 0 s | 0 % |  | 7 |  |
-| 2026-12-06 | short | Facture d'électricité : où vont tes 100 € ? #shorts | 449 | 12.0 % | 11 s | 58 % | 0 | 33 |  |
+| 2026-12-10 | short | Un jour rouge Tempo, ton kWh coûte combien ? #shorts | 48 | 100.0 % | 10 s | 63 % | 0 | 15 |  |
+| 2026-12-10 | short | Mutuelle 2027 : combien de plus pour toi ? #shorts | 239 | 100.0 % | 22 s | 88 % | 0 | 7 |  |
+| 2026-12-09 | short | Un vendeur d'électricité t'appelle ? Raccroche. #shorts | 89 |  | 0 s | 0 % | 0 | 15 |  |
+| 2026-12-09 | short | Ton passe Navigo coûte vraiment combien ? #shorts | 229 | 100.0 % | 25 s | 88 % | 0 | 7 |  |
+| 2026-12-08 | short | 4 000 € d'électricité en un mois : comment c'est possible ?  | 130 | 19.4 % | 10 s | 55 % | 0 | 17 |  |
+| 2026-12-08 | short | Gaz : encore +5,8 % en décembre. Combien pour toi ? #shorts | 216 | 16.5 % | 14 s | 56 % | 0 | 32 |  |
+| 2026-12-07 | short | Électricité : ta remise de −20 % va finir. Et après ? #short | 34 | 6.1 % | 5 s | 31 % | 0 | 22 |  |
+| 2026-12-07 | short | Péages : combien de plus au 1er février 2027 ? #shorts | 1 | 100.0 % | 21 s | 87 % | 0 | 7 | 14.29 % |
+| 2026-12-07 | short | Ta bouteille de vin à 5 € : combien de taxe sur l'alcool ? # | 1 | 100.0 % | 22 s | 98 % | 0 | 7 |  |
+| 2026-12-06 | short | Facture d'électricité : où vont tes 100 € ? #shorts | 449 | 12.5 % | 12 s | 60 % | 0 | 33 |  |
 | 2026-12-05 | short | Prix de l'électricité qui change toutes les heures : danger  | 0 |  | 0 s | 0 % |  | 14 |  |
-| 2026-12-05 | short | Ton vieux contrat d'électricité te coûte combien ? #shorts | 1 |  | 0 s | 0 % |  | 14 |  |
-| 2026-12-05 | short | Un jour rouge Tempo, ton kWh coûte combien ? #shorts | 1 |  | 0 s | 0 % |  | 15 |  |
-| 2026-12-05 | longue | Offre électricité moins chère 2026 : 5 pièges à éviter | 8 |  | 322 s | 47 % | 0 | 231 |  |
+| 2026-12-05 | short | Ton vieux contrat d'électricité te coûte combien ? #shorts | 1 | 100.0 % | 5 s | 28 % | 0 | 14 |  |
+| 2026-12-05 | longue | Offre électricité moins chère 2026 : 5 pièges à éviter | 9 |  | 322 s | 47 % | 0 | 231 |  |
 | 2026-12-01 | short | Ta cartouche d'encre à 17,95 € : combien le litre ? #shorts | 14 | 21.4 % | 15 s | 63 % | 0 | 117 | 0.85 % |
-| 2026-11-30 | short | Ton beurre : pourquoi il coûte si cher ? #shorts | 1020 | 30.5 % | 12 s | 58 % | 0 | 70 |  |
+| 2026-11-30 | short | Ton beurre : pourquoi il coûte si cher ? #shorts | 1020 | 30.6 % | 12 s | 58 % | 0 | 70 |  |
 | 2026-11-22 | short | Promos en ligne : l'Europe a vérifié 314 sites #shorts | 48 | 22.9 % | 9 s | 41 % | 0 | 22 |  |
 | 2026-11-21 | short | « Prix conseillé » barré : vraie promo ? #shorts | 93 | 20.4 % | 13 s | 60 % | 0 | 27 |  |
 | 2026-11-20 | short | Casque à −53 % au Black Friday : vraie promo ? #shorts | 28 | 7.1 % | 11 s | 50 % | 0 | 24 |  |
-| 2026-11-19 | short | Ta lettre à 1,52 € : le timbre a pris combien ? #shorts | 162 | 24.8 % | 14 s | 71 % | 0 | 56 | 8.93 % |
+| 2026-11-19 | short | Ta lettre à 1,52 € : le timbre a pris combien ? #shorts | 162 | 24.7 % | 14 s | 71 % | 0 | 56 | 8.93 % |
 | 2026-11-18 | short | Ta place de cinéma : qui touche quoi ? #shorts | 83 | 22.9 % | 8 s | 38 % | 0 | 19 |  |
 | 2026-11-16 | short | L'eau en bouteille, combien de fois plus chère ? #shorts | 468 | 28.2 % | 12 s | 55 % | 0 | 53 |  |
 | 2026-11-15 | short | Ton livre à 20 € : combien pour l'auteur ? #shorts | 648 | 26.9 % | 17 s | 74 % | 0 | 23 |  |
@@ -88,7 +88,7 @@ Sources de trafic (28 j) : SHORTS 4084, YT_SEARCH 445, ACCUEIL_NAVIGATION(SUBSCR
 | 2026-11-04 | short | Ton café en capsule, tu le paies combien au kilo ? #shorts | 1137 | 33.3 % | 4 s | 18 % | 0 | 9 |  |
 | 2026-11-04 | short | Le cacao baisse… et les chocolats de Pâques augmentent ? #sh | 96 | 0.0 % | 0 s | 0 % | 0 | 16 |  |
 | 2026-11-04 | short | Un iPhone coûte combien à fabriquer ? #shorts | 405 | 40.0 % | 8 s | 29 % | 0 | 12 |  |
-| 2026-11-04 | short | L'État prend combien sur ta baguette ? #shorts | 176 |  | 0 s | 0 % |  | 3 |  |
+| 2026-11-04 | short | L'État prend combien sur ta baguette ? #shorts | 176 | 50.0 % | 25 s | 102 % | 0 | 3 |  |
 | 2026-11-04 | short | Ta tablette de chocolat : combien pour le planteur ? #shorts | 748 | 33.3 % | 27 s | 99 % | 0 | 23 |  |
 | 2026-11-04 | short | Sur ton plein de 50 litres, l'État prend combien ? #shorts | 184 |  | 0 s | 0 % |  | 5 |  |
 | 2026-11-03 | short | Sur 1 € de chocolat, la marque garde combien ? #shorts | 122 | 0.0 % | 0 s | 0 % | 0 |  |  |
@@ -98,7 +98,7 @@ Sources de trafic (28 j) : SHORTS 4084, YT_SEARCH 445, ACCUEIL_NAVIGATION(SUBSCR
 | 2026-11-03 | short | Combien de cabosses pour UNE tablette de chocolat ? #shorts | 0 |  | 0 s | 0 % |  |  |  |
 | 2026-11-03 | short | Ta tablette de chocolat est taxée à combien ? #shorts | 1 |  | 0 s | 0 % |  |  |  |
 | 2026-11-03 | short | Une fève de cacao fraîche, ça a quel goût ? #shorts | 105 | 0.0 % | 0 s | 0 % | 0 | 3 |  |
-| 2026-11-03 | longue | Le cacao a perdu près de 60 %… et ta tablette ? | 190 |  | 191 s | 41 % | 0 | 128 | 3.12 % |
+| 2026-11-03 | longue | Le cacao a perdu près de 60 %… et ta tablette ? | 192 |  | 191 s | 41 % | 0 | 128 | 3.12 % |
 | 2026-11-03 | short | Combien garde le meunier sur ta baguette ? #shorts | 91 |  | 0 s | 0 % |  | 1 |  |
 | 2026-11-03 | short | Ton pain cuit à combien de degrés ? #shorts | 479 | 50.0 % | 21 s | 122 % | 0 | 6 |  |
 | 2026-11-03 | short | La baguette à 29 centimes : qui paie vraiment ? #shorts | 356 | 50.0 % | 51 s | 105 % | 0 | 9 |  |
@@ -108,9 +108,9 @@ Sources de trafic (28 j) : SHORTS 4084, YT_SEARCH 445, ACCUEIL_NAVIGATION(SUBSCR
 | 2026-11-02 | short | Le vrai prix du blé dans ta baguette ? #shorts | 674 | 0.0 % | 0 s | 0 % | 0 | 10 |  |
 | 2026-11-01 | longue | Ta baguette à 1 € : qui touche quoi vraiment ? | 341 |  | 177 s | 36 % | 0 | 63 |  |
 
-« Restés » = vues engagées / vues (qui n'a pas balayé le Short). Chaîne : 26.0 % sur 10 Shorts de 50 vues et plus. Repère : les Shorts qui décollent sont à 70 % et plus.
+« Restés » = vues engagées / vues (qui n'a pas balayé le Short). Chaîne : 25.6 % sur 12 Shorts de 50 vues et plus. Repère : les Shorts qui décollent sont à 70 % et plus.
 
-Shorts : moyenne 206 vues. Au-dessus de la moyenne (formats à refaire) : « Ton café en capsule, tu le paies combien au kilo ? » (1137); « Ton beurre : pourquoi il coûte si cher ? #shorts » (1020); « Sur un paquet de cigarettes, l'État prend combien  » (996); « Ton plein se joue à 5 000 km d'ici ? #shorts » (978); « Ta tablette de chocolat : combien pour le planteur » (748); « Le vrai prix du blé dans ta baguette ? #shorts » (674); « Ton livre à 20 € : combien pour l'auteur ? #shorts » (648); « Le goût du chocolat, il vient d'où ? #shorts » (642); « Ton steak haché : combien pour l'éleveur ? #shorts » (521); « Ton pain cuit à combien de degrés ? #shorts » (479); « L'eau en bouteille, combien de fois plus chère ? # » (468); « Facture d'électricité : où vont tes 100 € ? #short » (449); « Ta boîte de Doliprane à 2,18 € : qui touche quoi ? » (409); « Un iPhone coûte combien à fabriquer ? #shorts » (405); « La baguette à 29 centimes : qui paie vraiment ? #s » (356); « Ta station gagne combien sur ton litre ? #shorts » (298); « Pourquoi ton chocolat fait « clac » quand tu le ca » (287); « Pourquoi ton chocolat fait « clac » quand tu le ca » (287); « 3 gestes pour payer ton plein moins cher #shorts » (252); « Ta tablette de chocolat est taxée à combien ? #sho » (252); « Tes lunettes à 300 € : qui paie vraiment ? #shorts » (242); « Ton passe Navigo coûte vraiment combien ? #shorts » (225); « Combien de pâte crue pour UNE baguette ? #shorts » (216); « Gaz : encore +5,8 % en décembre. Combien pour toi  » (212)
+Shorts : moyenne 211 vues. Au-dessus de la moyenne (formats à refaire) : « Ton café en capsule, tu le paies combien au kilo ? » (1137); « Ton beurre : pourquoi il coûte si cher ? #shorts » (1020); « Sur un paquet de cigarettes, l'État prend combien  » (996); « Ton plein se joue à 5 000 km d'ici ? #shorts » (978); « Ta tablette de chocolat : combien pour le planteur » (748); « Le vrai prix du blé dans ta baguette ? #shorts » (674); « Ton livre à 20 € : combien pour l'auteur ? #shorts » (648); « Le goût du chocolat, il vient d'où ? #shorts » (642); « Ton steak haché : combien pour l'éleveur ? #shorts » (521); « Ton pain cuit à combien de degrés ? #shorts » (479); « L'eau en bouteille, combien de fois plus chère ? # » (468); « Facture d'électricité : où vont tes 100 € ? #short » (449); « Ta boîte de Doliprane à 2,18 € : qui touche quoi ? » (409); « Un iPhone coûte combien à fabriquer ? #shorts » (405); « La baguette à 29 centimes : qui paie vraiment ? #s » (356); « Ta station gagne combien sur ton litre ? #shorts » (298); « Pourquoi ton chocolat fait « clac » quand tu le ca » (287); « Pourquoi ton chocolat fait « clac » quand tu le ca » (287); « 3 gestes pour payer ton plein moins cher #shorts » (252); « Ta tablette de chocolat est taxée à combien ? #sho » (252); « Tes lunettes à 300 € : qui paie vraiment ? #shorts » (242); « Mutuelle 2027 : combien de plus pour toi ? #shorts » (239); « Ton passe Navigo coûte vraiment combien ? #shorts » (229); « Gaz : encore +5,8 % en décembre. Combien pour toi  » (216); « Combien de pâte crue pour UNE baguette ? #shorts » (216)
 
 ### D'où viennent les vues des vidéos longues (depuis la sortie)
 - « Offre électricité moins chère 2026 : 5 pièges à éviter » : YT_SEARCH 3, RELATED_VIDEO 2, EXT_URL 1, NO_LINK_OTHER 0
