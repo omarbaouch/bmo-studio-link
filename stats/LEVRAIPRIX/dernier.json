@@ -1,8 +1,8 @@
 {
  "chaine": "Le Vrai Prix",
- "date": "2026-12-10T20:58:18.935766+00:00",
+ "date": "2026-12-11T08:14:22.888772+00:00",
  "abonnes": 15,
- "vues_totales": 15978,
+ "vues_totales": 16342,
  "autorisations": [
   "youtube",
   "youtube.channel-memberships.creator",
@@ -22,9 +22,9 @@
    "duree_s": 17,
    "format": "short",
    "statut": "public",
-   "vues": 48,
+   "vues": 61,
    "likes": 0,
-   "commentaires": 0,
+   "commentaires": 1,
    "analytics_28j": {
     "views": 1,
     "estimatedMinutesWatched": 0,
@@ -49,9 +49,9 @@
    "duree_s": 25,
    "format": "short",
    "statut": "public",
-   "vues": 239,
+   "vues": 279,
    "likes": 2,
-   "commentaires": 0,
+   "commentaires": 1,
    "analytics_28j": {
     "views": 1,
     "estimatedMinutesWatched": 0,
@@ -76,7 +76,7 @@
    "duree_s": 19,
    "format": "short",
    "statut": "public",
-   "vues": 89,
+   "vues": 109,
    "likes": 1,
    "commentaires": 1,
    "analytics_28j": {
@@ -98,7 +98,7 @@
    "duree_s": 29,
    "format": "short",
    "statut": "public",
-   "vues": 229,
+   "vues": 234,
    "likes": 0,
    "commentaires": 1,
    "analytics_28j": {
@@ -260,23 +260,23 @@
    "duree_s": 20,
    "format": "short",
    "statut": "public",
-   "vues": 449,
+   "vues": 450,
    "likes": 0,
    "commentaires": 1,
    "analytics_28j": {
-    "views": 457,
+    "views": 450,
     "estimatedMinutesWatched": 20,
     "averageViewDuration": 12,
     "averageViewPercentage": 60.36,
     "subscribersGained": 0
    },
    "restes": {
-    "vues": 457,
+    "vues": 450,
     "engagees": 57,
-    "pct": 12.5
+    "pct": 12.7
    },
    "miniature_7j": {
-    "impressions": 33,
+    "impressions": 40,
     "ctr": 0.0
    }
   },
@@ -353,7 +353,7 @@
    },
    "depuis_shorts": "indisponible (400)",
    "miniature_7j": {
-    "impressions": 231,
+    "impressions": 255,
     "ctr": 0.0
    }
   },
@@ -380,8 +380,8 @@
     "pct": 21.4
    },
    "miniature_7j": {
-    "impressions": 117,
-    "ctr": 0.85
+    "impressions": 93,
+    "ctr": 0.0
    }
   },
   {
@@ -407,7 +407,7 @@
     "pct": 30.6
    },
    "miniature_7j": {
-    "impressions": 70,
+    "impressions": 72,
     "ctr": 0.0
    }
   },
@@ -434,7 +434,7 @@
     "pct": 22.9
    },
    "miniature_7j": {
-    "impressions": 22,
+    "impressions": 21,
     "ctr": 0.0
    }
   },
@@ -461,7 +461,7 @@
     "pct": 20.4
    },
    "miniature_7j": {
-    "impressions": 27,
+    "impressions": 26,
     "ctr": 0.0
    }
   },
@@ -488,7 +488,7 @@
     "pct": 7.1
    },
    "miniature_7j": {
-    "impressions": 24,
+    "impressions": 23,
     "ctr": 0.0
    }
   },
@@ -515,8 +515,8 @@
     "pct": 24.7
    },
    "miniature_7j": {
-    "impressions": 56,
-    "ctr": 8.93
+    "impressions": 40,
+    "ctr": 10.0
    }
   },
   {
@@ -542,7 +542,7 @@
     "pct": 22.9
    },
    "miniature_7j": {
-    "impressions": 19,
+    "impressions": 17,
     "ctr": 0.0
    }
   },
@@ -569,7 +569,7 @@
     "pct": 28.2
    },
    "miniature_7j": {
-    "impressions": 53,
+    "impressions": 51,
     "ctr": 0.0
    }
   },
@@ -596,7 +596,7 @@
     "pct": 26.9
    },
    "miniature_7j": {
-    "impressions": 23,
+    "impressions": 26,
     "ctr": 0.0
    }
   },
@@ -607,7 +607,7 @@
    "duree_s": 22,
    "format": "short",
    "statut": "public",
-   "vues": 409,
+   "vues": 410,
    "likes": 5,
    "commentaires": 1,
    "analytics_28j": {
@@ -623,7 +623,7 @@
     "pct": 26.5
    },
    "miniature_7j": {
-    "impressions": 97,
+    "impressions": 100,
     "ctr": 0.0
    }
   },
@@ -650,8 +650,8 @@
     "pct": 28.2
    },
    "miniature_7j": {
-    "impressions": 23,
-    "ctr": 4.35
+    "impressions": 24,
+    "ctr": 8.33
    }
   },
   {
@@ -665,16 +665,16 @@
    "likes": 3,
    "commentaires": 1,
    "analytics_28j": {
-    "views": 242,
+    "views": 240,
     "estimatedMinutesWatched": 17,
     "averageViewDuration": 12,
     "averageViewPercentage": 57.05,
     "subscribersGained": 0
    },
    "restes": {
-    "vues": 242,
+    "vues": 240,
     "engagees": 58,
-    "pct": 24.0
+    "pct": 24.2
    },
    "miniature_7j": {
     "impressions": 18,
@@ -692,19 +692,19 @@
    "likes": 0,
    "commentaires": 1,
    "analytics_28j": {
-    "views": 20,
+    "views": 14,
     "estimatedMinutesWatched": 1,
-    "averageViewDuration": 16,
-    "averageViewPercentage": 72.38,
+    "averageViewDuration": 17,
+    "averageViewPercentage": 74.38,
     "subscribersGained": 0
    },
    "restes": {
-    "vues": 20,
-    "engagees": 5,
-    "pct": 25.0
+    "vues": 14,
+    "engagees": 4,
+    "pct": 28.6
    },
    "miniature_7j": {
-    "impressions": 5,
+    "impressions": 4,
     "ctr": 0.0
    }
   },
@@ -719,19 +719,19 @@
    "likes": 0,
    "commentaires": 1,
    "analytics_28j": {
-    "views": 28,
-    "estimatedMinutesWatched": 2,
-    "averageViewDuration": 17,
-    "averageViewPercentage": 72.01,
+    "views": 6,
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 11,
+    "averageViewPercentage": 47.92,
     "subscribersGained": 0
    },
    "restes": {
-    "vues": 28,
-    "engagees": 6,
-    "pct": 21.4
+    "vues": 6,
+    "engagees": 2,
+    "pct": 33.3
    },
    "miniature_7j": {
-    "impressions": 6,
+    "impressions": 9,
     "ctr": 0.0
    }
   },
@@ -746,16 +746,16 @@
    "likes": 0,
    "commentaires": 1,
    "analytics_28j": {
-    "views": 19,
-    "estimatedMinutesWatched": 12,
-    "averageViewDuration": 141,
-    "averageViewPercentage": 33.9,
+    "views": 18,
+    "estimatedMinutesWatched": 5,
+    "averageViewDuration": 72,
+    "averageViewPercentage": 17.37,
     "subscribersGained": 1
    },
    "restes": {
-    "vues": 19,
-    "engagees": 5,
-    "pct": 26.3
+    "vues": 18,
+    "engagees": 4,
+    "pct": 22.2
    },
    "sources": {
     "YT_SEARCH": 12,
@@ -766,7 +766,7 @@
    },
    "depuis_shorts": "indisponible (400)",
    "miniature_7j": {
-    "impressions": 11,
+    "impressions": 16,
     "ctr": 0.0
    }
   },
@@ -781,19 +781,19 @@
    "likes": 1,
    "commentaires": 1,
    "analytics_28j": {
-    "views": 6,
+    "views": 3,
     "estimatedMinutesWatched": 0,
     "averageViewDuration": 11,
     "averageViewPercentage": 66.76,
     "subscribersGained": 0
    },
    "restes": {
-    "vues": 6,
+    "vues": 3,
     "engagees": 2,
-    "pct": 33.3
+    "pct": 66.7
    },
    "miniature_7j": {
-    "impressions": 2,
+    "impressions": 1,
     "ctr": 0.0
    }
   },
@@ -808,19 +808,19 @@
    "likes": 1,
    "commentaires": 1,
    "analytics_28j": {
-    "views": 10,
+    "views": 6,
     "estimatedMinutesWatched": 0,
-    "averageViewDuration": 9,
-    "averageViewPercentage": 48.47,
+    "averageViewDuration": 10,
+    "averageViewPercentage": 55.7,
     "subscribersGained": 0
    },
    "restes": {
-    "vues": 10,
-    "engagees": 6,
-    "pct": 60.0
+    "vues": 6,
+    "engagees": 3,
+    "pct": 50.0
    },
    "miniature_7j": {
-    "impressions": 4,
+    "impressions": 3,
     "ctr": 0.0
    }
   },
@@ -835,20 +835,16 @@
    "likes": 1,
    "commentaires": 1,
    "analytics_28j": {
-    "views": 4,
+    "views": 2,
     "estimatedMinutesWatched": 0,
-    "averageViewDuration": 16,
-    "averageViewPercentage": 101.86999999999999,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
     "subscribersGained": 0
    },
    "restes": {
-    "vues": 4,
-    "engagees": 1,
-    "pct": 25.0
-   },
-   "miniature_7j": {
-    "impressions": 1,
-    "ctr": 0.0
+    "vues": 2,
+    "engagees": 0,
+    "pct": 0.0
    }
   },
   {
@@ -862,19 +858,19 @@
    "likes": 1,
    "commentaires": 1,
    "analytics_28j": {
-    "views": 8,
+    "views": 7,
     "estimatedMinutesWatched": 0,
     "averageViewDuration": 20,
     "averageViewPercentage": 130.63,
     "subscribersGained": 0
    },
    "restes": {
-    "vues": 8,
+    "vues": 7,
     "engagees": 2,
-    "pct": 25.0
+    "pct": 28.6
    },
    "miniature_7j": {
-    "impressions": 22,
+    "impressions": 24,
     "ctr": 0.0
    }
   },
@@ -916,20 +912,16 @@
    "likes": 2,
    "commentaires": 1,
    "analytics_28j": {
-    "views": 9,
+    "views": 6,
     "estimatedMinutesWatched": 0,
     "averageViewDuration": 33,
     "averageViewPercentage": 123.33000000000001,
     "subscribersGained": 0
    },
    "restes": {
-    "vues": 9,
+    "vues": 6,
     "engagees": 1,
-    "pct": 11.1
-   },
-   "miniature_7j": {
-    "impressions": 1,
-    "ctr": 0.0
+    "pct": 16.7
    }
   },
   {
@@ -971,7 +963,7 @@
     "pct": 36.4
    },
    "miniature_7j": {
-    "impressions": 7,
+    "impressions": 6,
     "ctr": 0.0
    }
   },
@@ -998,7 +990,7 @@
     "pct": 0.0
    },
    "miniature_7j": {
-    "impressions": 6,
+    "impressions": 5,
     "ctr": 0.0
    }
   },
@@ -1012,11 +1004,7 @@
    "vues": 0,
    "likes": 0,
    "commentaires": 0,
-   "analytics_28j": null,
-   "miniature_7j": {
-    "impressions": 1,
-    "ctr": 0.0
-   }
+   "analytics_28j": null
   },
   {
    "id": "LHId83_QGpE",
@@ -1028,11 +1016,7 @@
    "vues": 36,
    "likes": 1,
    "commentaires": 1,
-   "analytics_28j": null,
-   "miniature_7j": {
-    "impressions": 1,
-    "ctr": 0.0
-   }
+   "analytics_28j": null
   },
   {
    "id": "mN0HueuEP58",
@@ -1045,19 +1029,19 @@
    "likes": 1,
    "commentaires": 1,
    "analytics_28j": {
-    "views": 8,
-    "estimatedMinutesWatched": 1,
-    "averageViewDuration": 19,
-    "averageViewPercentage": 104.03999999999999,
+    "views": 6,
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 20,
+    "averageViewPercentage": 108.16,
     "subscribersGained": 0
    },
    "restes": {
-    "vues": 8,
-    "engagees": 3,
-    "pct": 37.5
+    "vues": 6,
+    "engagees": 2,
+    "pct": 33.3
    },
    "miniature_7j": {
-    "impressions": 2,
+    "impressions": 1,
     "ctr": 0.0
    }
   },
@@ -1084,7 +1068,7 @@
     "pct": 22.2
    },
    "miniature_7j": {
-    "impressions": 12,
+    "impressions": 11,
     "ctr": 0.0
    }
   },
@@ -1259,8 +1243,8 @@
    },
    "depuis_shorts": "indisponible (400)",
    "miniature_7j": {
-    "impressions": 12,
-    "ctr": 16.67
+    "impressions": 20,
+    "ctr": 20.0
    }
   },
   {
@@ -1301,20 +1285,16 @@
    "likes": 7,
    "commentaires": 1,
    "analytics_28j": {
-    "views": 3,
+    "views": 2,
     "estimatedMinutesWatched": 0,
-    "averageViewDuration": 11,
-    "averageViewPercentage": 44.34,
+    "averageViewDuration": 5,
+    "averageViewPercentage": 23.08,
     "subscribersGained": 0
    },
    "restes": {
-    "vues": 3,
-    "engagees": 2,
-    "pct": 66.7
-   },
-   "miniature_7j": {
-    "impressions": 1,
-    "ctr": 0.0
+    "vues": 2,
+    "engagees": 1,
+    "pct": 50.0
    }
   },
   {
@@ -1355,20 +1335,20 @@
    "likes": 7,
    "commentaires": 1,
    "analytics_28j": {
-    "views": 14,
-    "estimatedMinutesWatched": 1,
-    "averageViewDuration": 18,
-    "averageViewPercentage": 91.89,
+    "views": 10,
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 14,
+    "averageViewPercentage": 74.33,
     "subscribersGained": 0
    },
    "restes": {
-    "vues": 14,
-    "engagees": 5,
-    "pct": 35.7
+    "vues": 10,
+    "engagees": 3,
+    "pct": 30.0
    },
    "miniature_7j": {
-    "impressions": 34,
-    "ctr": 2.94
+    "impressions": 40,
+    "ctr": 2.5
    }
   },
   {
@@ -1394,7 +1374,7 @@
     "pct": 0.0
    },
    "miniature_7j": {
-    "impressions": 31,
+    "impressions": 35,
     "ctr": 0.0
    }
   },
@@ -1421,7 +1401,7 @@
     "pct": 50.0
    },
    "miniature_7j": {
-    "impressions": 12,
+    "impressions": 11,
     "ctr": 0.0
    }
   },
@@ -1460,7 +1440,7 @@
     "pct": 0.0
    },
    "miniature_7j": {
-    "impressions": 6,
+    "impressions": 5,
     "ctr": 0.0
    }
   },
@@ -1502,20 +1482,16 @@
    "likes": 7,
    "commentaires": 1,
    "analytics_28j": {
-    "views": 3,
+    "views": 2,
     "estimatedMinutesWatched": 0,
-    "averageViewDuration": 11,
-    "averageViewPercentage": 44.34,
+    "averageViewDuration": 5,
+    "averageViewPercentage": 23.08,
     "subscribersGained": 0
    },
    "restes": {
-    "vues": 3,
-    "engagees": 2,
-    "pct": 66.7
-   },
-   "miniature_7j": {
-    "impressions": 1,
-    "ctr": 0.0
+    "vues": 2,
+    "engagees": 1,
+    "pct": 50.0
    }
   },
   {
@@ -1553,8 +1529,8 @@
     "pct": 55.6
    },
    "miniature_7j": {
-    "impressions": 17,
-    "ctr": 11.76
+    "impressions": 16,
+    "ctr": 12.5
    }
   },
   {
@@ -1568,20 +1544,20 @@
    "likes": 26,
    "commentaires": 1,
    "analytics_28j": {
-    "views": 40,
+    "views": 36,
     "estimatedMinutesWatched": 3,
-    "averageViewDuration": 10,
-    "averageViewPercentage": 47.11,
+    "averageViewDuration": 9,
+    "averageViewPercentage": 42.16,
     "subscribersGained": 0
    },
    "restes": {
-    "vues": 40,
-    "engagees": 17,
-    "pct": 42.5
+    "vues": 36,
+    "engagees": 15,
+    "pct": 41.7
    },
    "miniature_7j": {
-    "impressions": 152,
-    "ctr": 3.95
+    "impressions": 162,
+    "ctr": 4.32
    }
   },
   {
@@ -1607,7 +1583,7 @@
     "pct": 0.0
    },
    "miniature_7j": {
-    "impressions": 3,
+    "impressions": 2,
     "ctr": 0.0
    }
   },
@@ -1634,7 +1610,7 @@
     "pct": 33.3
    },
    "miniature_7j": {
-    "impressions": 9,
+    "impressions": 7,
     "ctr": 0.0
    }
   },
@@ -1648,18 +1624,7 @@
    "vues": 96,
    "likes": 2,
    "commentaires": 1,
-   "analytics_28j": {
-    "views": 1,
-    "estimatedMinutesWatched": 0,
-    "averageViewDuration": 0,
-    "averageViewPercentage": 0,
-    "subscribersGained": 0
-   },
-   "restes": {
-    "vues": 1,
-    "engagees": 0,
-    "pct": 0.0
-   },
+   "analytics_28j": null,
    "miniature_7j": {
     "impressions": 16,
     "ctr": 0.0
@@ -1676,16 +1641,16 @@
    "likes": 11,
    "commentaires": 1,
    "analytics_28j": {
-    "views": 10,
+    "views": 9,
     "estimatedMinutesWatched": 0,
     "averageViewDuration": 8,
     "averageViewPercentage": 29.220000000000002,
     "subscribersGained": 0
    },
    "restes": {
-    "vues": 10,
+    "vues": 9,
     "engagees": 4,
-    "pct": 40.0
+    "pct": 44.4
    },
    "miniature_7j": {
     "impressions": 12,
@@ -1715,7 +1680,7 @@
     "pct": 50.0
    },
    "miniature_7j": {
-    "impressions": 3,
+    "impressions": 4,
     "ctr": 0.0
    }
   },
@@ -1730,19 +1695,19 @@
    "likes": 15,
    "commentaires": 1,
    "analytics_28j": {
-    "views": 12,
-    "estimatedMinutesWatched": 2,
+    "views": 10,
+    "estimatedMinutesWatched": 1,
     "averageViewDuration": 27,
-    "averageViewPercentage": 98.54,
+    "averageViewPercentage": 98.64,
     "subscribersGained": 0
    },
    "restes": {
-    "vues": 12,
-    "engagees": 4,
-    "pct": 33.3
+    "vues": 10,
+    "engagees": 3,
+    "pct": 30.0
    },
    "miniature_7j": {
-    "impressions": 23,
+    "impressions": 19,
     "ctr": 0.0
    }
   },
@@ -1758,7 +1723,7 @@
    "commentaires": 3,
    "analytics_28j": null,
    "miniature_7j": {
-    "impressions": 5,
+    "impressions": 4,
     "ctr": 0.0
    }
   },
@@ -1868,7 +1833,7 @@
     "pct": 0.0
    },
    "miniature_7j": {
-    "impressions": 3,
+    "impressions": 4,
     "ctr": 0.0
    }
   },
@@ -1879,20 +1844,20 @@
    "duree_s": 465,
    "format": "longue",
    "statut": "public",
-   "vues": 192,
+   "vues": 193,
    "likes": 3,
    "commentaires": 1,
    "analytics_28j": {
-    "views": 82,
-    "estimatedMinutesWatched": 168,
-    "averageViewDuration": 191,
-    "averageViewPercentage": 41.21,
+    "views": 79,
+    "estimatedMinutesWatched": 145,
+    "averageViewDuration": 174,
+    "averageViewPercentage": 37.55,
     "subscribersGained": 0
    },
    "restes": {
-    "vues": 82,
-    "engagees": 51,
-    "pct": 62.2
+    "vues": 79,
+    "engagees": 48,
+    "pct": 60.8
    },
    "retention": {
     "a_30s": 0.667,
@@ -2018,8 +1983,8 @@
    },
    "depuis_shorts": "indisponible (400)",
    "miniature_7j": {
-    "impressions": 128,
-    "ctr": 3.12
+    "impressions": 142,
+    "ctr": 4.93
    }
   },
   {
@@ -2088,7 +2053,7 @@
     "pct": 50.0
    },
    "miniature_7j": {
-    "impressions": 9,
+    "impressions": 10,
     "ctr": 0.0
    }
   },
@@ -2115,7 +2080,7 @@
     "pct": 0.0
    },
    "miniature_7j": {
-    "impressions": 12,
+    "impressions": 14,
     "ctr": 0.0
    }
   },
@@ -2142,7 +2107,7 @@
     "pct": 0.0
    },
    "miniature_7j": {
-    "impressions": 3,
+    "impressions": 6,
     "ctr": 0.0
    }
   },
@@ -2158,7 +2123,7 @@
    "commentaires": 1,
    "analytics_28j": null,
    "miniature_7j": {
-    "impressions": 1,
+    "impressions": 2,
     "ctr": 0.0
    }
   },
@@ -2185,7 +2150,7 @@
     "pct": 0.0
    },
    "miniature_7j": {
-    "impressions": 10,
+    "impressions": 12,
     "ctr": 0.0
    }
   },
@@ -2200,16 +2165,16 @@
    "likes": 2,
    "commentaires": 1,
    "analytics_28j": {
-    "views": 216,
-    "estimatedMinutesWatched": 321,
+    "views": 210,
+    "estimatedMinutesWatched": 318,
     "averageViewDuration": 177,
-    "averageViewPercentage": 36.36,
+    "averageViewPercentage": 36.4,
     "subscribersGained": 0
    },
    "restes": {
-    "vues": 216,
-    "engagees": 96,
-    "pct": 44.4
+    "vues": 210,
+    "engagees": 95,
+    "pct": 45.2
    },
    "retention": {
     "a_30s": 0.653,
@@ -2330,20 +2295,20 @@
    },
    "depuis_shorts": "indisponible (400)",
    "miniature_7j": {
-    "impressions": 63,
+    "impressions": 62,
     "ctr": 0.0
    }
   }
  ],
  "sources_trafic_28j": {
-  "SHORTS": 4342,
-  "YT_SEARCH": 450,
-  "SUBSCRIBER": 212,
-  "RELATED_VIDEO": 107,
+  "SHORTS": 4310,
+  "YT_SEARCH": 423,
+  "SUBSCRIBER": 206,
+  "RELATED_VIDEO": 104,
   "YT_CHANNEL": 62,
-  "YT_OTHER_PAGE": 49,
-  "NOTIFICATION": 30,
-  "NO_LINK_OTHER": 11,
+  "YT_OTHER_PAGE": 48,
+  "NOTIFICATION": 28,
+  "NO_LINK_OTHER": 10,
   "EXT_URL": 4,
   "HASHTAGS": 2,
   "PLAYLIST": 1
@@ -2357,14 +2322,14 @@
  },
  "pilotage": {
   "evolution_24h": {
-   "depuis": "2026-12-09",
-   "abonnes": 2,
-   "vues": 407
+   "depuis": "2026-12-10",
+   "abonnes": 0,
+   "vues": 364
   },
   "evolution_7j": {
-   "depuis": "2026-12-03",
+   "depuis": "2026-12-04",
    "abonnes": 2,
-   "vues": 1193
+   "vues": 1557
   },
   "shorts_par_jour_7j": {
    "2026-12-06": 1,
