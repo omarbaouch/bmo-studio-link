@@ -26,5 +26,14 @@
  "categorie": 27,
  "commentaire": "Combien tu paies ta plaquette de 250 g en ce moment, et dans quel magasin ? Ressors un vieux ticket et compare : ça a baissé chez toi ?",
  "publier_le": "2026-12-16T18:00:00+01:00",
- "playlist": "Le vrai prix — la série"
+ "playlist": "Le vrai prix — la série",
+ "resultat": {
+  "id": "hARVbSLkS-E",
+  "lien": "https://youtu.be/hARVbSLkS-E",
+  "statut_youtube": "private",
+  "miniature": "ok",
+  "playlist": "ok (Le vrai prix — la série)",
+  "commentaire": "en attente",
+  "envoye_le": "2026-12-16T08:47:58.699104+00:00"
+ }
 }
