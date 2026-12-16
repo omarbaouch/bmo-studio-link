@@ -14,5 +14,13 @@
  "publier_le": "2026-12-17T18:00:00+01:00",
  "forcer_heure": true,
  "format": "short",
- "playlist": "Le vrai prix — la série"
+ "playlist": "Le vrai prix — la série",
+ "resultat": {
+  "id": "N75IPDwhn0k",
+  "lien": "https://youtu.be/N75IPDwhn0k",
+  "statut_youtube": "private",
+  "playlist": "ok (Le vrai prix — la série)",
+  "commentaire": "en attente",
+  "envoye_le": "2026-12-16T08:49:05.752034+00:00"
+ }
 }
