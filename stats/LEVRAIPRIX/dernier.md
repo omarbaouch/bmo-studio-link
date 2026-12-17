@@ -1,4 +1,4 @@
-# Le Vrai Prix — 2026-12-17 08:14 UTC
+# Le Vrai Prix — 2026-12-17 11:44 UTC
 
 Abonnés : 15 · vues totales : 16653
 
@@ -85,7 +85,7 @@ Sources de trafic (28 j) : SHORTS 3028, YT_SEARCH 337, ACCUEIL_NAVIGATION(SUBSCR
 | 2026-11-07 | short | Pourquoi ton chocolat fait « clac » quand tu le casses ? #sh | 287 | 100.0 % | 5 s | 23 % | 0 | 5 |  |
 | 2026-11-06 | short | 3 gestes pour payer ton plein moins cher #shorts | 252 | 0.0 % | 0 s | 0 % | 0 | 3 |  |
 | 2026-11-05 | short | Ton jean à 100 € : combien pour l'ouvrière ? #shorts | 121 |  | 0 s | 0 % |  | 1 |  |
-| 2026-11-05 | short | Combien de cabosses pour UNE tablette de chocolat ? #shorts | 41 | 60.0 % | 12 s | 52 % | 0 | 10 |  |
+| 2026-11-05 | short | Combien de cabosses pour UNE tablette de chocolat ? #shorts | 42 | 60.0 % | 12 s | 52 % | 0 | 10 |  |
 | 2026-11-05 | short | Sur un paquet de cigarettes, l'État prend combien ? #shorts | 1001 | 35.7 % | 7 s | 35 % | 0 | 109 |  |
 | 2026-11-05 | short | Ta tablette de chocolat est taxée à combien ? #shorts | 252 |  | 0 s | 0 % |  | 6 |  |
 | 2026-11-04 | short | Ton café en capsule, tu le paies combien au kilo ? #shorts | 1137 | 50.0 % | 4 s | 18 % | 0 | 7 |  |
@@ -103,7 +103,7 @@ Sources de trafic (28 j) : SHORTS 3028, YT_SEARCH 337, ACCUEIL_NAVIGATION(SUBSCR
 | 2026-11-03 | short | Combien de cabosses pour UNE tablette de chocolat ? #shorts | 0 |  | 0 s | 0 % |  |  |  |
 | 2026-11-03 | short | Ta tablette de chocolat est taxée à combien ? #shorts | 1 |  | 0 s | 0 % |  |  |  |
 | 2026-11-03 | short | Une fève de cacao fraîche, ça a quel goût ? #shorts | 105 |  | 0 s | 0 % |  | 24 |  |
-| 2026-11-03 | longue | Le cacao a perdu près de 60 %… et ta tablette ? | 197 |  | 174 s | 37 % | 0 | 129 | 0.78 % |
+| 2026-11-03 | longue | Le cacao a perdu près de 60 %… et ta tablette ? | 198 |  | 174 s | 37 % | 0 | 129 | 0.78 % |
 | 2026-11-03 | short | Combien garde le meunier sur ta baguette ? #shorts | 91 |  | 0 s | 0 % |  | 2 |  |
 | 2026-11-03 | short | Ton pain cuit à combien de degrés ? #shorts | 479 | 50.0 % | 21 s | 122 % | 0 | 8 |  |
 | 2026-11-03 | short | La baguette à 29 centimes : qui paie vraiment ? #shorts | 357 | 33.3 % | 51 s | 105 % | 0 | 20 |  |
