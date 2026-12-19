@@ -1,4 +1,4 @@
-# Le Vrai Prix — 2026-12-19 08:15 UTC
+# Le Vrai Prix — 2026-12-19 10:50 UTC
 
 Abonnés : 15 · vues totales : 17050
 
@@ -29,10 +29,10 @@ Sources de trafic (28 j) : SHORTS 2847, YT_SEARCH 326, ACCUEIL_NAVIGATION(SUBSCR
 
 | Publiée | Format | Titre | Vues | Restés | Durée moy. | % regardé | Abonnés + | Impressions 7 j | Clic |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-18 | short | Beurre : 13 centimes de TVA. Et les autres ? #shorts | 324 |  | 0 s | 0 % |  |  |  |
-| 2026-12-17 | short | 5,5 litres de lait pour ton beurre #shorts | 436 |  | 0 s | 0 % |  | 3 |  |
+| 2026-12-18 | short | Beurre : 13 centimes de TVA. Et les autres ? #shorts | 343 |  | 0 s | 0 % |  |  |  |
+| 2026-12-17 | short | 5,5 litres de lait pour ton beurre #shorts | 448 |  | 0 s | 0 % |  | 3 |  |
 | 2026-12-16 | longue | Pourquoi le beurre est si cher ? | 4 |  | 259 s | 53 % | 0 | 127 | 0.79 % |
-| 2026-12-16 | short | Le beurre en gros divisé par 2 #shorts | 0 |  | 0 s | 0 % |  |  |  |
+| 2026-12-16 | short | Le beurre en gros divisé par 2 #shorts | 2 |  | 0 s | 0 % |  |  |  |
 | 2026-12-12 | short | Prix de l'électricité qui change toutes les heures : danger  | 79 | 11.4 % | 16 s | 73 % | 0 | 61 | 1.64 % |
 | 2026-12-11 | short | Ton vieux contrat d'électricité te coûte combien ? #shorts | 76 | 14.5 % | 11 s | 57 % | 0 | 52 |  |
 | 2026-12-11 | short | Ta bouteille de vin à 5 € : combien de taxe sur l'alcool ? # | 60 | 21.1 % | 14 s | 62 % | 0 | 239 | 2.51 % |
@@ -43,7 +43,7 @@ Sources de trafic (28 j) : SHORTS 2847, YT_SEARCH 326, ACCUEIL_NAVIGATION(SUBSCR
 | 2026-12-08 | short | 4 000 € d'électricité en un mois : comment c'est possible ?  | 130 | 20.0 % | 11 s | 58 % | 0 | 5 |  |
 | 2026-12-08 | short | Gaz : encore +5,8 % en décembre. Combien pour toi ? #shorts | 218 | 19.3 % | 15 s | 60 % | 0 | 69 |  |
 | 2026-12-07 | short | Électricité : ta remise de −20 % va finir. Et après ? #short | 34 | 5.9 % | 5 s | 31 % | 0 | 5 |  |
-| 2026-12-07 | short | Péages : combien de plus au 1er février 2027 ? #shorts | 1 | 100.0 % | 21 s | 87 % | 0 |  |  |
+| 2026-12-07 | short | Péages : combien de plus au 1er février 2027 ? #shorts | 3 | 100.0 % | 21 s | 87 % | 0 |  |  |
 | 2026-12-06 | short | Facture d'électricité : où vont tes 100 € ? #shorts | 452 | 13.1 % | 12 s | 61 % | 0 | 40 | 2.5 % |
 | 2026-12-05 | longue | Offre électricité moins chère 2026 : 5 pièges à éviter | 13 |  | 221 s | 32 % | 0 | 79 | 2.53 % |
 | 2026-12-01 | short | Ta cartouche d'encre à 17,95 € : combien le litre ? #shorts | 14 | 21.4 % | 15 s | 63 % | 0 | 1 |  |
@@ -115,7 +115,7 @@ Sources de trafic (28 j) : SHORTS 2847, YT_SEARCH 326, ACCUEIL_NAVIGATION(SUBSCR
 
 « Restés » = vues engagées / vues (qui n'a pas balayé le Short). Chaîne : 21.7 % sur 12 Shorts de 50 vues et plus. Repère : les Shorts qui décollent sont à 70 % et plus.
 
-Shorts : moyenne 210 vues. Au-dessus de la moyenne (formats à refaire) : « Ton café en capsule, tu le paies combien au kilo ? » (1137); « Ton beurre : pourquoi il coûte si cher ? #shorts » (1022); « Sur un paquet de cigarettes, l'État prend combien  » (1004); « Ta tablette de chocolat : combien pour le planteur » (752); « Le vrai prix du blé dans ta baguette ? #shorts » (674); « Ton livre à 20 € : combien pour l'auteur ? #shorts » (649); « Le goût du chocolat, il vient d'où ? #shorts » (643); « Le goût du chocolat, il vient d'où ? #shorts » (643); « Ton steak haché : combien pour l'éleveur ? #shorts » (521); « Ton pain cuit à combien de degrés ? #shorts » (479); « L'eau en bouteille, combien de fois plus chère ? # » (469); « Facture d'électricité : où vont tes 100 € ? #short » (452); « 5,5 litres de lait pour ton beurre #shorts » (436); « Ta boîte de Doliprane à 2,18 € : qui touche quoi ? » (425); « Un iPhone coûte combien à fabriquer ? #shorts » (407); « La baguette à 29 centimes : qui paie vraiment ? #s » (357); « Beurre : 13 centimes de TVA. Et les autres ? #shor » (324); « Mutuelle 2027 : combien de plus pour toi ? #shorts » (290); « Pourquoi ton chocolat fait « clac » quand tu le ca » (287); « Pourquoi ton chocolat fait « clac » quand tu le ca » (287); « 3 gestes pour payer ton plein moins cher #shorts » (252); « Ta tablette de chocolat est taxée à combien ? #sho » (252); « Tes lunettes à 300 € : qui paie vraiment ? #shorts » (243); « Ton passe Navigo coûte vraiment combien ? #shorts » (240); « Gaz : encore +5,8 % en décembre. Combien pour toi  » (218); « Combien de pâte crue pour UNE baguette ? #shorts » (216)
+Shorts : moyenne 211 vues. Au-dessus de la moyenne (formats à refaire) : « Ton café en capsule, tu le paies combien au kilo ? » (1137); « Ton beurre : pourquoi il coûte si cher ? #shorts » (1022); « Sur un paquet de cigarettes, l'État prend combien  » (1004); « Ta tablette de chocolat : combien pour le planteur » (752); « Le vrai prix du blé dans ta baguette ? #shorts » (674); « Ton livre à 20 € : combien pour l'auteur ? #shorts » (649); « Le goût du chocolat, il vient d'où ? #shorts » (643); « Le goût du chocolat, il vient d'où ? #shorts » (643); « Ton steak haché : combien pour l'éleveur ? #shorts » (521); « Ton pain cuit à combien de degrés ? #shorts » (479); « L'eau en bouteille, combien de fois plus chère ? # » (469); « Facture d'électricité : où vont tes 100 € ? #short » (452); « 5,5 litres de lait pour ton beurre #shorts » (448); « Ta boîte de Doliprane à 2,18 € : qui touche quoi ? » (425); « Un iPhone coûte combien à fabriquer ? #shorts » (407); « La baguette à 29 centimes : qui paie vraiment ? #s » (357); « Beurre : 13 centimes de TVA. Et les autres ? #shor » (343); « Mutuelle 2027 : combien de plus pour toi ? #shorts » (290); « Pourquoi ton chocolat fait « clac » quand tu le ca » (287); « Pourquoi ton chocolat fait « clac » quand tu le ca » (287); « 3 gestes pour payer ton plein moins cher #shorts » (252); « Ta tablette de chocolat est taxée à combien ? #sho » (252); « Tes lunettes à 300 € : qui paie vraiment ? #shorts » (243); « Ton passe Navigo coûte vraiment combien ? #shorts » (240); « Gaz : encore +5,8 % en décembre. Combien pour toi  » (218); « Combien de pâte crue pour UNE baguette ? #shorts » (216)
 
 ### D'où viennent les vues des vidéos longues (depuis la sortie)
 - « Pourquoi le beurre est si cher ? » : YT_SEARCH 1, RELATED_VIDEO 1, YT_OTHER_PAGE 1, NO_LINK_OTHER 0

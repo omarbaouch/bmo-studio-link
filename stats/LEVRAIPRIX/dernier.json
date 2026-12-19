@@ -1,6 +1,6 @@
 {
  "chaine": "Le Vrai Prix",
- "date": "2026-12-19T08:15:24.210499+00:00",
+ "date": "2026-12-19T10:50:43.556521+00:00",
  "abonnes": 15,
  "vues_totales": 17050,
  "autorisations": [
@@ -22,7 +22,7 @@
    "duree_s": 22,
    "format": "short",
    "statut": "public",
-   "vues": 324,
+   "vues": 343,
    "likes": 4,
    "commentaires": 1,
    "analytics_28j": null
@@ -34,7 +34,7 @@
    "duree_s": 20,
    "format": "short",
    "statut": "public",
-   "vues": 436,
+   "vues": 448,
    "likes": 2,
    "commentaires": 1,
    "analytics_28j": null,
@@ -84,7 +84,7 @@
    "duree_s": 24,
    "format": "short",
    "statut": "private",
-   "vues": 0,
+   "vues": 2,
    "likes": 0,
    "commentaires": 0,
    "analytics_28j": null
@@ -366,7 +366,7 @@
    "duree_s": 25,
    "format": "short",
    "statut": "private",
-   "vues": 1,
+   "vues": 3,
    "likes": 0,
    "commentaires": 0,
    "analytics_28j": {
