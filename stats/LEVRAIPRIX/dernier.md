@@ -1,14 +1,14 @@
-# Le Vrai Prix — 2026-12-20 08:14 UTC
+# Le Vrai Prix — 2026-12-20 10:54 UTC
 
-Abonnés : 15 · vues totales : 17507
+Abonnés : 15 · vues totales : 17515
 
 ## Pilotage de la chaîne
 
 - ⚠️ 5 Short(s) en double : à passer en privé (le moins vu de chaque paire, liste plus bas)
 - ⚠️ Aucun abonné gagné en 7 jours
 
-- Sur 24 h : +0 abonnés, +457 vues (depuis le 2026-12-19)
-- Sur 7 jours : +0 abonnés, +905 vues (depuis le 2026-12-13)
+- Sur 24 h : +0 abonnés, +465 vues (depuis le 2026-12-19)
+- Sur 7 jours : +0 abonnés, +913 vues (depuis le 2026-12-13)
 - Shorts publiés par jour : 12-17 1, 12-18 1
 
 **Seuils de monétisation** (il faut les abonnés ET l'un des deux autres)
@@ -29,7 +29,7 @@ Sources de trafic (28 j) : SHORTS 2851, YT_SEARCH 310, ACCUEIL_NAVIGATION(SUBSCR
 
 | Publiée | Format | Titre | Vues | Restés | Durée moy. | % regardé | Abonnés + | Impressions 7 j | Clic |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-18 | short | Beurre : 13 centimes de TVA. Et les autres ? #shorts | 354 |  | 0 s | 0 % |  | 2 |  |
+| 2026-12-18 | short | Beurre : 13 centimes de TVA. Et les autres ? #shorts | 355 |  | 0 s | 0 % |  | 2 |  |
 | 2026-12-17 | short | 5,5 litres de lait pour ton beurre #shorts | 469 | 33.6 % | 12 s | 65 % | 0 | 14 |  |
 | 2026-12-16 | longue | Pourquoi le beurre est si cher ? | 6 |  | 259 s | 53 % | 0 | 128 | 0.78 % |
 | 2026-12-16 | short | Le beurre en gros divisé par 2 #shorts | 2 |  | 0 s | 0 % |  |  |  |
@@ -115,7 +115,7 @@ Sources de trafic (28 j) : SHORTS 2851, YT_SEARCH 310, ACCUEIL_NAVIGATION(SUBSCR
 
 « Restés » = vues engagées / vues (qui n'a pas balayé le Short). Chaîne : 22.2 % sur 12 Shorts de 50 vues et plus. Repère : les Shorts qui décollent sont à 70 % et plus.
 
-Shorts : moyenne 211 vues. Au-dessus de la moyenne (formats à refaire) : « Ton café en capsule, tu le paies combien au kilo ? » (1137); « Ton beurre : pourquoi il coûte si cher ? #shorts » (1022); « Sur un paquet de cigarettes, l'État prend combien  » (1005); « Ta tablette de chocolat : combien pour le planteur » (752); « Le vrai prix du blé dans ta baguette ? #shorts » (674); « Ton livre à 20 € : combien pour l'auteur ? #shorts » (649); « Le goût du chocolat, il vient d'où ? #shorts » (643); « Le goût du chocolat, il vient d'où ? #shorts » (643); « Ton steak haché : combien pour l'éleveur ? #shorts » (521); « Ton pain cuit à combien de degrés ? #shorts » (479); « 5,5 litres de lait pour ton beurre #shorts » (469); « L'eau en bouteille, combien de fois plus chère ? # » (469); « Facture d'électricité : où vont tes 100 € ? #short » (452); « Ta boîte de Doliprane à 2,18 € : qui touche quoi ? » (426); « Un iPhone coûte combien à fabriquer ? #shorts » (407); « La baguette à 29 centimes : qui paie vraiment ? #s » (357); « Beurre : 13 centimes de TVA. Et les autres ? #shor » (354); « Mutuelle 2027 : combien de plus pour toi ? #shorts » (290); « Pourquoi ton chocolat fait « clac » quand tu le ca » (287); « Pourquoi ton chocolat fait « clac » quand tu le ca » (287); « 3 gestes pour payer ton plein moins cher #shorts » (252); « Ta tablette de chocolat est taxée à combien ? #sho » (252); « Tes lunettes à 300 € : qui paie vraiment ? #shorts » (243); « Ton passe Navigo coûte vraiment combien ? #shorts » (240); « Gaz : encore +5,8 % en décembre. Combien pour toi  » (218); « Combien de pâte crue pour UNE baguette ? #shorts » (216)
+Shorts : moyenne 211 vues. Au-dessus de la moyenne (formats à refaire) : « Ton café en capsule, tu le paies combien au kilo ? » (1137); « Ton beurre : pourquoi il coûte si cher ? #shorts » (1022); « Sur un paquet de cigarettes, l'État prend combien  » (1005); « Ta tablette de chocolat : combien pour le planteur » (752); « Le vrai prix du blé dans ta baguette ? #shorts » (674); « Ton livre à 20 € : combien pour l'auteur ? #shorts » (649); « Le goût du chocolat, il vient d'où ? #shorts » (643); « Le goût du chocolat, il vient d'où ? #shorts » (643); « Ton steak haché : combien pour l'éleveur ? #shorts » (521); « Ton pain cuit à combien de degrés ? #shorts » (479); « 5,5 litres de lait pour ton beurre #shorts » (469); « L'eau en bouteille, combien de fois plus chère ? # » (469); « Facture d'électricité : où vont tes 100 € ? #short » (452); « Ta boîte de Doliprane à 2,18 € : qui touche quoi ? » (426); « Un iPhone coûte combien à fabriquer ? #shorts » (407); « La baguette à 29 centimes : qui paie vraiment ? #s » (357); « Beurre : 13 centimes de TVA. Et les autres ? #shor » (355); « Mutuelle 2027 : combien de plus pour toi ? #shorts » (290); « Pourquoi ton chocolat fait « clac » quand tu le ca » (287); « Pourquoi ton chocolat fait « clac » quand tu le ca » (287); « 3 gestes pour payer ton plein moins cher #shorts » (252); « Ta tablette de chocolat est taxée à combien ? #sho » (252); « Tes lunettes à 300 € : qui paie vraiment ? #shorts » (243); « Ton passe Navigo coûte vraiment combien ? #shorts » (240); « Gaz : encore +5,8 % en décembre. Combien pour toi  » (218); « Combien de pâte crue pour UNE baguette ? #shorts » (216)
 
 ### D'où viennent les vues des vidéos longues (depuis la sortie)
 - « Pourquoi le beurre est si cher ? » : YT_SEARCH 2, RELATED_VIDEO 1, YT_OTHER_PAGE 1, NO_LINK_OTHER 0
