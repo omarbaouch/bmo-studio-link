@@ -17,5 +17,12 @@
  "commentaire": "Tu t'attendais à quoi, tout au fond ? 👇",
  "publier_le": "2026-12-23T18:00:00+01:00",
  "forcer_heure": true,
- "format": "short"
+ "format": "short",
+ "resultat": {
+  "id": "MD2fUta6CwM",
+  "lien": "https://youtu.be/MD2fUta6CwM",
+  "statut_youtube": "private",
+  "commentaire": "en attente",
+  "envoye_le": "2026-12-21T13:56:11.139705+00:00"
+ }
 }
