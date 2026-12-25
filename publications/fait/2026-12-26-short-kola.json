@@ -18,5 +18,12 @@
  "commentaire": "Tu descendrais, toi ? 👇",
  "publier_le": "2026-12-26T18:00:00+01:00",
  "forcer_heure": true,
- "format": "short"
+ "format": "short",
+ "resultat": {
+  "id": "JymA5LIZWaU",
+  "lien": "https://youtu.be/JymA5LIZWaU",
+  "statut_youtube": "private",
+  "commentaire": "en attente",
+  "envoye_le": "2026-12-25T15:52:07.632806+00:00"
+ }
 }
