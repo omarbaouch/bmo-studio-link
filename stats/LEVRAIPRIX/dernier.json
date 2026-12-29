@@ -1,6 +1,6 @@
 {
  "chaine": "Le Vrai Prix",
- "date": "2026-12-29T08:15:37.012821+00:00",
+ "date": "2026-12-29T13:39:41.434226+00:00",
  "abonnes": 19,
  "vues_totales": 19959,
  "autorisations": [
@@ -22,7 +22,7 @@
    "duree_s": 32,
    "format": "short",
    "statut": "public",
-   "vues": 153,
+   "vues": 156,
    "likes": 8,
    "commentaires": 1,
    "analytics_28j": null
@@ -50,8 +50,8 @@
     "pct": 46.0
    },
    "miniature_7j": {
-    "impressions": 48,
-    "ctr": 4.17
+    "impressions": 74,
+    "ctr": 4.05
    }
   },
   {
@@ -77,8 +77,8 @@
     "pct": 41.7
    },
    "miniature_7j": {
-    "impressions": 45,
-    "ctr": 2.22
+    "impressions": 66,
+    "ctr": 3.03
    }
   },
   {
@@ -104,7 +104,7 @@
     "pct": 50.0
    },
    "miniature_7j": {
-    "impressions": 66,
+    "impressions": 88,
     "ctr": 0.0
    }
   },
@@ -131,8 +131,8 @@
     "pct": 38.4
    },
    "miniature_7j": {
-    "impressions": 68,
-    "ctr": 2.94
+    "impressions": 91,
+    "ctr": 2.2
    }
   },
   {
@@ -158,8 +158,8 @@
     "pct": 43.9
    },
    "miniature_7j": {
-    "impressions": 146,
-    "ctr": 2.74
+    "impressions": 184,
+    "ctr": 3.26
    }
   },
   {
@@ -306,8 +306,8 @@
    },
    "depuis_shorts": "indisponible (400)",
    "miniature_7j": {
-    "impressions": 388,
-    "ctr": 4.64
+    "impressions": 410,
+    "ctr": 4.63
    }
   },
   {
@@ -333,7 +333,7 @@
     "pct": 12.3
    },
    "miniature_7j": {
-    "impressions": 36,
+    "impressions": 55,
     "ctr": 0.0
    }
   },
@@ -360,7 +360,7 @@
     "pct": 14.5
    },
    "miniature_7j": {
-    "impressions": 33,
+    "impressions": 52,
     "ctr": 0.0
    }
   },
@@ -387,7 +387,7 @@
     "pct": 19.0
    },
    "miniature_7j": {
-    "impressions": 83,
+    "impressions": 117,
     "ctr": 0.0
    }
   },
@@ -414,7 +414,7 @@
     "pct": 11.7
    },
    "miniature_7j": {
-    "impressions": 32,
+    "impressions": 51,
     "ctr": 0.0
    }
   },
@@ -441,7 +441,7 @@
     "pct": 16.2
    },
    "miniature_7j": {
-    "impressions": 33,
+    "impressions": 51,
     "ctr": 0.0
    }
   },
@@ -468,7 +468,7 @@
     "pct": 21.2
    },
    "miniature_7j": {
-    "impressions": 20,
+    "impressions": 30,
     "ctr": 0.0
    }
   },
@@ -495,7 +495,7 @@
     "pct": 19.3
    },
    "miniature_7j": {
-    "impressions": 37,
+    "impressions": 45,
     "ctr": 0.0
    }
   },
@@ -522,7 +522,7 @@
     "pct": 20.0
    },
    "miniature_7j": {
-    "impressions": 11,
+    "impressions": 16,
     "ctr": 0.0
    }
   },
@@ -549,8 +549,8 @@
     "pct": 19.6
    },
    "miniature_7j": {
-    "impressions": 26,
-    "ctr": 7.69
+    "impressions": 31,
+    "ctr": 6.45
    }
   },
   {
@@ -576,7 +576,7 @@
     "pct": 5.9
    },
    "miniature_7j": {
-    "impressions": 9,
+    "impressions": 14,
     "ctr": 0.0
    }
   },
@@ -603,7 +603,7 @@
     "pct": 13.1
    },
    "miniature_7j": {
-    "impressions": 9,
+    "impressions": 14,
     "ctr": 0.0
    }
   },
@@ -637,7 +637,7 @@
    },
    "depuis_shorts": "indisponible (400)",
    "miniature_7j": {
-    "impressions": 28,
+    "impressions": 30,
     "ctr": 0.0
    }
   },
@@ -664,7 +664,7 @@
     "pct": 21.4
    },
    "miniature_7j": {
-    "impressions": 7,
+    "impressions": 11,
     "ctr": 0.0
    }
   },
@@ -691,7 +691,7 @@
     "pct": 30.7
    },
    "miniature_7j": {
-    "impressions": 19,
+    "impressions": 23,
     "ctr": 0.0
    }
   },
@@ -713,7 +713,7 @@
     "subscribersGained": 0
    },
    "miniature_7j": {
-    "impressions": 4,
+    "impressions": 7,
     "ctr": 0.0
    }
   },
@@ -740,7 +740,7 @@
     "pct": 100.0
    },
    "miniature_7j": {
-    "impressions": 19,
+    "impressions": 22,
     "ctr": 0.0
    }
   },
@@ -756,7 +756,7 @@
    "commentaires": 1,
    "analytics_28j": null,
    "miniature_7j": {
-    "impressions": 11,
+    "impressions": 14,
     "ctr": 0.0
    }
   },
@@ -783,7 +783,7 @@
     "pct": 60.0
    },
    "miniature_7j": {
-    "impressions": 26,
+    "impressions": 31,
     "ctr": 0.0
    }
   },
@@ -799,7 +799,7 @@
    "commentaires": 1,
    "analytics_28j": null,
    "miniature_7j": {
-    "impressions": 7,
+    "impressions": 11,
     "ctr": 0.0
    }
   },
@@ -826,7 +826,7 @@
     "pct": 20.0
    },
    "miniature_7j": {
-    "impressions": 34,
+    "impressions": 38,
     "ctr": 0.0
    }
   },
@@ -853,7 +853,7 @@
     "pct": 50.0
    },
    "miniature_7j": {
-    "impressions": 12,
+    "impressions": 15,
     "ctr": 0.0
    }
   },
@@ -880,8 +880,8 @@
     "pct": 51.5
    },
    "miniature_7j": {
-    "impressions": 176,
-    "ctr": 3.98
+    "impressions": 187,
+    "ctr": 4.28
    }
   },
   {
@@ -907,7 +907,7 @@
     "pct": 50.0
    },
    "miniature_7j": {
-    "impressions": 11,
+    "impressions": 15,
     "ctr": 0.0
    }
   },
@@ -934,7 +934,7 @@
     "pct": 0.0
    },
    "miniature_7j": {
-    "impressions": 29,
+    "impressions": 35,
     "ctr": 0.0
    }
   },
@@ -950,7 +950,7 @@
    "commentaires": 1,
    "analytics_28j": null,
    "miniature_7j": {
-    "impressions": 7,
+    "impressions": 10,
     "ctr": 0.0
    }
   },
@@ -966,7 +966,7 @@
    "commentaires": 1,
    "analytics_28j": null,
    "miniature_7j": {
-    "impressions": 8,
+    "impressions": 14,
     "ctr": 0.0
    }
   },
@@ -990,7 +990,7 @@
    },
    "depuis_shorts": "indisponible (400)",
    "miniature_7j": {
-    "impressions": 5,
+    "impressions": 6,
     "ctr": 0.0
    }
   },
@@ -1006,7 +1006,7 @@
    "commentaires": 1,
    "analytics_28j": null,
    "miniature_7j": {
-    "impressions": 4,
+    "impressions": 7,
     "ctr": 0.0
    }
   },
@@ -1033,7 +1033,7 @@
     "pct": 100.0
    },
    "miniature_7j": {
-    "impressions": 5,
+    "impressions": 9,
     "ctr": 0.0
    }
   },
@@ -1049,7 +1049,7 @@
    "commentaires": 1,
    "analytics_28j": null,
    "miniature_7j": {
-    "impressions": 4,
+    "impressions": 7,
     "ctr": 0.0
    }
   },
@@ -1076,8 +1076,8 @@
     "pct": 33.3
    },
    "miniature_7j": {
-    "impressions": 8,
-    "ctr": 25.0
+    "impressions": 11,
+    "ctr": 18.18
    }
   },
   {
@@ -1092,7 +1092,7 @@
    "commentaires": 1,
    "analytics_28j": null,
    "miniature_7j": {
-    "impressions": 5,
+    "impressions": 8,
     "ctr": 0.0
    }
   },
@@ -1108,7 +1108,7 @@
    "commentaires": 1,
    "analytics_28j": null,
    "miniature_7j": {
-    "impressions": 4,
+    "impressions": 7,
     "ctr": 0.0
    }
   },
@@ -1135,8 +1135,8 @@
     "pct": 100.0
    },
    "miniature_7j": {
-    "impressions": 8,
-    "ctr": 25.0
+    "impressions": 11,
+    "ctr": 18.18
    }
   },
   {
@@ -1151,7 +1151,7 @@
    "commentaires": 1,
    "analytics_28j": null,
    "miniature_7j": {
-    "impressions": 6,
+    "impressions": 10,
     "ctr": 0.0
    }
   },
@@ -1178,7 +1178,7 @@
     "pct": 0.0
    },
    "miniature_7j": {
-    "impressions": 9,
+    "impressions": 13,
     "ctr": 0.0
    }
   },
@@ -1194,7 +1194,7 @@
    "commentaires": 0,
    "analytics_28j": null,
    "miniature_7j": {
-    "impressions": 4,
+    "impressions": 7,
     "ctr": 0.0
    }
   },
@@ -1210,7 +1210,7 @@
    "commentaires": 1,
    "analytics_28j": null,
    "miniature_7j": {
-    "impressions": 8,
+    "impressions": 11,
     "ctr": 0.0
    }
   },
@@ -1226,7 +1226,7 @@
    "commentaires": 1,
    "analytics_28j": null,
    "miniature_7j": {
-    "impressions": 4,
+    "impressions": 7,
     "ctr": 0.0
    }
   },
@@ -1253,7 +1253,7 @@
     "pct": 0.0
    },
    "miniature_7j": {
-    "impressions": 41,
+    "impressions": 50,
     "ctr": 0.0
    }
   },
@@ -1280,7 +1280,7 @@
     "pct": 0.0
    },
    "miniature_7j": {
-    "impressions": 10,
+    "impressions": 13,
     "ctr": 0.0
    }
   },
@@ -1444,7 +1444,7 @@
    "commentaires": 1,
    "analytics_28j": null,
    "miniature_7j": {
-    "impressions": 8,
+    "impressions": 12,
     "ctr": 0.0
    }
   },
@@ -1471,7 +1471,7 @@
     "pct": 0.0
    },
    "miniature_7j": {
-    "impressions": 9,
+    "impressions": 13,
     "ctr": 0.0
    }
   },
@@ -1498,7 +1498,7 @@
     "pct": 0.0
    },
    "miniature_7j": {
-    "impressions": 41,
+    "impressions": 50,
     "ctr": 0.0
    }
   },
@@ -1525,7 +1525,7 @@
     "pct": 0.0
    },
    "miniature_7j": {
-    "impressions": 10,
+    "impressions": 13,
     "ctr": 0.0
    }
   },
@@ -1541,7 +1541,7 @@
    "commentaires": 1,
    "analytics_28j": null,
    "miniature_7j": {
-    "impressions": 8,
+    "impressions": 12,
     "ctr": 0.0
    }
   },
@@ -1557,7 +1557,7 @@
    "commentaires": 1,
    "analytics_28j": null,
    "miniature_7j": {
-    "impressions": 10,
+    "impressions": 13,
     "ctr": 0.0
    }
   },
@@ -1573,7 +1573,7 @@
    "commentaires": 1,
    "analytics_28j": null,
    "miniature_7j": {
-    "impressions": 4,
+    "impressions": 7,
     "ctr": 0.0
    }
   },
@@ -1600,8 +1600,8 @@
     "pct": 71.4
    },
    "miniature_7j": {
-    "impressions": 38,
-    "ctr": 5.26
+    "impressions": 46,
+    "ctr": 4.35
    }
   },
   {
@@ -1616,7 +1616,7 @@
    "commentaires": 1,
    "analytics_28j": null,
    "miniature_7j": {
-    "impressions": 8,
+    "impressions": 11,
     "ctr": 0.0
    }
   },
@@ -1643,8 +1643,8 @@
     "pct": 33.3
    },
    "miniature_7j": {
-    "impressions": 145,
-    "ctr": 1.38
+    "impressions": 155,
+    "ctr": 1.94
    }
   },
   {
@@ -1654,12 +1654,12 @@
    "duree_s": 24,
    "format": "short",
    "statut": "public",
-   "vues": 252,
+   "vues": 253,
    "likes": 6,
    "commentaires": 1,
    "analytics_28j": null,
    "miniature_7j": {
-    "impressions": 7,
+    "impressions": 10,
     "ctr": 0.0
    }
   },
@@ -1675,7 +1675,7 @@
    "commentaires": 1,
    "analytics_28j": null,
    "miniature_7j": {
-    "impressions": 31,
+    "impressions": 37,
     "ctr": 0.0
    }
   },
@@ -1702,7 +1702,7 @@
     "pct": 33.3
    },
    "miniature_7j": {
-    "impressions": 12,
+    "impressions": 17,
     "ctr": 0.0
    }
   },
@@ -1849,7 +1849,7 @@
    },
    "depuis_shorts": "indisponible (400)",
    "miniature_7j": {
-    "impressions": 9,
+    "impressions": 11,
     "ctr": 0.0
    }
   },
@@ -1865,7 +1865,7 @@
    "commentaires": 1,
    "analytics_28j": null,
    "miniature_7j": {
-    "impressions": 5,
+    "impressions": 7,
     "ctr": 0.0
    }
   },
@@ -1892,7 +1892,7 @@
     "pct": 50.0
    },
    "miniature_7j": {
-    "impressions": 29,
+    "impressions": 36,
     "ctr": 0.0
    }
   },
@@ -1919,7 +1919,7 @@
     "pct": 0.0
    },
    "miniature_7j": {
-    "impressions": 12,
+    "impressions": 15,
     "ctr": 0.0
    }
   },
@@ -1946,7 +1946,7 @@
     "pct": 50.0
    },
    "miniature_7j": {
-    "impressions": 3,
+    "impressions": 5,
     "ctr": 0.0
    }
   },
@@ -1973,7 +1973,7 @@
     "pct": 25.0
    },
    "miniature_7j": {
-    "impressions": 32,
+    "impressions": 38,
     "ctr": 0.0
    }
   },
@@ -1989,7 +1989,7 @@
    "commentaires": 3,
    "analytics_28j": null,
    "miniature_7j": {
-    "impressions": 5,
+    "impressions": 7,
     "ctr": 0.0
    }
   },
@@ -2016,7 +2016,7 @@
     "pct": 100.0
    },
    "miniature_7j": {
-    "impressions": 11,
+    "impressions": 14,
     "ctr": 0.0
    }
   },
@@ -2032,7 +2032,7 @@
    "commentaires": 0,
    "analytics_28j": null,
    "miniature_7j": {
-    "impressions": 3,
+    "impressions": 5,
     "ctr": 0.0
    }
   },
@@ -2048,7 +2048,7 @@
    "commentaires": 0,
    "analytics_28j": null,
    "miniature_7j": {
-    "impressions": 3,
+    "impressions": 5,
     "ctr": 0.0
    }
   },
@@ -2064,7 +2064,7 @@
    "commentaires": 0,
    "analytics_28j": null,
    "miniature_7j": {
-    "impressions": 3,
+    "impressions": 5,
     "ctr": 0.0
    }
   },
@@ -2080,7 +2080,7 @@
    "commentaires": 0,
    "analytics_28j": null,
    "miniature_7j": {
-    "impressions": 3,
+    "impressions": 5,
     "ctr": 0.0
    }
   },
@@ -2096,7 +2096,7 @@
    "commentaires": 0,
    "analytics_28j": null,
    "miniature_7j": {
-    "impressions": 3,
+    "impressions": 5,
     "ctr": 0.0
    }
   },
@@ -2123,7 +2123,7 @@
     "pct": 100.0
    },
    "miniature_7j": {
-    "impressions": 25,
+    "impressions": 28,
     "ctr": 0.0
    }
   },
@@ -2273,8 +2273,8 @@
    },
    "depuis_shorts": "indisponible (400)",
    "miniature_7j": {
-    "impressions": 52,
-    "ctr": 5.77
+    "impressions": 57,
+    "ctr": 5.26
    }
   },
   {
@@ -2289,7 +2289,7 @@
    "commentaires": 1,
    "analytics_28j": null,
    "miniature_7j": {
-    "impressions": 5,
+    "impressions": 7,
     "ctr": 0.0
    }
   },
@@ -2316,7 +2316,7 @@
     "pct": 50.0
    },
    "miniature_7j": {
-    "impressions": 16,
+    "impressions": 18,
     "ctr": 0.0
    }
   },
@@ -2343,8 +2343,8 @@
     "pct": 50.0
    },
    "miniature_7j": {
-    "impressions": 17,
-    "ctr": 11.76
+    "impressions": 22,
+    "ctr": 9.09
    }
   },
   {
@@ -2359,7 +2359,7 @@
    "commentaires": 1,
    "analytics_28j": null,
    "miniature_7j": {
-    "impressions": 4,
+    "impressions": 7,
     "ctr": 0.0
    }
   },
@@ -2386,7 +2386,7 @@
     "pct": 100.0
    },
    "miniature_7j": {
-    "impressions": 8,
+    "impressions": 11,
     "ctr": 0.0
    }
   },
@@ -2402,7 +2402,7 @@
    "commentaires": 1,
    "analytics_28j": null,
    "miniature_7j": {
-    "impressions": 5,
+    "impressions": 7,
     "ctr": 0.0
    }
   },
@@ -2418,7 +2418,7 @@
    "commentaires": 1,
    "analytics_28j": null,
    "miniature_7j": {
-    "impressions": 16,
+    "impressions": 18,
     "ctr": 0.0
    }
   },
@@ -2563,8 +2563,8 @@
    },
    "depuis_shorts": "indisponible (400)",
    "miniature_7j": {
-    "impressions": 27,
-    "ctr": 3.7
+    "impressions": 34,
+    "ctr": 5.88
    }
   }
  ],
@@ -2585,7 +2585,7 @@
   "heures_longues_365j": 17.6
  },
  "reporting": {
-  "rapports_disponibles": 11
+  "rapports_disponibles": 12
  },
  "pilotage": {
   "evolution_24h": {
