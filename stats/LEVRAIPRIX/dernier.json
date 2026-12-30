@@ -1,6 +1,6 @@
 {
  "chaine": "Le Vrai Prix",
- "date": "2026-12-30T08:14:48.476819+00:00",
+ "date": "2026-12-30T12:55:42.281504+00:00",
  "abonnes": 19,
  "vues_totales": 20041,
  "autorisations": [
@@ -22,7 +22,7 @@
    "duree_s": 32,
    "format": "short",
    "statut": "public",
-   "vues": 197,
+   "vues": 202,
    "likes": 9,
    "commentaires": 1,
    "analytics_28j": null,
@@ -54,8 +54,8 @@
     "pct": 45.9
    },
    "miniature_7j": {
-    "impressions": 90,
-    "ctr": 3.33
+    "impressions": 102,
+    "ctr": 2.94
    }
   },
   {
@@ -108,7 +108,7 @@
     "pct": 50.0
    },
    "miniature_7j": {
-    "impressions": 99,
+    "impressions": 102,
     "ctr": 0.0
    }
   },
@@ -135,7 +135,7 @@
     "pct": 38.4
    },
    "miniature_7j": {
-    "impressions": 97,
+    "impressions": 101,
     "ctr": 0.0
    }
   },
@@ -162,8 +162,8 @@
     "pct": 43.9
    },
    "miniature_7j": {
-    "impressions": 173,
-    "ctr": 3.47
+    "impressions": 175,
+    "ctr": 3.43
    }
   },
   {
@@ -313,8 +313,8 @@
    },
    "depuis_shorts": "indisponible (400)",
    "miniature_7j": {
-    "impressions": 282,
-    "ctr": 2.48
+    "impressions": 301,
+    "ctr": 2.33
    }
   },
   {
@@ -394,7 +394,7 @@
     "pct": 19.0
    },
    "miniature_7j": {
-    "impressions": 117,
+    "impressions": 122,
     "ctr": 0.0
    }
   },
@@ -502,7 +502,7 @@
     "pct": 19.3
    },
    "miniature_7j": {
-    "impressions": 44,
+    "impressions": 46,
     "ctr": 0.0
    }
   },
@@ -610,7 +610,7 @@
     "pct": 13.1
    },
    "miniature_7j": {
-    "impressions": 13,
+    "impressions": 14,
     "ctr": 0.0
    }
   },
@@ -644,7 +644,7 @@
    },
    "depuis_shorts": "indisponible (400)",
    "miniature_7j": {
-    "impressions": 31,
+    "impressions": 33,
     "ctr": 0.0
    }
   },
@@ -698,7 +698,7 @@
     "pct": 37.5
    },
    "miniature_7j": {
-    "impressions": 27,
+    "impressions": 29,
     "ctr": 0.0
    }
   },
@@ -747,7 +747,7 @@
     "pct": 100.0
    },
    "miniature_7j": {
-    "impressions": 22,
+    "impressions": 23,
     "ctr": 0.0
    }
   },
@@ -763,7 +763,7 @@
    "commentaires": 1,
    "analytics_28j": null,
    "miniature_7j": {
-    "impressions": 13,
+    "impressions": 14,
     "ctr": 0.0
    }
   },
@@ -790,7 +790,7 @@
     "pct": 50.0
    },
    "miniature_7j": {
-    "impressions": 30,
+    "impressions": 31,
     "ctr": 0.0
    }
   },
@@ -833,7 +833,7 @@
     "pct": 0.0
    },
    "miniature_7j": {
-    "impressions": 43,
+    "impressions": 48,
     "ctr": 0.0
    }
   },
@@ -887,8 +887,8 @@
     "pct": 53.1
    },
    "miniature_7j": {
-    "impressions": 154,
-    "ctr": 3.9
+    "impressions": 170,
+    "ctr": 4.71
    }
   },
   {
@@ -941,7 +941,7 @@
     "pct": 0.0
    },
    "miniature_7j": {
-    "impressions": 29,
+    "impressions": 31,
     "ctr": 0.0
    }
   },
@@ -997,7 +997,7 @@
    },
    "depuis_shorts": "indisponible (400)",
    "miniature_7j": {
-    "impressions": 8,
+    "impressions": 9,
     "ctr": 0.0
    }
   },
@@ -1088,7 +1088,7 @@
    "commentaires": 1,
    "analytics_28j": null,
    "miniature_7j": {
-    "impressions": 8,
+    "impressions": 9,
     "ctr": 0.0
    }
   },
@@ -1147,8 +1147,8 @@
    "commentaires": 1,
    "analytics_28j": null,
    "miniature_7j": {
-    "impressions": 16,
-    "ctr": 6.25
+    "impressions": 17,
+    "ctr": 5.88
    }
   },
   {
@@ -1249,7 +1249,7 @@
     "pct": 0.0
    },
    "miniature_7j": {
-    "impressions": 50,
+    "impressions": 51,
     "ctr": 0.0
    }
   },
@@ -1440,7 +1440,7 @@
    "commentaires": 1,
    "analytics_28j": null,
    "miniature_7j": {
-    "impressions": 13,
+    "impressions": 14,
     "ctr": 0.0
    }
   },
@@ -1494,7 +1494,7 @@
     "pct": 0.0
    },
    "miniature_7j": {
-    "impressions": 50,
+    "impressions": 51,
     "ctr": 0.0
    }
   },
@@ -1537,7 +1537,7 @@
    "commentaires": 1,
    "analytics_28j": null,
    "miniature_7j": {
-    "impressions": 13,
+    "impressions": 14,
     "ctr": 0.0
    }
   },
@@ -1580,7 +1580,7 @@
    "duree_s": 23,
    "format": "short",
    "statut": "public",
-   "vues": 43,
+   "vues": 44,
    "likes": 1,
    "commentaires": 1,
    "analytics_28j": {
@@ -1596,8 +1596,8 @@
     "pct": 66.7
    },
    "miniature_7j": {
-    "impressions": 40,
-    "ctr": 5.0
+    "impressions": 43,
+    "ctr": 4.65
    }
   },
   {
@@ -1639,8 +1639,8 @@
     "pct": 32.0
    },
    "miniature_7j": {
-    "impressions": 127,
-    "ctr": 2.36
+    "impressions": 133,
+    "ctr": 3.01
    }
   },
   {
@@ -1666,7 +1666,7 @@
    "duree_s": 21,
    "format": "short",
    "statut": "public",
-   "vues": 392,
+   "vues": 394,
    "likes": 5,
    "commentaires": 1,
    "analytics_28j": null,
@@ -1698,7 +1698,7 @@
     "pct": 33.3
    },
    "miniature_7j": {
-    "impressions": 18,
+    "impressions": 19,
     "ctr": 0.0
    }
   },
@@ -1861,7 +1861,7 @@
    "commentaires": 1,
    "analytics_28j": null,
    "miniature_7j": {
-    "impressions": 7,
+    "impressions": 9,
     "ctr": 0.0
    }
   },
@@ -1969,7 +1969,7 @@
     "pct": 25.0
    },
    "miniature_7j": {
-    "impressions": 36,
+    "impressions": 39,
     "ctr": 0.0
    }
   },
@@ -2012,7 +2012,7 @@
     "pct": 100.0
    },
    "miniature_7j": {
-    "impressions": 14,
+    "impressions": 15,
     "ctr": 0.0
    }
   },
@@ -2119,7 +2119,7 @@
     "pct": 100.0
    },
    "miniature_7j": {
-    "impressions": 28,
+    "impressions": 29,
     "ctr": 0.0
    }
   },
@@ -2269,8 +2269,8 @@
    },
    "depuis_shorts": "indisponible (400)",
    "miniature_7j": {
-    "impressions": 54,
-    "ctr": 9.26
+    "impressions": 57,
+    "ctr": 10.53
    }
   },
   {
@@ -2312,8 +2312,8 @@
     "pct": 50.0
    },
    "miniature_7j": {
-    "impressions": 20,
-    "ctr": 5.0
+    "impressions": 21,
+    "ctr": 4.76
    }
   },
   {
@@ -2382,7 +2382,7 @@
     "pct": 100.0
    },
    "miniature_7j": {
-    "impressions": 9,
+    "impressions": 11,
     "ctr": 0.0
    }
   },
@@ -2414,7 +2414,7 @@
    "commentaires": 1,
    "analytics_28j": null,
    "miniature_7j": {
-    "impressions": 19,
+    "impressions": 21,
     "ctr": 0.0
    }
   },
@@ -2580,7 +2580,7 @@
   "heures_longues_365j": 17.8
  },
  "reporting": {
-  "rapports_disponibles": 11
+  "rapports_disponibles": 12
  },
  "pilotage": {
   "evolution_24h": {
