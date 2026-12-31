@@ -1,4 +1,4 @@
-# Le Vrai Prix — 2026-12-31 08:14 UTC
+# Le Vrai Prix — 2026-12-31 13:14 UTC
 
 Abonnés : 19 · vues totales : 20074
 
@@ -29,90 +29,90 @@ Sources de trafic (28 j) : SHORTS 4750, YT_SEARCH 329, ACCUEIL_NAVIGATION(SUBSCR
 | Publiée | Format | Titre | Vues | Restés | Durée moy. | % regardé | Abonnés + | Impressions 7 j | Clic |
 |---|---|---|---|---|---|---|---|---|---|
 | 2026-12-28 | short | Voici ta part de tout l'or du monde #shorts | 202 | 42.2 % | 24 s | 76 % | 1 | 44 | 4.55 % |
-| 2026-12-25 | short | Le trou le plus profond du monde est large comme une assiett | 1113 | 45.8 % | 30 s | 92 % | 3 | 107 | 2.8 % |
-| 2026-12-23 | short | À 10 898 m de fond, il y avait déjà ça #shorts | 1082 | 41.7 % | 27 s | 74 % | 0 | 82 | 2.44 % |
-| 2026-12-20 | short | Le beurre en gros divisé par 2 #shorts | 5 | 40.0 % | 15 s | 64 % | 0 | 97 |  |
-| 2026-12-18 | short | Beurre : 13 centimes de TVA. Et les autres ? #shorts | 357 | 38.4 % | 11 s | 51 % | 0 | 92 |  |
-| 2026-12-17 | short | 5,5 litres de lait pour ton beurre #shorts | 494 | 43.8 % | 11 s | 57 % | 0 | 156 | 5.13 % |
-| 2026-12-16 | longue | Pourquoi le beurre est si cher ? | 30 |  | 195 s | 40 % | 0 | 226 | 3.1 % |
-| 2026-12-12 | short | Prix de l'électricité qui change toutes les heures : danger  | 81 | 12.3 % | 15 s | 67 % | 0 | 64 |  |
-| 2026-12-11 | short | Ton vieux contrat d'électricité te coûte combien ? #shorts | 76 | 14.5 % | 11 s | 57 % | 0 | 64 |  |
-| 2026-12-11 | short | Ta bouteille de vin à 5 € : combien de taxe sur l'alcool ? # | 63 | 19.0 % | 14 s | 62 % | 0 | 123 |  |
-| 2026-12-10 | short | Un jour rouge Tempo, ton kWh coûte combien ? #shorts | 60 | 11.7 % | 11 s | 69 % | 0 | 64 |  |
-| 2026-12-10 | short | Mutuelle 2027 : combien de plus pour toi ? #shorts | 292 | 16.2 % | 11 s | 47 % | 2 | 61 |  |
-| 2026-12-09 | short | Un vendeur d'électricité t'appelle ? Raccroche. #shorts | 113 | 21.2 % | 18 s | 95 % | 0 | 29 |  |
-| 2026-12-09 | short | Ton passe Navigo coûte vraiment combien ? #shorts | 243 | 19.3 % | 15 s | 52 % | 0 | 33 |  |
-| 2026-12-08 | short | 4 000 € d'électricité en un mois : comment c'est possible ?  | 130 | 20.0 % | 11 s | 58 % | 0 | 13 |  |
-| 2026-12-08 | short | Gaz : encore +5,8 % en décembre. Combien pour toi ? #shorts | 219 | 19.6 % | 15 s | 61 % | 0 | 26 |  |
-| 2026-12-07 | short | Électricité : ta remise de −20 % va finir. Et après ? #short | 34 | 5.9 % | 5 s | 31 % | 0 | 13 |  |
-| 2026-12-06 | short | Facture d'électricité : où vont tes 100 € ? #shorts | 452 | 13.1 % | 12 s | 61 % | 0 | 14 |  |
-| 2026-12-05 | longue | Offre électricité moins chère 2026 : 5 pièges à éviter | 20 |  | 221 s | 32 % | 0 | 35 | 2.86 % |
-| 2026-12-01 | short | Ta cartouche d'encre à 17,95 € : combien le litre ? #shorts | 14 | 14.3 % | 21 s | 89 % | 0 | 10 |  |
-| 2026-11-30 | short | Ton beurre : pourquoi il coûte si cher ? #shorts | 1024 | 44.4 % | 12 s | 62 % | 0 | 23 |  |
-| 2026-11-22 | short | Promos en ligne : l'Europe a vérifié 314 sites #shorts | 48 |  | 0 s | 0 % | 0 | 8 |  |
-| 2026-11-21 | short | « Prix conseillé » barré : vraie promo ? #shorts | 96 | 100.0 % | 0 s | 4 % | 0 | 25 |  |
-| 2026-11-20 | short | Casque à −53 % au Black Friday : vraie promo ? #shorts | 28 |  | 0 s | 0 % |  | 14 |  |
-| 2026-11-19 | short | Ta lettre à 1,52 € : le timbre a pris combien ? #shorts | 164 | 40.0 % | 19 s | 98 % | 0 | 25 |  |
-| 2026-11-18 | short | Ta place de cinéma : qui touche quoi ? #shorts | 83 |  | 0 s | 0 % |  | 12 |  |
-| 2026-11-16 | short | L'eau en bouteille, combien de fois plus chère ? #shorts | 470 | 0.0 % | 0 s | 0 % | 0 | 48 |  |
-| 2026-11-15 | short | Ton livre à 20 € : combien pour l'auteur ? #shorts | 649 | 0.0 % | 0 s | 0 % | 0 | 16 |  |
-| 2026-11-15 | short | Ta boîte de Doliprane à 2,18 € : qui touche quoi ? #shorts | 444 | 54.5 % | 11 s | 52 % | 0 | 174 | 5.75 % |
-| 2026-11-14 | short | Ton steak haché : combien pour l'éleveur ? #shorts | 521 | 50.0 % | 12 s | 50 % | 0 | 13 |  |
-| 2026-11-13 | short | Tes lunettes à 300 € : qui paie vraiment ? #shorts | 244 | 0.0 % | 0 s | 0 % | 0 | 30 |  |
-| 2026-11-12 | short | Ta brique de lait : qui garde l'argent ? #shorts | 22 | 0.0 % | 0 s | 0 % | 0 | 12 |  |
-| 2026-11-12 | short | Ton paquet de pâtes à 95 centimes : combien de blé ? #shorts | 28 |  | 0 s | 0 % |  | 14 |  |
-| 2026-11-11 | longue | Black Friday 2026 : repérer une fausse promo en 3 réflexes | 19 |  | 0 s | 0 % |  | 10 |  |
-| 2026-11-11 | short | 3 groupes vendent 81 % de ton café #shorts | 10 |  | 0 s | 0 % |  | 7 |  |
-| 2026-11-11 | short | Le café a baissé de 31 %. Et ton paquet ? #shorts | 13 |  | 0 s | 0 % |  | 9 |  |
-| 2026-11-11 | short | Le café a doublé : les producteurs sont riches ? #shorts | 21 |  | 0 s | 0 % |  | 7 |  |
-| 2026-11-10 | short | Combien vaut le café dans ta capsule ? #shorts | 26 | 33.3 % | 35 s | 224 % | 0 | 10 |  |
-| 2026-11-10 | short | Ton café à 10 centimes la tasse #shorts | 92 |  | 0 s | 0 % |  | 9 |  |
-| 2026-11-09 | short | Facture d'électricité de 100 € : l'électricité, c'est combie | 25 |  | 0 s | 0 % |  | 7 |  |
-| 2026-11-09 | short | Il a inventé la capsule… et Nestlé l'a poussé dehors #shorts | 26 | 100.0 % | 19 s | 98 % | 0 | 10 |  |
-| 2026-11-09 | short | Spotify : l'artiste touche combien quand tu l'écoutes ? #sho | 65 | 100.0 % | 2 s | 9 % | 0 | 17 | 5.88 % |
-| 2026-11-09 | short | Avant d'être du chocolat, le cacao fermente 5 jours #shorts | 52 | 0.0 % | 0 s | 0 % | 0 | 11 |  |
-| 2026-11-09 | short | Avant d'être du chocolat, le cacao fermente 5 jours #shorts | 52 | 0.0 % | 0 s | 0 % | 0 | 11 |  |
-| 2026-11-09 | short | Ton livre à 20 € : combien pour l'auteur ? #shorts | 0 |  | 0 s | 0 % |  | 7 |  |
-| 2026-11-09 | short | L'État gagne combien sur ta capsule ? #shorts | 36 |  | 0 s | 0 % |  | 11 |  |
-| 2026-11-08 | short | Pourquoi les capsules compatibles coûtent moins cher #shorts | 31 |  | 0 s | 0 % |  | 7 |  |
-| 2026-11-08 | short | Le goût du chocolat, il vient d'où ? #shorts | 644 | 0.0 % | 0 s | 0 % | 0 | 47 |  |
-| 2026-11-08 | short | Le goût du chocolat, il vient d'où ? #shorts | 644 | 0.0 % | 0 s | 0 % | 0 | 47 |  |
-| 2026-11-07 | short | Le cacao a perdu près de 60 %… et ta tablette ? #shorts | 186 | 0.0 % | 0 s | 0 % | 0 | 9 |  |
-| 2026-11-07 | short | Le cacao a perdu près de 60 %… et ta tablette ? #shorts | 186 | 0.0 % | 0 s | 0 % | 0 | 9 |  |
-| 2026-11-07 | longue | Café en capsule : 3 fois plus cher que le moulu ? | 49 |  | 9 s | 4 % | 0 | 10 |  |
-| 2026-11-07 | short | Le négociant garde combien sur ta tablette de chocolat ? #sh | 112 |  | 0 s | 0 % |  | 14 |  |
-| 2026-11-07 | short | Le négociant garde combien sur ta tablette de chocolat ? #sh | 112 |  | 0 s | 0 % |  | 14 |  |
-| 2026-11-07 | short | Pourquoi ton chocolat fait « clac » quand tu le casses ? #sh | 287 |  | 0 s | 0 % |  | 9 |  |
-| 2026-11-05 | short | Ton jean à 100 € : combien pour l'ouvrière ? #shorts | 121 |  | 0 s | 0 % |  | 7 |  |
-| 2026-11-05 | short | Combien de cabosses pour UNE tablette de chocolat ? #shorts | 44 | 66.7 % | 14 s | 64 % | 0 | 29 |  |
-| 2026-11-05 | short | Sur ton gazole, tu paies une taxe… sur une taxe ? #shorts | 150 |  | 0 s | 0 % |  | 14 |  |
-| 2026-11-05 | short | Sur un paquet de cigarettes, l'État prend combien ? #shorts | 1015 | 32.0 % | 8 s | 38 % | 0 | 130 | 3.08 % |
-| 2026-11-05 | short | Ta tablette de chocolat est taxée à combien ? #shorts | 253 |  | 0 s | 0 % |  | 11 |  |
-| 2026-11-05 | short | Le baril baisse… pourquoi pas ton plein ? #shorts | 394 |  | 0 s | 0 % |  | 28 |  |
-| 2026-11-04 | short | Ton café en capsule, tu le paies combien au kilo ? #shorts | 1139 | 33.3 % | 4 s | 18 % | 0 | 18 |  |
-| 2026-11-04 | longue | Le baril baisse, ton plein non : qui garde l'argent ? | 69 |  | 0 s | 0 % | 0 | 10 |  |
-| 2026-11-04 | short | Combien gagne le boulanger sur une baguette ? #shorts | 67 |  | 0 s | 0 % |  | 9 |  |
-| 2026-11-04 | short | Le cacao baisse… et les chocolats de Pâques augmentent ? #sh | 99 | 33.3 % | 17 s | 89 % | 0 | 24 |  |
-| 2026-11-04 | short | Un iPhone coûte combien à fabriquer ? #shorts | 409 | 0.0 % | 0 s | 0 % | 0 | 21 |  |
-| 2026-11-04 | short | L'État prend combien sur ta baguette ? #shorts | 176 | 50.0 % | 25 s | 102 % | 0 | 6 |  |
-| 2026-11-04 | short | Ta tablette de chocolat : combien pour le planteur ? #shorts | 755 | 25.0 % | 26 s | 93 % | 0 | 36 |  |
-| 2026-11-04 | short | Sur ton plein de 50 litres, l'État prend combien ? #shorts | 185 |  | 0 s | 0 % |  | 5 |  |
-| 2026-11-03 | short | Sur 1 € de chocolat, la marque garde combien ? #shorts | 123 | 100.0 % | 0 s | 0 % | 0 | 15 |  |
-| 2026-11-03 | short | Le négociant garde combien sur ta tablette de chocolat ? #sh | 1 |  | 0 s | 0 % |  | 5 |  |
-| 2026-11-03 | short | Le cacao a perdu près de 60 %… et ta tablette ? #shorts | 0 |  | 0 s | 0 % |  | 5 |  |
-| 2026-11-03 | short | Le cacao bat des records… et le planteur, il touche quoi ? # | 0 |  | 0 s | 0 % |  | 5 |  |
-| 2026-11-03 | short | Combien de cabosses pour UNE tablette de chocolat ? #shorts | 0 |  | 0 s | 0 % |  | 5 |  |
-| 2026-11-03 | short | Ta tablette de chocolat est taxée à combien ? #shorts | 1 |  | 0 s | 0 % |  | 5 |  |
-| 2026-11-03 | short | Une fève de cacao fraîche, ça a quel goût ? #shorts | 106 | 100.0 % | 11 s | 66 % | 0 | 13 |  |
-| 2026-11-03 | longue | Le cacao a perdu près de 60 %… et ta tablette ? | 211 |  | 90 s | 19 % | 0 | 46 | 13.04 % |
-| 2026-11-03 | short | Combien garde le meunier sur ta baguette ? #shorts | 91 |  | 0 s | 0 % |  | 5 |  |
-| 2026-11-03 | short | Ton pain cuit à combien de degrés ? #shorts | 484 | 40.0 % | 32 s | 180 % | 0 | 17 | 5.88 % |
-| 2026-11-03 | short | La baguette à 29 centimes : qui paie vraiment ? #shorts | 358 | 50.0 % | 5 s | 10 % | 0 | 16 |  |
-| 2026-11-03 | short | Combien de pâte crue pour UNE baguette ? #shorts | 216 |  | 0 s | 0 % |  | 8 |  |
-| 2026-11-02 | short | Combien vaut le blé de ta baguette ? #shorts | 74 | 100.0 % | 6 s | 13 % | 0 | 13 |  |
-| 2026-11-02 | short | Le boulanger s'en met plein les poches ? #shorts | 168 |  | 0 s | 0 % |  | 7 |  |
-| 2026-11-02 | short | Le vrai prix du blé dans ta baguette ? #shorts | 675 |  | 0 s | 0 % |  | 22 |  |
-| 2026-11-01 | longue | Ta baguette à 1 € : qui touche quoi vraiment ? | 358 |  | 92 s | 19 % | 0 | 34 | 5.88 % |
+| 2026-12-25 | short | Le trou le plus profond du monde est large comme une assiett | 1113 | 45.8 % | 30 s | 92 % | 3 | 117 | 3.42 % |
+| 2026-12-23 | short | À 10 898 m de fond, il y avait déjà ça #shorts | 1082 | 41.7 % | 27 s | 74 % | 0 | 90 | 2.22 % |
+| 2026-12-20 | short | Le beurre en gros divisé par 2 #shorts | 5 | 40.0 % | 15 s | 64 % | 0 | 104 |  |
+| 2026-12-18 | short | Beurre : 13 centimes de TVA. Et les autres ? #shorts | 357 | 38.4 % | 11 s | 51 % | 0 | 103 |  |
+| 2026-12-17 | short | 5,5 litres de lait pour ton beurre #shorts | 494 | 43.8 % | 11 s | 57 % | 0 | 164 | 4.88 % |
+| 2026-12-16 | longue | Pourquoi le beurre est si cher ? | 31 |  | 195 s | 40 % | 0 | 250 | 3.6 % |
+| 2026-12-12 | short | Prix de l'électricité qui change toutes les heures : danger  | 81 | 12.3 % | 15 s | 67 % | 0 | 73 |  |
+| 2026-12-11 | short | Ton vieux contrat d'électricité te coûte combien ? #shorts | 76 | 14.5 % | 11 s | 57 % | 0 | 72 |  |
+| 2026-12-11 | short | Ta bouteille de vin à 5 € : combien de taxe sur l'alcool ? # | 63 | 19.0 % | 14 s | 62 % | 0 | 134 |  |
+| 2026-12-10 | short | Un jour rouge Tempo, ton kWh coûte combien ? #shorts | 60 | 11.7 % | 11 s | 69 % | 0 | 71 |  |
+| 2026-12-10 | short | Mutuelle 2027 : combien de plus pour toi ? #shorts | 292 | 16.2 % | 11 s | 47 % | 2 | 68 |  |
+| 2026-12-09 | short | Un vendeur d'électricité t'appelle ? Raccroche. #shorts | 113 | 21.2 % | 18 s | 95 % | 0 | 35 |  |
+| 2026-12-09 | short | Ton passe Navigo coûte vraiment combien ? #shorts | 243 | 19.3 % | 15 s | 52 % | 0 | 36 |  |
+| 2026-12-08 | short | 4 000 € d'électricité en un mois : comment c'est possible ?  | 130 | 20.0 % | 11 s | 58 % | 0 | 15 |  |
+| 2026-12-08 | short | Gaz : encore +5,8 % en décembre. Combien pour toi ? #shorts | 219 | 19.6 % | 15 s | 61 % | 0 | 29 |  |
+| 2026-12-07 | short | Électricité : ta remise de −20 % va finir. Et après ? #short | 34 | 5.9 % | 5 s | 31 % | 0 | 15 |  |
+| 2026-12-06 | short | Facture d'électricité : où vont tes 100 € ? #shorts | 452 | 13.1 % | 12 s | 61 % | 0 | 15 |  |
+| 2026-12-05 | longue | Offre électricité moins chère 2026 : 5 pièges à éviter | 20 |  | 221 s | 32 % | 0 | 44 | 2.27 % |
+| 2026-12-01 | short | Ta cartouche d'encre à 17,95 € : combien le litre ? #shorts | 14 | 14.3 % | 21 s | 89 % | 0 | 11 |  |
+| 2026-11-30 | short | Ton beurre : pourquoi il coûte si cher ? #shorts | 1024 | 44.4 % | 12 s | 62 % | 0 | 24 |  |
+| 2026-11-22 | short | Promos en ligne : l'Europe a vérifié 314 sites #shorts | 48 |  | 0 s | 0 % | 0 | 9 |  |
+| 2026-11-21 | short | « Prix conseillé » barré : vraie promo ? #shorts | 96 | 100.0 % | 0 s | 4 % | 0 | 26 |  |
+| 2026-11-20 | short | Casque à −53 % au Black Friday : vraie promo ? #shorts | 28 |  | 0 s | 0 % |  | 17 |  |
+| 2026-11-19 | short | Ta lettre à 1,52 € : le timbre a pris combien ? #shorts | 164 | 40.0 % | 19 s | 98 % | 0 | 33 |  |
+| 2026-11-18 | short | Ta place de cinéma : qui touche quoi ? #shorts | 83 |  | 0 s | 0 % |  | 13 |  |
+| 2026-11-16 | short | L'eau en bouteille, combien de fois plus chère ? #shorts | 470 | 0.0 % | 0 s | 0 % | 0 | 51 |  |
+| 2026-11-15 | short | Ton livre à 20 € : combien pour l'auteur ? #shorts | 649 | 0.0 % | 0 s | 0 % | 0 | 17 |  |
+| 2026-11-15 | short | Ta boîte de Doliprane à 2,18 € : qui touche quoi ? #shorts | 444 | 54.5 % | 11 s | 52 % | 0 | 189 | 5.29 % |
+| 2026-11-14 | short | Ton steak haché : combien pour l'éleveur ? #shorts | 521 | 50.0 % | 12 s | 50 % | 0 | 16 |  |
+| 2026-11-13 | short | Tes lunettes à 300 € : qui paie vraiment ? #shorts | 244 | 0.0 % | 0 s | 0 % | 0 | 33 |  |
+| 2026-11-12 | short | Ta brique de lait : qui garde l'argent ? #shorts | 22 | 0.0 % | 0 s | 0 % | 0 | 13 |  |
+| 2026-11-12 | short | Ton paquet de pâtes à 95 centimes : combien de blé ? #shorts | 28 |  | 0 s | 0 % |  | 16 |  |
+| 2026-11-11 | longue | Black Friday 2026 : repérer une fausse promo en 3 réflexes | 19 |  | 0 s | 0 % |  | 11 |  |
+| 2026-11-11 | short | 3 groupes vendent 81 % de ton café #shorts | 10 |  | 0 s | 0 % |  | 8 |  |
+| 2026-11-11 | short | Le café a baissé de 31 %. Et ton paquet ? #shorts | 13 |  | 0 s | 0 % |  | 10 |  |
+| 2026-11-11 | short | Le café a doublé : les producteurs sont riches ? #shorts | 21 |  | 0 s | 0 % |  | 8 |  |
+| 2026-11-10 | short | Combien vaut le café dans ta capsule ? #shorts | 26 | 33.3 % | 35 s | 224 % | 0 | 11 |  |
+| 2026-11-10 | short | Ton café à 10 centimes la tasse #shorts | 92 |  | 0 s | 0 % |  | 10 |  |
+| 2026-11-09 | short | Facture d'électricité de 100 € : l'électricité, c'est combie | 25 |  | 0 s | 0 % |  | 8 |  |
+| 2026-11-09 | short | Il a inventé la capsule… et Nestlé l'a poussé dehors #shorts | 26 | 100.0 % | 19 s | 98 % | 0 | 11 |  |
+| 2026-11-09 | short | Spotify : l'artiste touche combien quand tu l'écoutes ? #sho | 65 | 100.0 % | 2 s | 9 % | 0 | 18 | 5.56 % |
+| 2026-11-09 | short | Avant d'être du chocolat, le cacao fermente 5 jours #shorts | 52 | 0.0 % | 0 s | 0 % | 0 | 12 |  |
+| 2026-11-09 | short | Avant d'être du chocolat, le cacao fermente 5 jours #shorts | 52 | 0.0 % | 0 s | 0 % | 0 | 12 |  |
+| 2026-11-09 | short | Ton livre à 20 € : combien pour l'auteur ? #shorts | 0 |  | 0 s | 0 % |  | 8 |  |
+| 2026-11-09 | short | L'État gagne combien sur ta capsule ? #shorts | 36 |  | 0 s | 0 % |  | 12 |  |
+| 2026-11-08 | short | Pourquoi les capsules compatibles coûtent moins cher #shorts | 31 |  | 0 s | 0 % |  | 8 |  |
+| 2026-11-08 | short | Le goût du chocolat, il vient d'où ? #shorts | 644 | 0.0 % | 0 s | 0 % | 0 | 52 |  |
+| 2026-11-08 | short | Le goût du chocolat, il vient d'où ? #shorts | 644 | 0.0 % | 0 s | 0 % | 0 | 52 |  |
+| 2026-11-07 | short | Le cacao a perdu près de 60 %… et ta tablette ? #shorts | 186 | 0.0 % | 0 s | 0 % | 0 | 10 |  |
+| 2026-11-07 | short | Le cacao a perdu près de 60 %… et ta tablette ? #shorts | 186 | 0.0 % | 0 s | 0 % | 0 | 10 |  |
+| 2026-11-07 | longue | Café en capsule : 3 fois plus cher que le moulu ? | 49 |  | 9 s | 4 % | 0 | 11 |  |
+| 2026-11-07 | short | Le négociant garde combien sur ta tablette de chocolat ? #sh | 112 |  | 0 s | 0 % |  | 15 |  |
+| 2026-11-07 | short | Le négociant garde combien sur ta tablette de chocolat ? #sh | 112 |  | 0 s | 0 % |  | 15 |  |
+| 2026-11-07 | short | Pourquoi ton chocolat fait « clac » quand tu le casses ? #sh | 287 |  | 0 s | 0 % |  | 10 |  |
+| 2026-11-05 | short | Ton jean à 100 € : combien pour l'ouvrière ? #shorts | 121 |  | 0 s | 0 % |  | 8 |  |
+| 2026-11-05 | short | Combien de cabosses pour UNE tablette de chocolat ? #shorts | 44 | 66.7 % | 14 s | 64 % | 0 | 30 |  |
+| 2026-11-05 | short | Sur ton gazole, tu paies une taxe… sur une taxe ? #shorts | 150 |  | 0 s | 0 % |  | 15 |  |
+| 2026-11-05 | short | Sur un paquet de cigarettes, l'État prend combien ? #shorts | 1015 | 32.0 % | 8 s | 38 % | 0 | 139 | 2.88 % |
+| 2026-11-05 | short | Ta tablette de chocolat est taxée à combien ? #shorts | 253 |  | 0 s | 0 % |  | 15 |  |
+| 2026-11-05 | short | Le baril baisse… pourquoi pas ton plein ? #shorts | 394 |  | 0 s | 0 % |  | 29 |  |
+| 2026-11-04 | short | Ton café en capsule, tu le paies combien au kilo ? #shorts | 1139 | 33.3 % | 4 s | 18 % | 0 | 19 |  |
+| 2026-11-04 | longue | Le baril baisse, ton plein non : qui garde l'argent ? | 69 |  | 0 s | 0 % | 0 | 11 |  |
+| 2026-11-04 | short | Combien gagne le boulanger sur une baguette ? #shorts | 67 |  | 0 s | 0 % |  | 10 |  |
+| 2026-11-04 | short | Le cacao baisse… et les chocolats de Pâques augmentent ? #sh | 99 | 33.3 % | 17 s | 89 % | 0 | 26 |  |
+| 2026-11-04 | short | Un iPhone coûte combien à fabriquer ? #shorts | 409 | 0.0 % | 0 s | 0 % | 0 | 24 |  |
+| 2026-11-04 | short | L'État prend combien sur ta baguette ? #shorts | 176 | 50.0 % | 25 s | 102 % | 0 | 7 |  |
+| 2026-11-04 | short | Ta tablette de chocolat : combien pour le planteur ? #shorts | 755 | 25.0 % | 26 s | 93 % | 0 | 43 |  |
+| 2026-11-04 | short | Sur ton plein de 50 litres, l'État prend combien ? #shorts | 185 |  | 0 s | 0 % |  | 6 |  |
+| 2026-11-03 | short | Sur 1 € de chocolat, la marque garde combien ? #shorts | 123 | 100.0 % | 0 s | 0 % | 0 | 18 |  |
+| 2026-11-03 | short | Le négociant garde combien sur ta tablette de chocolat ? #sh | 1 |  | 0 s | 0 % |  | 6 |  |
+| 2026-11-03 | short | Le cacao a perdu près de 60 %… et ta tablette ? #shorts | 0 |  | 0 s | 0 % |  | 6 |  |
+| 2026-11-03 | short | Le cacao bat des records… et le planteur, il touche quoi ? # | 0 |  | 0 s | 0 % |  | 6 |  |
+| 2026-11-03 | short | Combien de cabosses pour UNE tablette de chocolat ? #shorts | 0 |  | 0 s | 0 % |  | 6 |  |
+| 2026-11-03 | short | Ta tablette de chocolat est taxée à combien ? #shorts | 1 |  | 0 s | 0 % |  | 6 |  |
+| 2026-11-03 | short | Une fève de cacao fraîche, ça a quel goût ? #shorts | 108 | 100.0 % | 11 s | 66 % | 0 | 14 |  |
+| 2026-11-03 | longue | Le cacao a perdu près de 60 %… et ta tablette ? | 214 |  | 90 s | 19 % | 0 | 49 | 12.24 % |
+| 2026-11-03 | short | Combien garde le meunier sur ta baguette ? #shorts | 91 |  | 0 s | 0 % |  | 6 |  |
+| 2026-11-03 | short | Ton pain cuit à combien de degrés ? #shorts | 484 | 40.0 % | 32 s | 180 % | 0 | 18 | 5.56 % |
+| 2026-11-03 | short | La baguette à 29 centimes : qui paie vraiment ? #shorts | 358 | 50.0 % | 5 s | 10 % | 0 | 18 |  |
+| 2026-11-03 | short | Combien de pâte crue pour UNE baguette ? #shorts | 216 |  | 0 s | 0 % |  | 9 |  |
+| 2026-11-02 | short | Combien vaut le blé de ta baguette ? #shorts | 74 | 100.0 % | 6 s | 13 % | 0 | 14 |  |
+| 2026-11-02 | short | Le boulanger s'en met plein les poches ? #shorts | 168 |  | 0 s | 0 % |  | 8 |  |
+| 2026-11-02 | short | Le vrai prix du blé dans ta baguette ? #shorts | 675 |  | 0 s | 0 % |  | 23 |  |
+| 2026-11-01 | longue | Ta baguette à 1 € : qui touche quoi vraiment ? | 358 |  | 92 s | 19 % | 0 | 37 | 5.41 % |
 
 « Restés » = vues engagées / vues (qui n'a pas balayé le Short). Chaîne : 33.8 % sur 15 Shorts de 50 vues et plus. Repère : les Shorts qui décollent sont à 70 % et plus.
 
